@@ -52,10 +52,15 @@ def test_helpers_dir_exists():
     assert helpers_dir().is_dir()
 
 
-def test_marker_not_found_raises():
-    # C:\Windows está acima da árvore do workspace e não contém o marker
+def test_marker_not_found_raises(tmp_path):
+    # `tmp_path` é um diretório isolado SEM `.workspace-marker.json` em nenhum
+    # ancestral — cross-platform (Windows: sob o Temp do usuário; Linux: sob
+    # /tmp). Antes usava-se `Path("C:/Windows")`: no Windows é ABSOLUTO e sobe
+    # até `C:\` sem marker (ok), mas no Linux é RELATIVO — `.resolve()` o ancora
+    # em `<cwd>/C:/Windows` e a subida encontra o marker da raiz do repo,
+    # produzindo um falso negativo (DID NOT RAISE) no CI ubuntu.
     with pytest.raises(WorkspaceMarkerNotFound):
-        find_workspace_root(start=Path("C:/Windows"))
+        find_workspace_root(start=tmp_path)
 
 
 # ─────────────────────────────────────────────────────────────────────────────
