@@ -33,7 +33,6 @@ from uuid import uuid4
 from helpers import safelog as safelog_mod
 from helpers.safelog import (
     SAFELOG_FILENAME,
-    _own_part_path,
     _release_merge_lock,
     _try_acquire_merge_lock,
     log_execution,
@@ -144,8 +143,11 @@ def test_contencao_usa_fila_propria_sanitizada_e_merge_consome(tmp_path: Path):
             step="contido-1", status="success", project_path=project_dir,
         )
         assert entry is not None
-        part = _own_part_path(project_dir)
-        assert part.exists(), "sob contenção a linha deve ir para a fila por-PID"
+        # Sob contenção a linha vai para um arquivo de fila ÚNICO por escrita
+        # (`safelog.jsonl.<pid>.<uuid>.part`), publicado por rename atômico.
+        parts = list(project_dir.glob(SAFELOG_FILENAME + ".*.part"))
+        assert len(parts) == 1, "a escrita contida deve produzir 1 arquivo de fila"
+        part = parts[0]
         # Principal ainda NÃO tem a linha (ela está na fila, aguardando merge).
         main = project_dir / SAFELOG_FILENAME
         assert (not main.exists()) or ("contido-1" not in
@@ -183,7 +185,9 @@ def test_contencao_nao_grava_entrada_invalida(tmp_path: Path):
             )
         assert result is None
         assert any("validação falhou" in str(w.message) for w in caught)
-        assert not _own_part_path(project_dir).exists()
+        # Entrada inválida não gera fila (nem .part nem .tmp) nem principal.
+        assert not list(project_dir.glob(SAFELOG_FILENAME + ".*.part"))
+        assert not list(project_dir.glob(SAFELOG_FILENAME + ".*.tmp"))
         assert not (project_dir / SAFELOG_FILENAME).exists()
     finally:
         _release_merge_lock(lock_fd)

@@ -32,7 +32,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable, Literal
-from uuid import UUID
+from uuid import UUID, uuid4
 
 # Lock INTRA-processo (threads do mesmo processo). A escrita ENTRE PROCESSOS
 # é protegida pelo lock de arquivo + fila por PID (ADR-076 / EN-06) — ver
@@ -80,10 +80,16 @@ ENV_PROJECT_PATH = "PIPELINE_PROJECT_PATH"
 #     sidecar `safelog.jsonl.lock`), faz merge das filas pendentes e apende
 #     DIRETO no `safelog.jsonl` (visibilidade síncrona — contrato dos
 #     consumidores e testes existentes);
-#   - sob CONTENÇÃO (lock ocupado): apende na fila do PRÓPRIO processo
-#     (`safelog.jsonl.<pid>.part`, O_APPEND, sem espera) — exatamente o
-#     caminho medido no benchmark; o merge fica para o próximo detentor do
-#     lock ou para `read_safelog`;
+#   - sob CONTENÇÃO (lock ocupado): publica a linha como um arquivo de fila
+#     ÚNICO e completo (`safelog.jsonl.<pid>.<uuid>.part`, via tmp + rename
+#     atômico, sem espera); o merge fica para o próximo detentor do lock ou
+#     para `read_safelog`. CORREÇÃO POSIX (CI migrou p/ Linux): a fila ANTES
+#     era UMA por-PID apendada em O_APPEND — no Linux `os.rename` NÃO falha
+#     sobre arquivo aberto (diferente do NTFS, onde a violação de
+#     compartilhamento fazia o merger PULAR a parte ativa), então o merger
+#     podia renomear→ler→remover o inode SOB um escritor ainda apendando, e a
+#     linha ia para um inode já desvinculado (perdia ~1 em 480 sob stress). O
+#     arquivo único e imutável por escrita elimina a corrida em POSIX e NTFS;
 #   - merge determinístico: `os.rename` é o ponto de commit (falha se um
 #     escritor segura o handle → a fila fica para o próximo merge; NUNCA
 #     perde), o conteúdo é apendado no principal SOB o lock e o
@@ -159,30 +165,40 @@ def _append_bytes(target: Path, data: bytes) -> None:
         os.close(fd)
 
 
-def _own_part_path(target_dir: Path) -> Path:
-    """Fila por processo: `safelog.jsonl.<pid>.part` (ADR-076)."""
-    return Path(target_dir) / f"{SAFELOG_FILENAME}.{os.getpid()}.part"
+def _new_part_path(target_dir: Path) -> Path:
+    """Fila por-ESCRITA sob contenção: nome ÚNICO `safelog.jsonl.<pid>.<uuid>.part`.
+
+    Correção POSIX do ADR-076 (CI migrou p/ Linux). A fila ANTERIOR era UMA
+    por-PID, apendada em O_APPEND por várias escritas; no Linux isso perdia ~1
+    linha sob contenção porque `os.rename` NÃO falha sobre um arquivo aberto
+    (diferente do NTFS, onde a violação de compartilhamento fazia o merger PULAR
+    a parte ativa e preservava a linha). Assim o merger podia renomear→ler→remover
+    o inode ENQUANTO um escritor ainda apendava nele, e a linha ia para um inode
+    já desvinculado. Cada escrita passa a produzir um arquivo PRÓPRIO, completo e
+    imutável — o merger nunca corre com um escritor ativo no MESMO inode."""
+    return Path(target_dir) / f"{SAFELOG_FILENAME}.{os.getpid()}.{uuid4().hex}.part"
 
 
-def _append_bytes_with_retry(
-    target: Path, data: bytes, attempts: int = 200, delay_s: float = 0.002
-) -> None:
-    """Append na fila por-PID com retry para janela transitória do NTFS.
+def _write_new_part(target_dir: Path, data: bytes) -> None:
+    """Publica UMA escrita sob contenção como arquivo de fila único e COMPLETO.
 
-    Medido no stress do MB-3: quando o merger de OUTRO processo executa o
-    rename-commit sobre o MESMO nome de fila, um `CreateFile` concorrente no
-    nome antigo pode falhar com EACCES por uma janela de microssegundos (o
-    rename não é atômico em relação a aberturas por nome no Windows). O retry
-    curto e limitado (~400 ms teto) drena a janela; esgotado, propaga para o
-    warning best-effort do chamador (R-01)."""
-    for i in range(attempts):
-        try:
-            _append_bytes(target, data)
-            return
-        except PermissionError:
-            if i == attempts - 1:
-                raise
-            time.sleep(delay_s)
+    Escreve num tmp exclusivo (`...<uuid>.tmp`, fora do `_PART_GLOB` do merger) e
+    faz `os.rename` — publish atômico. A partir do rename o `.part` está fechado e
+    imutável; o merger (`_merge_parts_locked`) só enxerga partes completas e nunca
+    corre com um escritor no MESMO inode (zero perda em POSIX/NTFS — RS-SLG-004).
+    Best-effort (R-01): erro propaga para o warning do chamador; um `.tmp` órfão
+    (crash entre escrita e rename) é inerte — nunca é mesclado (não casa o glob)."""
+    part = _new_part_path(target_dir)
+    tmp = part.with_name(f"{part.stem}.tmp")  # troca .part->.tmp: não casa _PART_GLOB
+    flags = os.O_CREAT | os.O_EXCL | os.O_WRONLY
+    if hasattr(os, "O_BINARY"):
+        flags |= os.O_BINARY  # Windows
+    fd = os.open(str(tmp), flags, 0o644)
+    try:
+        os.write(fd, data)
+    finally:
+        os.close(fd)
+    os.rename(tmp, part)  # publish atômico: parte completa, sem handle aberto
 
 
 def _merge_parts_locked(target_dir: Path) -> None:
@@ -337,10 +353,11 @@ def log_execution(
     Critério de atomicidade (ADR-076 / EN-06): `_WRITE_LOCK` serializa threads
     do MESMO processo; entre processos, o lock de arquivo não-bloqueante decide
     o caminho — livre ⇒ merge das filas pendentes + append direto no principal
-    (visibilidade síncrona); ocupado ⇒ append O_APPEND na fila do próprio PID
-    (`safelog.jsonl.<pid>.part`), consumida no próximo merge. Zero linha
-    perdida/corrompida/duplicada por construção (benchmark + stress no MB-3);
-    o O_APPEND puro da CRT do Windows NÃO é seguro entre processos.
+    (visibilidade síncrona); ocupado ⇒ publica a linha como arquivo de fila
+    ÚNICO e completo (`safelog.jsonl.<pid>.<uuid>.part`, tmp + rename atômico),
+    consumido no próximo merge. Zero linha perdida/corrompida/duplicada por
+    construção (benchmark + stress no MB-3; correção POSIX do arquivo único p/
+    o CI Linux); o O_APPEND puro da CRT do Windows NÃO é seguro entre processos.
     """
     try:
         entry = SafeLogEntry(
@@ -403,10 +420,13 @@ def log_execution(
                 finally:
                     _release_merge_lock(lock_fd)
             else:
-                # Contenção entre processos: caminho S2 medido no benchmark —
-                # append na fila própria (retry p/ janela de rename do NTFS);
-                # merge fica para o próximo detentor do lock ou read_safelog.
-                _append_bytes_with_retry(_own_part_path(target_dir), line_bytes)
+                # Contenção entre processos (ADR-076): publica a linha como um
+                # arquivo de fila ÚNICO e completo (tmp + rename atômico), nunca
+                # apendando numa fila compartilhada. Elimina a corrida
+                # escritor×merger no MESMO inode que perdia 1 linha no Linux
+                # (`os.rename` sobre fd aberto NÃO falha em POSIX). Merge fica
+                # para o próximo detentor do lock ou para read_safelog.
+                _write_new_part(target_dir, line_bytes)
     except Exception as e:
         warnings.warn(
             f"safelog.log_execution: falha ao escrever em {target} — {e}",

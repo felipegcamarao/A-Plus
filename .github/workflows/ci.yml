@@ -34,13 +34,7 @@ jobs:
 
       - name: Suíte (R-01) — CWD=engine
         working-directory: engine
-        run: |
-          set +e
-          pytest -c pytest.ini ../tests -q --tb=line -rf 2>&1 | tee pytest_ci_out.txt
-          code=${PIPESTATUS[0]}
-          grep -E "^FAILED |^ERROR " pytest_ci_out.txt | while IFS= read -r l; do echo "::error::$l"; done
-          grep -E ":[0-9]+: (assert|[A-Za-z_.]*(Error|Exception|Warning))" pytest_ci_out.txt | head -30 | while IFS= read -r l; do echo "::error::$l"; done
-          exit $code
+        run: pytest -c pytest.ini ../tests -q
 
       - name: Fitness — G-a (canonização de ADR)
         working-directory: engine
