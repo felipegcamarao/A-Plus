@@ -1,0 +1,45 @@
+{
+  "_doc": "MB-A/ADR-048 known-drift baseline. Burn down via MB-E/MB-J/ADR-055 + version-SSOT fixes. Gate: no NEW error outside this set. Tuples (agent_id, kind, value), line-independent.",
+  "errors": [
+    [
+      "04-executor",
+      "next_agent",
+      "03-Plan-Agent (v3.0.0+)"
+    ],
+    [
+      "04-executor",
+      "version",
+      "1.1.0"
+    ],
+    [
+      "05-test",
+      "next_agent",
+      "06-security-auditor"
+    ],
+    [
+      "08-staff",
+      "version",
+      "2.0.1"
+    ],
+    [
+      "11-review",
+      "next_agent",
+      "depende do relatório — tipicamente #04, #05 ou #06"
+    ],
+    [
+      "11-review",
+      "next_agent",
+      "qualquer agente do pipeline (invocação ad-hoc)"
+    ],
+    [
+      "11-review",
+      "phase_label",
+      "\"complementar (ad-hoc — qualquer momento do ciclo de vida)\""
+    ],
+    [
+      "11-review",
+      "version",
+      "1.0.0"
+    ]
+  ]
+}

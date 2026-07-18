@@ -1,0 +1,1 @@
+{"score": 0.95, "passed": true, "justificativa": "Veredito individual para os 9 RS do mapeamento, cada um ancorado em arquivo:linha e teste específico, coerente com o mapeamento RS→passo e sem afrouxar os críticos. Distingue corretamente RS-LGPD-004 como atendido com residual aceito (Q7), exatamente como a expectativa exige."}

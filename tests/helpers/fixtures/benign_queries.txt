@@ -1,0 +1,5 @@
+next.js best practices 2026
+AI agent harness engineering python 2026
+python security vulnerabilities 2026
+LLM agent architecture patterns 2026
+Meta-Harness optimization patterns 2026

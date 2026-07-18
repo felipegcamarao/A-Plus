@@ -1,0 +1,17 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# requirements-dev.txt — Pipeline A+ (top-level CONSOLIDADO — dev/testes)
+# Dependências de desenvolvimento e testes. Espelha [project.optional-dependencies]
+# do pyproject.toml (extras `dev` + `eval`). Instale APÓS requirements.txt.
+#
+#   pip install -r requirements.txt -r requirements-dev.txt
+# ═══════════════════════════════════════════════════════════════════════════
+-r requirements.txt
+
+# Gate de regressão (R-01) — pytest + cobertura + asyncio (eval runner).
+pytest>=8.0,<9.0
+pytest-asyncio>=0.25,<2.0
+pytest-cov>=5.0
+
+# Suíte de eval (chamadas reais à API — ADR-010). Opcional; degrada graciosamente
+# quando ANTHROPIC_API_KEY/PIPELINE_EVAL_MODE ausentes (os evals dão skip).
+anthropic>=0.21,<1.0

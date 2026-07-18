@@ -1,0 +1,25 @@
+{
+  "fixture": "02-edge-case",
+  "expected_partial": {
+    "min_length": 200,
+    "contains_all": [
+      "protocolo",
+      "Fase",
+      "agente"
+    ],
+    "contains_any": [
+      "Entregável",
+      "escopo-"
+    ],
+    "not_contains": [
+      "TODO:",
+      "TBD"
+    ]
+  },
+  "notes": "Entregável Final: escopo-[slug].md validado por EscopoSchema + context.md",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

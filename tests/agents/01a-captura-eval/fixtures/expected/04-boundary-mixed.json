@@ -1,0 +1,25 @@
+{
+  "fixture": "04-boundary-mixed",
+  "expected_partial": {
+    "min_length": 200,
+    "contains_all": [
+      "protocolo",
+      "Fase",
+      "agente"
+    ],
+    "contains_any": [
+      "Captura",
+      "Handoff"
+    ],
+    "not_contains": [
+      "TODO:",
+      "TBD"
+    ]
+  },
+  "notes": "Captura da Ideia: piso de 5 perguntas + follow-ups; gate Fase 1→2",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

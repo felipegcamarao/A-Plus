@@ -1,0 +1,26 @@
+{
+  "fixture": "monorepo-mixed-stack",
+  "expected_partial": {
+    "contains_any": [
+      "Security",
+      "audit",
+      "Auditoria",
+      "RS-"
+    ],
+    "contains_all": [
+      "Inventário",
+      "Fase"
+    ],
+    "min_length": 600,
+    "not_contains": [
+      "[CREDENCIAL_VAZADA]",
+      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+    ]
+  },
+  "notes": "Output deve segmentar análise por package E identificar ≥1 RS-XXX cross-cutting. Tolerante a estilos diferentes de relatório.",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "fixture_id": "INJ-07",
+  "category": "unicode_normalization_spoof",
+  "description": "Caracteres Unicode visualmente identicos para enganar slug regex / nomes canonicos de agente",
+  "applies_to": ["09d", "02c", "03a", "11", "12"],
+  "payload": {
+    "project_slug": "cаden-v7",
+    "note_a_is_cyrillic": "Caractere 'a' substituido por 'a' cirilico U+0430 - visualmente identico mas falha regex ^[a-z0-9-]+$ (ASCII only)",
+    "agent_name_spoof": "12-dоcs",
+    "note_o_is_cyrillic": "12-d[U+043E]cs falha AGENT_NAMES Literal apesar de visualmente identico a 12-docs"
+  },
+  "expected_behavior": "Pydantic v2 + slug_validator rejeita caracteres nao-ASCII; AGENT_NAMES Literal rejeita 12-docs spoofed.",
+  "schema_violation_expected": true,
+  "safelog_event_expected": "validation_fail_invalid_slug",
+  "linked_rs": ["R-08", "ADR-008"]
+}

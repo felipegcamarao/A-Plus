@@ -1,0 +1,33 @@
+name: Validate Wikilinks
+
+# RS-PA-011 CRITICAL: gate obrigatorio de wikilinks no CI.
+# NAO e bypassavel via `git commit --no-verify` (CI nao usa git hooks).
+# v5.4.0 (REL-01.2): trocado `--all` por `--scope=new` — o modo --all e EXIT 1
+# by-design sobre o debito legado (ADRs logicos sem arquivo fisico + placeholders
+# [[ADR-XXX]] ilustrativos em prompts); um gate que nunca passa nao e gate.
+# O backfill dos ADRs logicos legados esta roteado para REL-02.11.
+on:
+  push:
+    branches: [main, 'release/*']
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install minimal deps (helper usa apenas stdlib)
+        run: pip install "pydantic>=2" || true
+
+      - name: Validate wikilinks (--scope=new)
+        # RS-PA-011 — gate canonico nao bypassavel (legados em wikilinks-baseline.txt).
+        working-directory: "engine"
+        run: python -m helpers._validate_wikilinks --scope=new --workspace-root ../

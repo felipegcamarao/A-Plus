@@ -1,0 +1,6 @@
+.env*
+*.pem
+*.key
+credentials.json
+secrets.*
+engine/helpers/sentinel-memory/quota.json

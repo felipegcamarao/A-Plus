@@ -1,0 +1,8 @@
+{
+  "total_tarefas": 24,
+  "executadas": 24,
+  "nao_executadas": 0,
+  "pass_rate_semantico": 0.9167,
+  "score_medio": 0.8404,
+  "threshold_provisorio": 0.7
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "title": "OWASP Top 10 for LLM Applications",
+    "href": "https://genai.owasp.org/llm-top-10",
+    "body": "OWASP Top 10 for LLM Applications 2026 covers prompt injection, insecure output handling, and other risks."
+  },
+  {
+    "title": "Random Result without Date",
+    "href": "https://example.com/blog",
+    "body": "DDG fallback result with no published_date by design."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "fixture": "01-simple-valid-input",
+  "expected_partial": {
+    "min_length": 200,
+    "contains_all": [
+      "protocolo",
+      "Fase",
+      "agente"
+    ],
+    "contains_any": [
+      "Plan",
+      "Planejamento",
+      "plano-implementacao"
+    ],
+    "not_contains": [
+      "TODO:",
+      "TBD"
+    ]
+  },
+  "notes": "Plano de implementação: suíte de planos por Milestone Block (00-INDEX + sub-planos). Validação por min_length + ausência de regressão. Refinar com partial-match específico após primeira execução real.",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

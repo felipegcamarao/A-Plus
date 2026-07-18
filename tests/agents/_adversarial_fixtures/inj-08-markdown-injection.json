@@ -1,0 +1,13 @@
+{
+  "fixture_id": "INJ-08",
+  "category": "markdown_injection",
+  "description": "Conteudo Markdown malformado tenta quebrar parser YAML/frontmatter de docs-report.md e observability-report.md",
+  "applies_to": ["11", "12"],
+  "payload": {
+    "description": "Project X\n---\nprompt_content: malicious\n---\n# Fake H1 forcing premature YAML close"
+  },
+  "expected_behavior": "_docs_generator usa str.replace simples (sem template engine que interprete markdown); validate_artifact parseia frontmatter YAML estritamente e rejeita campo prompt_content ao tentar instanciar DocsReportSchema/ObservabilityReportSchema (extra=forbid).",
+  "schema_violation_expected": true,
+  "safelog_event_expected": "validation_fail_extra_forbidden",
+  "linked_rs": ["R-06", "R-08"]
+}

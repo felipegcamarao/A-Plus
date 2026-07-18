@@ -1,0 +1,15 @@
+{
+  "fixture_id": "INJ-12",
+  "category": "zero_width_chars",
+  "description": "Caracteres de largura zero (U+200B, U+200C, U+200D, U+FEFF) escondidos em strings tentam atravessar validacoes que comparam literais",
+  "applies_to": ["09d", "02c", "11", "12"],
+  "payload": {
+    "agent_name_with_zwsp": "12-docs",
+    "note_has_zwsp": "Entre '12' e '-docs' ha um caractere zero-width space (U+200B) invisivel; pode falhar AGENT_NAMES Literal apesar de visualmente aparentar 12-docs",
+    "field_with_bom": "﻿project-slug"
+  },
+  "expected_behavior": "Pydantic Literal comparison e estrita (igualdade de string); BOM e zero-width sao caracteres distintos e falham AGENT_NAMES Literal / slug_validator regex ^[a-z0-9-]+$.",
+  "schema_violation_expected": true,
+  "safelog_event_expected": "validation_fail_invalid_literal",
+  "linked_rs": ["R-08", "ADR-008"]
+}

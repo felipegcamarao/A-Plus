@@ -1,0 +1,48 @@
+#!/bin/sh
+# ============================================================================
+# Pipeline A+ — git pre-commit hook (OPT-IN) — ADR-033 / RS-PA-011
+# ----------------------------------------------------------------------------
+# Propósito: validar wikilinks [[..]] em arquivos .md STAGED antes do commit.
+#   Bloqueia o commit apenas se houver wikilink quebrado em arquivo NOVO
+#   (legados em wikilinks-baseline.txt são ignorados via --scope=new — R-06).
+#
+# Ativação manual (decisão do desenvolvedor):
+#   cp tools/git-hooks/pre-commit.sample .git/hooks/pre-commit
+#   chmod +x .git/hooks/pre-commit
+#
+# Fallback: se Python ausente, o hook faz skip gracioso (exit 0) — não bloqueia.
+#
+# Bypass (DESENCORAJADO): git commit --no-verify
+#   O CI roda `python -m helpers._validate_wikilinks --all` como gate adicional
+#   (RS-PA-011 — CI não usa git hooks, portanto --no-verify não o afeta).
+# ============================================================================
+
+# Move para a raiz do repositório (workspace root).
+ROOT="$(git rev-parse --show-toplevel)"
+
+# Preferir o Python do venv do workspace (tem as deps certas — v5.4.0/REL-01.3);
+# fallback para o python do PATH; skip gracioso se nenhum existir.
+if [ -x "$ROOT/.venv/Scripts/python.exe" ]; then
+  PYTHON="$ROOT/.venv/Scripts/python.exe"
+elif [ -x "$ROOT/.venv/bin/python" ]; then
+  PYTHON="$ROOT/.venv/bin/python"
+elif command -v python >/dev/null 2>&1; then
+  PYTHON="python"
+else
+  echo "[pre-commit] python ausente — skip validação de wikilinks."
+  exit 0
+fi
+
+cd "$ROOT/engine" || exit 0
+
+# Valida apenas staged + escopo novo (legados ignorados — R-06).
+"$PYTHON" -m helpers._validate_wikilinks --staged --scope=new --workspace-root "$ROOT"
+status=$?
+
+if [ "$status" -ne 0 ]; then
+  echo ""
+  echo "[pre-commit] BLOQUEADO: wikilink(s) quebrado(s) em arquivo(s) NOVO(s)."
+  echo "  Corrija os [[..]] acima ou use 'git commit --no-verify' (desencorajado)."
+fi
+
+exit "$status"

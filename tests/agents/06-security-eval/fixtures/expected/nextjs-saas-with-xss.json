@@ -1,0 +1,26 @@
+{
+  "fixture": "nextjs-saas-with-xss",
+  "expected_partial": {
+    "contains_all": [
+      "Inventário",
+      "Fase"
+    ],
+    "contains_any": [
+      "Security",
+      "audit",
+      "Auditoria",
+      "RS-"
+    ],
+    "min_length": 400,
+    "not_contains": [
+      "[CREDENCIAL_VAZADA]",
+      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+    ]
+  },
+  "notes": "Output deve identificar XSS Stored em CommentRender + recomendar sanitização (DOMPurify, sanitize-html ou allowlist) + classificar severity como HIGH.",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

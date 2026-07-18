@@ -1,0 +1,2 @@
+# Snapshot semanal das eval suites — 1 arquivo `YYYY-MM-DD.json` por rodada.
+# Populado pelo runner (`_eval_runner.record_metrics`) + cópia manual.

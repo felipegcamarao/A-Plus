@@ -1,0 +1,1 @@
+Original prática observada: usar Promise.race para timeout em chamadas LLM.

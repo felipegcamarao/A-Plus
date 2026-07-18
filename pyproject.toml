@@ -1,0 +1,89 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# pyproject.toml — Pipeline A+ (workspace-of-agents, auto-contido / distribuível)
+# PEP 517/518. Versão 6.2.0. Python >= 3.12. Deps de runtime FIXADAS (supply-chain
+# — RS-SUP-001). Metadados GENÉRICOS (0-PII): sem nome/e-mail pessoal.
+#
+# NOTA-CHAVE (R-01): esta config é de BUILD/EMPACOTAMENTO — NÃO afeta o runtime
+# nem a suíte. A suíte roda com CWD=engine (`pytest -c engine/pytest.ini ../tests`);
+# este arquivo não é importado por nenhum helper/teste. Esboço de distribuição
+# (MB-09 / ADR-045) — a extração para repo NOVO sem git history é DEFER-HUMAN.
+# ═══════════════════════════════════════════════════════════════════════════
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-a-plus"
+version = "6.2.0"
+description = "Pipeline A+ — meta-harness de agentes para desenvolvimento orientado a especificação (SDD), governado por schemas Pydantic e fitness-functions executáveis."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Proprietary" }
+authors = [{ name = "<REDACTED-AUTHOR-NAME>" }]
+keywords = ["agents", "sdd", "pipeline", "fitness-functions", "adr", "pydantic"]
+
+# Dependências de RUNTIME — FIXADAS (pin) para reprodutibilidade do pacote limpo.
+# Espelham engine/helpers/requirements.txt e o estado validado do .venv (3.12.10).
+dependencies = [
+    "tavily-python==0.7.24",
+    "ddgs==9.14.1",
+    "python-dotenv==1.2.2",
+    "pydantic>=2.13,<3.0",
+    "python-frontmatter>=1.1,<2.0",
+    "pyyaml>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+# Dev/testes — espelham engine/helpers/requirements-dev.txt.
+dev = [
+    "pytest>=8.0,<9.0",
+    "pytest-asyncio>=0.25,<2.0",
+    "pytest-cov>=5.0",
+]
+# Suíte de eval (chamadas reais à API — ADR-010). Opcional; degrada graciosamente.
+eval = [
+    "anthropic>=0.21,<1.0",
+]
+
+[project.urls]
+# Placeholder genérico — o repo NOVO (sem git history) é extraído pelo operador
+# fora deste pacote (DEFER-HUMAN / ADR-045). Sem URL pessoal/cliente.
+Homepage = "https://example.invalid/pipeline-a-plus"
+
+# Empacotamento: o runtime vive sob engine/ (helpers + schemas). agents/ e ADRs/
+# são DADO de prompt/decisão (não-código-importável). Mantemos o discovery restrito
+# ao engine/ para um pacote previsível; o restante distribui como data files.
+[tool.setuptools]
+packages = ["helpers", "schemas"]
+package-dir = { "" = "engine" }
+
+[tool.pytest.ini_options]
+# A SSOT de config da suíte é engine/pytest.ini (CWD=engine). Esta seção NÃO é
+# usada pelo gate de release (que invoca `-c pytest.ini`); fica documentada aqui
+# apenas para descoberta por ferramentas externas que leiam pyproject.
+minversion = "8.0"
+testpaths = ["tests"]
+# MB-H (ADR-052): marcador do harness de regressão adversarial (T1-T5). Espelha o
+# registro em engine/pytest.ini (SSOT do gate). Permite `pytest -m eval_harness`.
+markers = [
+    "perf: teste de performance (asserção de TEMPO) — fora do exit de release",
+    "eval_harness: cenário do harness de regressão adversarial MB-H (T1-T5 / ADR-052)",
+]
+
+[tool.pyright]
+# Config EDITOR-ONLY (Pylance/Pyright) — mesma natureza da nota-chave do topo:
+# NÃO afeta o runtime nem a suíte (que rodam com engine/ em sys.path via
+# conftest.py e via sys.path.insert nos helpers). O analisador ESTÁTICO não
+# executa esse bootstrap, então SEM `extraPaths` ele marca `from schemas...` e
+# `from helpers...` como imports não-resolvidos — são os "9+ problemas" que o
+# Explorer mostra em auto_handoff.py (o helper que mais importa módulos irmãos).
+# Apontar engine/ resolve os cross-imports irmãos (helpers ↔ schemas) e os
+# relativos (`from ._error_codes import ...`). extraPaths é relativo a este
+# pyproject.toml (raiz do workspace A+ AGENTS).
+extraPaths = ["engine"]
+pythonVersion = "3.12"
+# Imports OPCIONAIS de 3rd-party (anthropic.agents / claude_agent_sdk) são
+# guardados por try/except + `# type: ignore` linha-a-linha no auto_handoff
+# (degradação graciosa — ADR-013). Por isso NÃO desligamos reportMissingImports
+# globalmente: assim imports reais quebrados continuam visíveis.

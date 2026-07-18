@@ -1,0 +1,70 @@
+# Arquitetura — Pipeline A+ v5.3.0 (Higiene, Distribuicao & Workspace Self-Contained)
+
+> Diagramas Mermaid canonicos do repo-core (promovidos do staging v5.2.1 e
+> atualizados para v5.3.0). Ilustram (1) o **fluxo canonico dos 13 agentes**
+> com roteamento por fase, (2) o **workspace self-contained** (marker unico,
+> faixa `[[ADR-043]]`) e a resolucao de paths, e (3) a **governanca por
+> fitness-function** herdada da v5.2.1 (gate `G-a` de canonizacao de ADR +
+> sequencia VULN backfill->validar->DELETE).
+>
+> Wikilinks de ADR aparecem aqui em inline-code (`[[ADR-NNN]]`) por convencao
+> anti-gate (`_validate_wikilinks` ignora code-fences/backticks).
+
+## 1. Fluxo canonico dos 13 agentes (00-12) + roteamento por fase (flowchart)
+
+```mermaid
+flowchart TD
+    U["operador: ideia bruta"] --> A00["#00-Brief -> context-slug.md"]
+    A00 --> A01["#01-Brainstorm (01a..01e) -> escopo-slug.md"]
+    A01 --> A02["#02-Threat -> RS-XXX (SKIP opcional)"]
+    A02 --> A03["#03-Plan -> plano-implementacao-slug/ (00-INDEX + N sub-planos)"]
+    A03 --> A04["#04-Executor -> implementation-log-slug.md (SSOT)"]
+    A04 --> A05["#05-Test -> test-report-slug.md"]
+    A05 --> A06["#06-Security -> security-report-slug.md (gate score)"]
+    A06 --> A07["#07-Observability (OPCIONAL)"]
+    A07 --> A08["#08-Staff -> relatorio-staff-slug.md"]
+    A08 --> A09["#09-Docs (OPCIONAL) -> docs-report + docs de PRODUTO"]
+    A09 --> A10["#10-Sentinel -> sentinel-report (Dim 2.7)"]
+    A10 --> A11["#11-Review (OPCIONAL) -> review-report"]
+    A11 --> A12["#12-Retrospective (TERMINAL) -> retrospective + emit_terminal()"]
+    subgraph RT["Roteamento por fase (ADR-040/041/042)"]
+        R1["artefatos-de-fase -> History-slug/NN-Nome-slug/ (phase_dir)"]
+        R2["safelog.jsonl -> engine/ (CROSS-PROJETO, append-only)"]
+        R3["memory/ -> A+ AGENTS/memory/ (CROSS-PROJETO)"]
+    end
+    A04 -.roteia.-> R1
+    A04 -.observa.-> R2
+```
+
+## 2. Workspace self-contained (F4 / faixa ADR-043) — resolucao de paths (flowchart)
+
+```mermaid
+flowchart LR
+    M[".workspace-marker.json (UNICO) na raiz A+ AGENTS"] --> FR["find_workspace_root()"]
+    FR --> AR["_aplus_root() = find_workspace_root() / WORKSPACE_SUBDIR"]
+    SUB["WORKSPACE_SUBDIR = '' (self-contained)"] --> AR
+    AR --> P1["memory_dir() = A+ AGENTS/memory"]
+    AR --> P2["safelog_dir() = A+ AGENTS/engine"]
+    AR --> P3["phase_dir(slug, fase) = A+ AGENTS/History-slug/NN-Nome-slug"]
+    AR --> P4["adrs_dir() / agents_dir() / manual_dir()"]
+    note["antes: find_workspace_root() / 'A+ AGENTS' (dependia da pasta-pai)"] -.eliminado.-> AR
+```
+
+## 3. Governanca por fitness-function (gate G-a + VULN backfill->DELETE) — herdada v5.2.1
+
+```mermaid
+flowchart TD
+    A["impl-log #04 + agents/**/*.md citam ADR-NNN"] --> B["test_adr_canonization.py (G-a)"]
+    B --> C{"existe ADRs/ADR-NNN*.md ?"}
+    C -->|"sim"| D["dangling-ADR = 0 (gate verde)"]
+    C -->|"nao (fora do baseline)"| E["FALHA o gate (controle negativo BITE)"]
+    F["canonizacao: ADR-034..042 fisicos (13 -&gt; 22)"] --> C
+    D --> H["GAP-NEW-096 FECHADO + mantido fechado a cada gate (R-01)"]
+```
+
+---
+
+*Promovido do staging `#09-Docs` v5.2.1 e atualizado para v5.3.0 pelo #04-Executor
+(MB-03 / F2 docs). ADRs referenciados:* `[[ADR-040]]` *(phase_dir SSOT) ·*
+`[[ADR-041]]` *(safelog engine/) ·* `[[ADR-042]]` *(#08-Staff roteado) ·*
+`[[ADR-043]]` *(workspace self-contained — faixa reservada, canonizacao em MB-10).*

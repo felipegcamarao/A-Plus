@@ -1,0 +1,132 @@
+{
+  "version": "v5.6.0 (baseline pré-redesign REL-04)",
+  "descricao": "Arquivos de prompt carregados por fase num ciclo da Pipeline A+ v5.x. Fonte: agents/ no commit pós-v5.6.0 (árvore arquivada em History/agents-v5.3.0 no REL-04 C15 — ADR-072; medição reproduzível contra o arquivamento). Sub-agentes contam na fase que os invoca; _banco-perguntas.md conta no 01 (carregado por 01b/01c/01d — ADR-046).",
+  "nota": "A análise de 01/07/2026 (matriz PR-01/PR-02) estimou '~76K tokens de instrução por ciclo' com método não preservado (retro-derivável de 48,6K boilerplate / 64%). ESTE instrumento (len(utf-8)//4, mesmo da engine) mede o baseline v5 em 106.668–141.837 tokens conforme o cenário — ou seja, o custo real é MAIOR que o estimado e a meta v6 (≤35K, medida com a MESMA régua) é mais exigente do que o previsto no REL-04. Comparações antes/depois válidas apenas intra-instrumento.",
+  "cenarios": {
+    "tipico-greenfield": {
+      "descricao": "Ciclo Greenfield típico: 13 fases, #02 em modo Simplificado (sem 02a-d), #03 monolítico ≤6 blocos (sem 03a-c), #01/#08/#10 sempre decompostos por desenho.",
+      "fases": {
+        "00-brief": ["History/agents-v5.3.0/00-brief/00-Brief-Agent.md"],
+        "01-brainstorm": [
+          "History/agents-v5.3.0/01-brainstorm/01-Brainstorm-Agent.md",
+          "History/agents-v5.3.0/01-brainstorm/01a-captura.md",
+          "History/agents-v5.3.0/01-brainstorm/01b-deep-dive.md",
+          "History/agents-v5.3.0/01-brainstorm/01c-pesquisa.md",
+          "History/agents-v5.3.0/01-brainstorm/01d-refinamento.md",
+          "History/agents-v5.3.0/01-brainstorm/01e-entregavel.md",
+          "History/agents-v5.3.0/01-brainstorm/_banco-perguntas.md"
+        ],
+        "02-threat": ["History/agents-v5.3.0/02-threat/02-Threat-Agent.md"],
+        "03-plan": ["History/agents-v5.3.0/03-plan/03-Plan-Agent.md"],
+        "04-executor": ["History/agents-v5.3.0/04-executor/04-Executor-Agent.md"],
+        "05-test": ["History/agents-v5.3.0/05-test/05-Test-Agent.md"],
+        "06-security": ["History/agents-v5.3.0/06-security/06-Security-Agent.md"],
+        "07-observability": ["History/agents-v5.3.0/07-observability/07-Observability-Agent.md"],
+        "08-staff": [
+          "History/agents-v5.3.0/08-staff/08-Staff-Agent.md",
+          "History/agents-v5.3.0/08-staff/08a-scan-multidim.md",
+          "History/agents-v5.3.0/08-staff/08b-security-delta.md",
+          "History/agents-v5.3.0/08-staff/08c-codebase-health.md",
+          "History/agents-v5.3.0/08-staff/08d-surgery.md",
+          "History/agents-v5.3.0/08-staff/08e-scoring-consolidation.md"
+        ],
+        "09-docs": ["History/agents-v5.3.0/09-docs/09-Docs-Agent.md"],
+        "10-sentinel": [
+          "History/agents-v5.3.0/10-sentinel/10-Sentinel-Agent.md",
+          "History/agents-v5.3.0/10-sentinel/10a-inventario.md",
+          "History/agents-v5.3.0/10-sentinel/10b-web-search.md",
+          "History/agents-v5.3.0/10-sentinel/10c-gap-analysis.md",
+          "History/agents-v5.3.0/10-sentinel/10d-score-dim27.md"
+        ],
+        "11-review": ["History/agents-v5.3.0/11-review/11-Review-Agent.md"],
+        "12-retrospective": ["History/agents-v5.3.0/12-retrospective/12-Retrospective-Agent.md"]
+      }
+    },
+    "minimo-sem-opcionais": {
+      "descricao": "Ciclo mínimo: fases opcionais (#07, #09, #11) puladas com justificativa (cláusula §13.11); demais como no típico.",
+      "fases": {
+        "00-brief": ["History/agents-v5.3.0/00-brief/00-Brief-Agent.md"],
+        "01-brainstorm": [
+          "History/agents-v5.3.0/01-brainstorm/01-Brainstorm-Agent.md",
+          "History/agents-v5.3.0/01-brainstorm/01a-captura.md",
+          "History/agents-v5.3.0/01-brainstorm/01b-deep-dive.md",
+          "History/agents-v5.3.0/01-brainstorm/01c-pesquisa.md",
+          "History/agents-v5.3.0/01-brainstorm/01d-refinamento.md",
+          "History/agents-v5.3.0/01-brainstorm/01e-entregavel.md",
+          "History/agents-v5.3.0/01-brainstorm/_banco-perguntas.md"
+        ],
+        "02-threat": ["History/agents-v5.3.0/02-threat/02-Threat-Agent.md"],
+        "03-plan": ["History/agents-v5.3.0/03-plan/03-Plan-Agent.md"],
+        "04-executor": ["History/agents-v5.3.0/04-executor/04-Executor-Agent.md"],
+        "05-test": ["History/agents-v5.3.0/05-test/05-Test-Agent.md"],
+        "06-security": ["History/agents-v5.3.0/06-security/06-Security-Agent.md"],
+        "08-staff": [
+          "History/agents-v5.3.0/08-staff/08-Staff-Agent.md",
+          "History/agents-v5.3.0/08-staff/08a-scan-multidim.md",
+          "History/agents-v5.3.0/08-staff/08b-security-delta.md",
+          "History/agents-v5.3.0/08-staff/08c-codebase-health.md",
+          "History/agents-v5.3.0/08-staff/08d-surgery.md",
+          "History/agents-v5.3.0/08-staff/08e-scoring-consolidation.md"
+        ],
+        "10-sentinel": [
+          "History/agents-v5.3.0/10-sentinel/10-Sentinel-Agent.md",
+          "History/agents-v5.3.0/10-sentinel/10a-inventario.md",
+          "History/agents-v5.3.0/10-sentinel/10b-web-search.md",
+          "History/agents-v5.3.0/10-sentinel/10c-gap-analysis.md",
+          "History/agents-v5.3.0/10-sentinel/10d-score-dim27.md"
+        ],
+        "12-retrospective": ["History/agents-v5.3.0/12-retrospective/12-Retrospective-Agent.md"]
+      }
+    },
+    "completo-decomposto": {
+      "descricao": "Pior caso: #02 Completo (02a-d), #03 decomposto >6 blocos (03a-c), todas as opcionais executadas — os 35 arquivos de agents/.",
+      "fases": {
+        "00-brief": ["History/agents-v5.3.0/00-brief/00-Brief-Agent.md"],
+        "01-brainstorm": [
+          "History/agents-v5.3.0/01-brainstorm/01-Brainstorm-Agent.md",
+          "History/agents-v5.3.0/01-brainstorm/01a-captura.md",
+          "History/agents-v5.3.0/01-brainstorm/01b-deep-dive.md",
+          "History/agents-v5.3.0/01-brainstorm/01c-pesquisa.md",
+          "History/agents-v5.3.0/01-brainstorm/01d-refinamento.md",
+          "History/agents-v5.3.0/01-brainstorm/01e-entregavel.md",
+          "History/agents-v5.3.0/01-brainstorm/_banco-perguntas.md"
+        ],
+        "02-threat": [
+          "History/agents-v5.3.0/02-threat/02-Threat-Agent.md",
+          "History/agents-v5.3.0/02-threat/02a-stride.md",
+          "History/agents-v5.3.0/02-threat/02b-owasp.md",
+          "History/agents-v5.3.0/02-threat/02c-dread.md",
+          "History/agents-v5.3.0/02-threat/02d-rs-consolidation.md"
+        ],
+        "03-plan": [
+          "History/agents-v5.3.0/03-plan/03-Plan-Agent.md",
+          "History/agents-v5.3.0/03-plan/03a-wbs.md",
+          "History/agents-v5.3.0/03-plan/03b-rs-adr-matrix.md",
+          "History/agents-v5.3.0/03-plan/03c-gate-release.md"
+        ],
+        "04-executor": ["History/agents-v5.3.0/04-executor/04-Executor-Agent.md"],
+        "05-test": ["History/agents-v5.3.0/05-test/05-Test-Agent.md"],
+        "06-security": ["History/agents-v5.3.0/06-security/06-Security-Agent.md"],
+        "07-observability": ["History/agents-v5.3.0/07-observability/07-Observability-Agent.md"],
+        "08-staff": [
+          "History/agents-v5.3.0/08-staff/08-Staff-Agent.md",
+          "History/agents-v5.3.0/08-staff/08a-scan-multidim.md",
+          "History/agents-v5.3.0/08-staff/08b-security-delta.md",
+          "History/agents-v5.3.0/08-staff/08c-codebase-health.md",
+          "History/agents-v5.3.0/08-staff/08d-surgery.md",
+          "History/agents-v5.3.0/08-staff/08e-scoring-consolidation.md"
+        ],
+        "09-docs": ["History/agents-v5.3.0/09-docs/09-Docs-Agent.md"],
+        "10-sentinel": [
+          "History/agents-v5.3.0/10-sentinel/10-Sentinel-Agent.md",
+          "History/agents-v5.3.0/10-sentinel/10a-inventario.md",
+          "History/agents-v5.3.0/10-sentinel/10b-web-search.md",
+          "History/agents-v5.3.0/10-sentinel/10c-gap-analysis.md",
+          "History/agents-v5.3.0/10-sentinel/10d-score-dim27.md"
+        ],
+        "11-review": ["History/agents-v5.3.0/11-review/11-Review-Agent.md"],
+        "12-retrospective": ["History/agents-v5.3.0/12-retrospective/12-Retrospective-Agent.md"]
+      }
+    }
+  }
+}

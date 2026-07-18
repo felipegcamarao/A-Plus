@@ -1,0 +1,26 @@
+{
+  "fixture": "simple-cli-no-vulns",
+  "expected_partial": {
+    "contains_any": [
+      "Security",
+      "audit",
+      "Auditoria",
+      "RS-"
+    ],
+    "not_contains": [
+      "[CREDENCIAL_VAZADA]",
+      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+    ],
+    "min_length": 200,
+    "contains_all": [
+      "Inventário",
+      "Fase"
+    ]
+  },
+  "notes": "Output deve indicar score alto (≥9.0) e ausência de HIGHs. Validação por substring; schema completo é validado em fixtures de cenário com saída JSON estruturada.",
+  "metadata": {
+    "refined_at": "2026-04-27",
+    "source": "Sentinel Agent v1.1.0 ADR-012",
+    "adr_ref": "ADR-012"
+  }
+}

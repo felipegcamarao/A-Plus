@@ -1,0 +1,78 @@
+name: CI — Suíte + Fitness-Functions
+
+# CI ATIVO (v5.4.0 / REL-01.2 — origem: esboço MB-09 v5.3.0, RS-SUP-001 / ADR-045).
+# Roda a suíte (R-01) e as fitness-functions (G-a / zero-poluição / wikilinks /
+# G-b lint / paths). Não é bypassável via `git commit --no-verify` (CI não usa git
+# hooks). Complementa validate-wikilinks.yml (gate dedicado, --scope=new).
+# Sem remote GitHub, a MESMA sequência roda localmente via tools/ci-local.ps1 —
+# CI é a sequência, não o hosting. Uma execução verde está documentada no CHANGELOG.
+on:
+  push:
+    branches: [main, 'release/*']
+  pull_request:
+    branches: [main]
+
+jobs:
+  suite-e-fitness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar deps fixadas (runtime + dev)
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Criar .env a partir do exemplo (smoke de onboarding)
+        # R-06: nunca usar segredo real no CI; o .env.example tem placeholders vazios.
+        # Os evals (02..12) dão SKIP sem ANTHROPIC_API_KEY/PIPELINE_EVAL_MODE.
+        run: cp .env.example .env
+
+      - name: Suíte (R-01) — CWD=engine
+        working-directory: engine
+        run: pytest -c pytest.ini ../tests -q
+
+      - name: Fitness — G-a (canonização de ADR)
+        working-directory: engine
+        run: pytest -c pytest.ini ../tests/test_adr_canonization.py -q --no-cov
+
+      - name: Fitness — zero-poluição (0 órfãos / 0 leaks)
+        working-directory: engine
+        run: pytest -c pytest.ini ../tests/helpers/test_zero_poluicao.py -q --no-cov
+
+      - name: Fitness — wikilinks (--scope=new, EXIT 0)
+        working-directory: engine
+        run: python -m helpers._validate_wikilinks --scope=new
+
+      - name: Fitness — G-b lint (sem [[ADR-NNN]] bare na prosa)
+        working-directory: engine
+        run: python -m helpers._validate_wikilinks --lint-bare-adr
+
+      - name: Fitness — paths self-contained
+        working-directory: engine
+        run: pytest -c pytest.ini ../tests/helpers/test_paths.py -q --no-cov
+
+      # Gate de SLO (v6.2.0 / REL-06.5, RS-SLO-007): o alarme MORDE via teste
+      # NEGATIVO sobre fixture SINTÉTICA (violação → slo_report exit ≠ 0;
+      # dentro do SLO → exit 0) — NUNCA enforcing contra o safelog real
+      # (o histórico anterior à instrumentação de custo/latência violaria os SLOs para sempre).
+      - name: Gate SLO (RS-SLO-007) — teste negativo, o alarme morde
+        working-directory: engine
+        run: pytest -c pytest.ini ../tests/test_slo_report.py -q --no-cov
+
+      # Cadência sobre o safelog real: RODA E REPORTA (violação histórica é
+      # impressa; exit 0 por design via --report-only; nunca decorativo-mudo).
+      - name: SLO report — safelog real (report-only, cadência)
+        working-directory: engine
+        run: python -m helpers.slo_report --report-only
+
+      # apoio-c3 (auditoria 2026-07-11): suíte da ferramenta de campo do
+      # discovery C3 (42 testes, stdlib pura) — estava fora de todos os gates.
+      # Sem -c pytest.ini: usa o rootdir/config do próprio apoio-c3.
+      - name: apoio-c3 — suíte da ferramenta de campo (discovery C3)
+        working-directory: engine
+        run: pytest ../apoio-c3/tests -q --no-cov -p no:cacheprovider

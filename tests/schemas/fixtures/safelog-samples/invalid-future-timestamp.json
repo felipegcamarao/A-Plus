@@ -1,0 +1,13 @@
+{
+  "run_id": "4a1f6e84-ed64-40f0-ab62-76a0c4269719",
+  "agent_name": "12-retrospective",
+  "phase": "Closing",
+  "step": "consolidate-metrics",
+  "status": "success",
+  "tokens_in": 3000,
+  "tokens_out": 800,
+  "latency_ms": 5000,
+  "artifact_paths": [],
+  "error_code": null,
+  "timestamp": "2099-01-01T00:00:00Z"
+}

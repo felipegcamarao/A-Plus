@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "criado_por": "05-Test-Agent",
+    "projeto": "Sentinel Agent",
+    "data": "2026-04-25",
+    "descricao": "Resposta Tavily representativa com 2 results — domínio verified + unverified"
+  },
+  "results": [
+    {
+      "title": "Building Effective AI Agents — Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "content": "Building effective agents requires careful prompt engineering, sandboxed tool use, and graceful error handling.",
+      "published_date": "2026-01-15"
+    },
+    {
+      "title": "Random Blog Post on Agents",
+      "url": "https://random-blog.example.com/agents-2026",
+      "content": "Some content about agents from an unverified source.",
+      "published_date": null
+    }
+  ]
+}

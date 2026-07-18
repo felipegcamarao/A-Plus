@@ -1,0 +1,139 @@
+# Pipeline A+ — .gitignore workspace-of-agents (ADR-022, v4.1.0)
+# Preventivo: workspace ainda NÃO é git, mas pode virar; estas regras valem para qualquer cenário.
+
+# Secrets (R-06 — NUNCA versionar; padrões fortes mesclados do .gitignore-pai em
+# MB-09/v5.3.0 — RS-SUP-001 — para que a extração do repo NOVO não versione segredo)
+.env
+.env.*
+.env.bak-*
+*.env
+!*.env.example
+.envrc
+*.key
+*.pem
+*.pfx
+*.p12
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+secrets.json
+mcp.json
+*.secret
+
+# Ambientes virtuais (regeneráveis; nunca versionar — podem conter caches/segredos)
+.venv/
+venv/
+env/
+ENV/
+
+# SafeLog runtime (telemetria local append-only — ADR-006/041). Evidência fica
+# local e auditável; JAMAIS versionada (payloads de execução; R-06 / REL-01.1 v5.4.0).
+safelog.jsonl
+# ADR-076 (v6.2.0/MB-3): sidecars runtime do mecanismo multi-processo — lockfile
+# (sem dados) + filas por-PID transitórias (consumidas no merge). Mesma política
+# R-06 do safelog.jsonl; nenhum consumo real escondido (só runtime local).
+safelog.jsonl.lock
+safelog.jsonl.*.part
+safelog.jsonl.*.part.merging
+
+# Estado runtime mutável do quota tracker (Tavily/DDG — _quota.py). Regenerado
+# automaticamente; rastreá-lo deixaria o working tree permanentemente sujo
+# (a própria suíte o muta). Descoberto no teste negativo do REL-01.3 (v5.4.0).
+engine/helpers/sentinel-memory/quota.json
+
+# Snapshots locais (pasta-rollback do Block 01 do Pipeline A+ Pós-v4)
+*_snapshot_*.zip
+*_snapshot_pre_*
+
+# Eval suite run artifacts (claude-code-local mode — ADR-010). Cache transitório:
+# prompts emitidos + respostas capturadas + métricas por rodada. Regeneráveis e
+# volumosos (duplicam system prompts); evidência fica no commit/report, não no repo.
+.eval-runs/
+**/eval_metrics.json
+
+# Python build/cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Histórico de diffs (opcional, mas previne vazamento de baseline com secrets em paths)
+History/*.diff
+
+# IDE / OS
+.vscode/.history/
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings (ADR-024 / Bloco 02 v4.3.0)
+# CRÍTICO: settings.json local NUNCA versionado — apenas .example é SSOT (CO-PA-01 / AT-13).
+# Sandbox em _test_fixture/projeto-budget-smoke/.claude/settings.json
+# É versionado intencionalmente (smoke isolado, NÃO afeta harness do operador).
+.claude/settings.json
+.claude/workspace*.json
+!.claude/settings.json.example
+
+# Obsidian vault local UI state (Bloco 09 v4.5.0 / ADR-032)
+# workspace*.json é estado de UI local (tabs/scroll) — regenerado a cada sessão Obsidian;
+# NÃO-versionado por design para evitar ruído cross-developer. Demais .obsidian/* SÃO versionados.
+.obsidian/workspace.json
+.obsidian/workspace*.json
+
+# Trilha de audit do memory_reader (sentinel-memory/). O MESMO pattern cobre
+# DUAS casas com estados distintos — NAO confundir numa limpeza futura:
+#   raiz/sentinel-memory/        -> ORFAO de cwd errado (carry-over pre-fix
+#      PROC-04); ELIMINADO do disco na sanitizacao MB-8 v6.2.0; se reaparecer,
+#      e sintoma de helper rodado fora de engine/ (PROC-04 violado).
+#   engine/sentinel-memory/      -> destino VIVO do audit em module-mode
+#      (PROC-04 pos-fix); trilha de auditoria ATIVA — MANTER local, nunca
+#      versionar nem deletar (mesma politica do safelog — R-06).
+# (engine/helpers/sentinel-memory/ tambem casa o pattern, mas seus .md sao
+#  TRACKED — memoria Sentinel v1.x — e tracked vence ignore; so o quota.json
+#  runtime dela e ignorado pela regra dedicada acima.)
+sentinel-memory/
+
+# === repo-sanitizer-agent (ADR-011 / MV-07) — entradas canonicas ===
+.sanitizer-state.json
+.sanitizer-allow
+/Relatorios/
+audit-log.jsonl
+SANITIZATION_REPORT_*.md
+FILTER_DIFF_*.md
+node_modules/
+__pypackages__/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+dist/
+build/
+target/
+*.egg-info/
+*.pdb
+*.class
+*.o
+*.obj
+.cache/
+.parcel-cache/
+.turbo/
+.svelte-kit/
+.next/
+.nyc_output/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.terraform/
+.gradle/
+.ipynb_checkpoints/
+*.swp
+*.log
+# === fim das entradas repo-sanitizer-agent ===

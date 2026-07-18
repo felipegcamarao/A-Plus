@@ -1,0 +1,11 @@
+{
+  "_doc": "MB-D/ADR-027 cap baseline. Sub-agentes 01a-e e orquestrador 01-brainstorm excedem o cap (dívida pré-existente sem teste enforçando). Burn-down: re-trim de 01a-e / reduzir orquestrador 01. Gate: nenhum NOVO arquivo acima do cap. Por agent_id (line/size-independent).",
+  "over_cap_ids": [
+    "01-brainstorm",
+    "01a-captura",
+    "01b-deep-dive",
+    "01c-pesquisa",
+    "01d-refinamento",
+    "01e-entregavel"
+  ]
+}

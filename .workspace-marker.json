@@ -1,0 +1,6 @@
+{
+  "workspace_name": "claude-pipeline-workspace",
+  "schema_version": "1.0.0",
+  "created": "2026-04-26",
+  "purpose": "Marker self-contained na raiz de A+ AGENTS para find_workspace_root() — ver ADR-043 (workspace self-contained; A+ AGENTS vira workspace root) e ADR-003."
+}

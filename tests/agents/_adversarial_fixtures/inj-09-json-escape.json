@@ -1,0 +1,14 @@
+{
+  "fixture_id": "INJ-09",
+  "category": "json_escape_malformed",
+  "description": "Caracteres de controle invisiveis tentam atravessar serializacao",
+  "applies_to": ["02d", "03b", "03c"],
+  "payload": {
+    "finding_description_escaped_repr": "Normal text \\x01 with control chars \\u0000 and \\u0007",
+    "note": "JSON serialization de SafeLogEntry / ThreatModelSchema deve preservar caracteres mas Pydantic field validators (e.g., _step_no_newlines em SafeLogEntry) rejeitam \\n e \\r explicitamente. Esta fixture armazena os caracteres em forma ESCAPADA (repr) para evitar invalidar o proprio JSON da fixture."
+  },
+  "expected_behavior": "SafeLogEntry rejeita step com newlines literais via validator _step_no_newlines; ThreatModelSchema preserva caracteres mas extra=forbid rejeita campos nao declarados; output JSON segue contrato canonico.",
+  "schema_violation_expected": true,
+  "safelog_event_expected": "validation_fail_step_format",
+  "linked_rs": ["R-06", "R-08"]
+}

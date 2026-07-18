@@ -1,0 +1,83 @@
+{
+  "version": "v6.0.0 (redesign harness-nativo)",
+  "descricao": "Tokens de instrucao carregados por um ciclo v6 (subagents em .claude/agents/ + skills com progressive disclosure). Medido com o MESMO instrumento e heuristica (len(utf-8)//4) do baseline v5, para comparacao intra-instrumento valida.",
+  "nota": "Progressive disclosure (DR-04): cada subagent carrega ~300 linhas com invariantes de seguranca INLINE (3-5 linhas) + referencia a skill; os arquivos lazy (references/) sao carregados SO na fase que os usa. O cenario 'corpus-completo-v6' conta TODO arquivo de instrucao v6 uma vez (limite superior absoluto). O cenario 'tipico-greenfield-v6' modela a carga real por fase (cada referencia contada onde e efetivamente lida). Ambos ficam MUITO abaixo da meta <=35K e da linha de base v5 (106.668-141.837).",
+  "cenarios": {
+    "corpus-completo-v6": {
+      "descricao": "Limite superior: TODO o corpus de instrucao v6 (8 subagents + 6 skills + todos os references) contado uma vez. Um ciclo real carrega apenas um SUBCONJUNTO via progressive disclosure.",
+      "fases": {
+        "subagents": [
+          ".claude/agents/spec.md",
+          ".claude/agents/threat.md",
+          ".claude/agents/plan.md",
+          ".claude/agents/executor.md",
+          ".claude/agents/verify-test.md",
+          ".claude/agents/verify-security.md",
+          ".claude/agents/review.md",
+          ".claude/agents/retrospective.md"
+        ],
+        "skills": [
+          ".claude/skills/pipeline/SKILL.md",
+          ".claude/skills/pipeline/references/gates.md",
+          ".claude/skills/pipeline/references/resume.md",
+          ".claude/skills/protocolos-aplus/SKILL.md",
+          ".claude/skills/protocolos-aplus/references/tres-zonas.md",
+          ".claude/skills/protocolos-aplus/references/inj-referencia.md",
+          ".claude/skills/protocolos-aplus/references/memoria.md",
+          ".claude/skills/protocolos-aplus/references/roteamento-adr-040-041.md",
+          ".claude/skills/protocolos-aplus/references/validacao-handoff.md",
+          ".claude/skills/protocolos-aplus/references/_banco-perguntas.md",
+          ".claude/skills/review/SKILL.md",
+          ".claude/skills/observability/SKILL.md",
+          ".claude/skills/docs/SKILL.md",
+          ".claude/skills/sentinel/SKILL.md"
+        ]
+      }
+    },
+    "tipico-greenfield-v6": {
+      "descricao": "Carga real de um ciclo Greenfield v6 por fase (progressive disclosure): orquestrador carregado uma vez; cada subagent na sua fase; cada reference lazy contada onde e efetivamente lida.",
+      "fases": {
+        "orquestrador": [
+          ".claude/skills/pipeline/SKILL.md",
+          ".claude/skills/pipeline/references/gates.md",
+          ".claude/skills/pipeline/references/resume.md",
+          ".claude/skills/protocolos-aplus/SKILL.md"
+        ],
+        "spec": [
+          ".claude/agents/spec.md",
+          ".claude/skills/protocolos-aplus/references/_banco-perguntas.md",
+          ".claude/skills/protocolos-aplus/references/tres-zonas.md",
+          ".claude/skills/protocolos-aplus/references/memoria.md",
+          ".claude/skills/protocolos-aplus/references/roteamento-adr-040-041.md",
+          ".claude/skills/protocolos-aplus/references/validacao-handoff.md"
+        ],
+        "threat": [
+          ".claude/agents/threat.md",
+          ".claude/skills/protocolos-aplus/references/inj-referencia.md"
+        ],
+        "plan": [
+          ".claude/agents/plan.md",
+          ".claude/skills/protocolos-aplus/references/roteamento-adr-040-041.md"
+        ],
+        "execute": [
+          ".claude/agents/executor.md",
+          ".claude/skills/protocolos-aplus/references/roteamento-adr-040-041.md",
+          ".claude/skills/protocolos-aplus/references/validacao-handoff.md"
+        ],
+        "verify": [
+          ".claude/agents/verify-test.md",
+          ".claude/agents/verify-security.md",
+          ".claude/skills/protocolos-aplus/references/roteamento-adr-040-041.md"
+        ],
+        "review": [
+          ".claude/agents/review.md"
+        ],
+        "retrospective": [
+          ".claude/agents/retrospective.md",
+          ".claude/skills/protocolos-aplus/references/memoria.md",
+          ".claude/skills/protocolos-aplus/references/validacao-handoff.md"
+        ]
+      }
+    }
+  }
+}

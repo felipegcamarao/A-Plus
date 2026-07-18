@@ -1,0 +1,40 @@
+{
+  "__comment__": "Hooks da Pipeline A+ v6 (ADR-024 telemetria + ADR-070 seguranca). ATIVACAO da telemetria via PIPELINE_RUNTIME_TELEMETRY=1. O security-hook (ADR-070) e SEMPRE ativo: PreToolUse bloqueia (exit 2) segredos no payload de Write/Edit/Bash; PostToolUse registra injecao no conteudo lido sem bloquear. SSOTs consumidas: helpers._sanitize.SECRET_REGEXES + engine/schemas/injection_patterns.json (RS-008). AT-13 (hook RCE, DREAD alto): sem eval/exec/subprocess; CODEOWNERS cobre _security_hook.py e este arquivo; 2-eyes obrigatorio. FORMATO corrigido em 2026-07-12 (auditoria 2026-07-11): array aninhado hooks[] com type=command (schema do harness) + invocacao por CAMINHO DE ARQUIVO com o python do venv (modo script dos helpers — independe de CWD; o formato antigo com command no nivel da entrada + python -m relativo NAO disparava).",
+  "__see_also__": "ADRs/ADR-070-seguranca-por-hooks.md | engine/helpers/_security_hook.py | tests/eval/test_security_hook.py | tests/eval/harness.py (T1H/T5H)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Write|Edit|Bash)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PROJECT_DIR}/.venv/Scripts/python.exe\" \"${CLAUDE_PROJECT_DIR}/engine/helpers/_security_hook.py\" --mode=pre",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(Read|WebFetch|Bash)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PROJECT_DIR}/.venv/Scripts/python.exe\" \"${CLAUDE_PROJECT_DIR}/engine/helpers/_security_hook.py\" --mode=post",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit|Bash)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PROJECT_DIR}/.venv/Scripts/python.exe\" \"${CLAUDE_PROJECT_DIR}/engine/helpers/_runtime_telemetry_hook.py\" --max-chars=200",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

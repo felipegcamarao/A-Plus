@@ -1,0 +1,12 @@
+{
+  "run_id": "4a1f6e84-ed64-40f0-ab62-76a0c4269719",
+  "agent_name": "03-plan",
+  "phase": "F03",
+  "step": "draft-adrs",
+  "status": "success",
+  "tokens_in": 5000,
+  "tokens_out": 1200,
+  "latency_ms": 8000,
+  "prompt_content": "Você é um agente de planejamento. Receba o context...",
+  "timestamp": "2026-04-26T16:00:00Z"
+}

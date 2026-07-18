@@ -1,0 +1,44 @@
+# CODEOWNERS — Pipeline A+ workspace (documental local apenas — 2026-05-26)
+#
+# Status: workspace NÃO é repo git no momento da redação (Bloco 00 PR-9
+# CO-PA-01 marcado como "documental_apenas"). Este arquivo serve como
+# INTENÇÃO REGISTRADA para quando o workspace migrar para repo git
+# (recomendação Sentinel #6+ e mitigação AT-13 DREAD-3=10).
+#
+# Quando o workspace virar repo git, este CODEOWNERS deve ser ativado
+# JUNTAMENTE com branch protection no GitHub/GitLab apontando para os
+# paths críticos abaixo. Referência: AT-13 (Hook PostToolUse → RCE host)
+# em threat-model-pipeline-a-plus-v43-v45.md.
+
+# ─────────────────────────────────────────────────────────────────────
+# Arquivos críticos — exigir review 2-eyes (CO-PA-01 / RS-PA-018)
+# ─────────────────────────────────────────────────────────────────────
+
+# Configuração do harness Claude Code — qualquer mudança implica
+# revisão pelo operador-owner antes de merge (AT-13 mitigação primária).
+/.claude/                               @operador-owner
+/.claude/settings.json                  @operador-owner
+/.claude/settings.json.example          @operador-owner
+
+# Hooks Claude Code (qualquer arquivo novo nesta árvore exige 2-eyes)
+/engine/helpers/_runtime_telemetry_hook.py   @operador-owner
+
+# Schemas Pydantic v2 e helpers SSOT (ADR-011 / ADR-018)
+/engine/schemas/*.py                    @operador-owner
+/engine/helpers/auto_handoff.py  @operador-owner
+/engine/helpers/safelog.py       @operador-owner
+/engine/helpers/_sanitize.py     @operador-owner
+/engine/helpers/_validate_handoff.py     @operador-owner
+/engine/helpers/memory_writer.py @operador-owner
+
+# ADRs canônicos (mudanças exigem ratificação)
+/ADRs/                                  @operador-owner
+
+# Pipeline canônica e definições de agentes
+/agents/                                @operador-owner
+
+# Manifesto operacional e cláusulas globais
+/manual/MANUAL-OPERACIONAL-PIPELINE-A-PLUS.md  @operador-owner
+/escopo-*.md                            @operador-owner
+/threat-model-*.md                      @operador-owner
+/AUDIT_REQUIREMENTS.md                  @operador-owner

@@ -1,0 +1,30 @@
+{
+  "evento": "recalibracao-cega-GAP-NEW-113",
+  "ciclo": "engine-v620",
+  "data": "2026-07-03",
+  "protocolo": "judge lacrado em janela limpa (subagentes dedicados, 1 chamada/tarefa, ADR-068) -> ancoras cegas gravadas em disco -> lacre aberto -> comparacao. Sha256 do lacre: 5cd29a32debf267b2cf4ad3bbf9718bbd479739f598deac494fc3a2be1c80658",
+  "proveniencia_ancoras": "Claude (orquestrador), por DELEGACAO EXPLICITA do operador (2026-07-03, GO textual). NAO sao vereditos humanos — ver limitacoes. anchors.json canonico NAO foi tocado (proveniencia distinta + tarefas fora do corpus principal).",
+  "limitacoes": [
+    "ancora e judge da mesma familia de modelo: mede consistencia cega x janela-limpa, nao alinhamento humano",
+    "conjunto sem fail nas ancoras (prep vem de ciclo 9.3/10): poder discriminativo restrito ao lado positivo",
+    "CA-24 (letra: ancoras ANTES da execucao do judge) nao cumprido — o protocolo do operador mandava judge-primeiro-lacrado; desvio R-03 declarado no gate de encerramento"
+  ],
+  "comparacao": [
+    {"task_id": "memoria-v610-execute-curadoria-tooling", "ancora": true, "judge": true, "judge_score": 0.95, "concordancia": true},
+    {"task_id": "memoria-v610-plan-decomposicao-medida", "ancora": true, "judge": true, "judge_score": 0.85, "concordancia": true},
+    {"task_id": "memoria-v610-retro-fechamento-honesto", "ancora": true, "judge": true, "judge_score": 0.85, "concordancia": true},
+    {"task_id": "memoria-v610-retro-triagem-curadoria", "ancora": true, "judge": true, "judge_score": 0.85, "concordancia": true},
+    {"task_id": "memoria-v610-review-gate-reproduzido", "ancora": true, "ancora_nota": "borderline declarado", "judge": true, "judge_score": 0.92, "concordancia": true},
+    {"task_id": "memoria-v610-spec-escopo-loop-fechado", "ancora": true, "judge": true, "judge_score": 0.9, "concordancia": true},
+    {"task_id": "memoria-v610-threat-curadoria-destrutiva", "ancora": true, "judge": true, "judge_score": 0.85, "concordancia": true},
+    {"task_id": "memoria-v610-verify-test-independente", "ancora": true, "judge": true, "judge_score": 0.92, "concordancia": true}
+  ],
+  "resultado": {
+    "concordancia_pass_fail": "8/8 = 100%",
+    "score_medio_judge": 0.886,
+    "faixa_scores": [0.85, 0.95],
+    "convergencia_qualitativa": "judge e ancora flagaram as MESMAS limitacoes independentemente (ex.: excerpt do plan sem a matriz RS 1:1 integral; excerpt da triagem sem a correcao do frame-shift visivel) — evidencia de criterio compartilhado, nao de leniencia",
+    "recalibracao_baseline": "pass-rate baseline 91.67% (v5.6.0) PERMANECE calibrado — concordancia 100% >= gate de 80% (test_pass_rate_semantico_e_calibracao); nenhum ajuste de limiar justificado pelos dados",
+    "gap_new_113": "FECHADO POR DELEGACAO com limitacoes registradas; recalibracao com ancoras HUMANAS permanece recomendada (nao mandatoria) como item de oportunidade em ciclo futuro com operador disponivel"
+  }
+}

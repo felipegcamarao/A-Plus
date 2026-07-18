@@ -1,0 +1,21 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# requirements.txt — Pipeline A+ (top-level CONSOLIDADO / RS-SUP-001)
+# Superfície canônica de instalação do pacote distribuível (v5.3.0).
+# Deps de RUNTIME FIXADAS (supply-chain). Espelha a seção [project.dependencies]
+# do pyproject.toml e o estado validado do .venv (Python 3.12.10).
+#
+# Onboarding (smoke): ver docs/onboarding-smoke.md
+#   1. python -m venv .venv && . .venv/Scripts/activate   (Windows) / source ... (POSIX)
+#   2. pip install -r requirements.txt -r requirements-dev.txt
+#   3. cp .env.example .env   (preencha TAVILY_API_KEY)
+#   4. cd engine && pytest -c pytest.ini ../tests   → suíte verde
+#
+# Compat: o split histórico engine/helpers/requirements.txt permanece (referenciado
+# por docs/testes); este top-level é a SSOT de instalação a partir da v5.3.0.
+# ═══════════════════════════════════════════════════════════════════════════
+tavily-python==0.7.24
+ddgs==9.14.1
+python-dotenv==1.2.2
+pydantic>=2.13,<3.0
+python-frontmatter>=1.1,<2.0
+pyyaml>=6.0,<7.0

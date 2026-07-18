@@ -1,0 +1,13 @@
+{
+  "run_id": "4a1f6e84-ed64-40f0-ab62-76a0c4269719",
+  "agent_name": "01-brainstorm",
+  "phase": "F01.3",
+  "step": "deep-dive-questions",
+  "status": "failure",
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "latency_ms": 120000,
+  "artifact_paths": [],
+  "error_code": "TIMEOUT",
+  "timestamp": "2026-04-26T15:01:42Z"
+}

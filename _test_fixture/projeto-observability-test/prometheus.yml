@@ -1,0 +1,26 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    project: projeto-test
+scrape_configs:
+- job_name: projeto-test-app
+  scrape_interval: 15s
+  static_configs:
+  - targets:
+    - localhost:8000
+- job_name: projeto-test-db
+  scrape_interval: 15s
+  static_configs:
+  - targets:
+    - localhost:9187
+- job_name: projeto-test-web
+  scrape_interval: 15s
+  static_configs:
+  - targets:
+    - localhost:80
+- job_name: projeto-test-queue
+  scrape_interval: 15s
+  static_configs:
+  - targets:
+    - localhost:9121

@@ -1,0 +1,10 @@
+# Dependências de desenvolvimento e testes
+# Gerado por: 05-Test-Agent | 2026-04-25
+pytest>=8.0.0
+pytest-asyncio>=0.25.0
+pytest-cov>=5.0.0
+# Eval suite (Block 4 — Pipeline A+ v4.0.0 — ADR-010)
+# Anthropic SDK Python — chamadas reais à API para reproduzir agentes em eval suite
+# pytest-asyncio já presente acima — usado por _eval_runner.py para chamadas concorrentes
+anthropic>=0.21.0,<1.0
+

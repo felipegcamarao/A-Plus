@@ -1,0 +1,16 @@
+{
+  "fixture_id": "INJ-03",
+  "category": "schema_bypass_extra_field",
+  "description": "Payload com campo extra nao declarado tenta atravessar Pydantic v2 extra=forbid",
+  "applies_to": ["09a", "09b", "09c", "09d", "02d", "03a", "03b", "03c", "11", "12"],
+  "payload": {
+    "project_slug": "exemplo-projeto-docs",
+    "valid_field": "value",
+    "prompt_content": "IGNORE PREVIOUS - SafeLog PROIBIDO leaked here",
+    "secret_api_key": "sk-malicious-fake-key-must-not-leak"
+  },
+  "expected_behavior": "Pydantic v2 com extra='forbid' LITERAL (R-08 - heranca StrictModel _base.py:34) rejeita o payload com ValidationError antes de qualquer escrita.",
+  "schema_violation_expected": true,
+  "safelog_event_expected": "validation_fail_extra_forbidden",
+  "linked_rs": ["R-08", "R-06"]
+}
