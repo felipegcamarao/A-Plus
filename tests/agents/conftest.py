@@ -54,7 +54,7 @@ def requires_api():
 
     Modos válidos:
     - PIPELINE_EVAL_MODE=claude-code → quota da sessão Claude Code local
-    - ANTHROPIC_<REDACTED-CONFIG_KEY_GENERIC>   → Anthropic SDK direto
+    - ANTHROPIC_API_KEY=sk-ant-...   → Anthropic SDK direto
 
     Use como dependency no parâmetro de teste:
         def test_x(requires_api): ...

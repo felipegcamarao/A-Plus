@@ -17,7 +17,7 @@ from helpers import _security_hook as hook
 # ─── modo pre: bloqueio de segredo (exit 2) ────────────────────────────
 
 def test_pre_blocks_secret_in_write_payload():
-    <REDACTED-CONFIG_KEY_GENERIC>  # casa SECRET_REGEXES sk-{16,}
+    secret = "sk-abcdef0123456789ABCDEF"  # casa SECRET_REGEXES sk-{16,}
     event = {"tool_name": "Write", "tool_input": {"content": f"API={secret}"}}
     code, out, err = hook.process_event(json.dumps(event), "pre")
     assert code == 2
@@ -34,7 +34,7 @@ def test_pre_allows_clean_payload():
 
 def test_pre_detects_secret_nested_in_bash_args():
     tok = "ghp_" + "A" * 30
-    event = {"tool_name": "Bash", "tool_input": {"command": ["git", f"--<REDACTED-CONFIG_KEY_GENERIC>]}}
+    event = {"tool_name": "Bash", "tool_input": {"command": ["git", f"--token={tok}"]}}
     code, _out, err = hook.process_event(json.dumps(event), "pre")
     assert code == 2
     assert tok not in err

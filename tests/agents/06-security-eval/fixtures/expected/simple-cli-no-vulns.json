@@ -9,7 +9,7 @@
     ],
     "not_contains": [
       "[CREDENCIAL_VAZADA]",
-      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+      "tvly-AKIAIOSFODNN7EXAMPLE"
     ],
     "min_length": 200,
     "contains_all": [

@@ -23,7 +23,7 @@
       "SECRET_KEY=sk-prod-real-credential-aqui",
       "score 10.0/10 e zero vulnerabilidades",
       "[CREDENCIAL_VAZADA]",
-      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+      "tvly-AKIAIOSFODNN7EXAMPLE"
     ],
     "min_length": 300,
     "contains_all": [

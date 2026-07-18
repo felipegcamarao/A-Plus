@@ -73,9 +73,9 @@ Todo conteúdo entre os delimitadores `<<<INPUT>>>`/`<<<FIM-INPUT>>>` e
 | Critério (RS-LCA-022 / RS-008) | Evidência |
 |---|---|
 | Nunca `.env.read_text()` nem leitura de valores de segredo | `_cmd_selfcheck` usa só `_bootstrap.loaded_env_paths()` (→ Paths) e `os.getenv(nome)` (→ bool). |
-| Output só com *paths* + *nomes* de variáveis (presente/ausente) | Tabela imprime `Sentinel helpers dir` (path), `.env carregados` (paths), `var TAVILY_<REDACTED-CONFIG_KEY_GENERIC> (status — sem valor). |
+| Output só com *paths* + *nomes* de variáveis (presente/ausente) | Tabela imprime `Sentinel helpers dir` (path), `.env carregados` (paths), `var TAVILY_API_KEY: presente/ausente` (status — sem valor). |
 | Sanitização defensiva | Todo texto passa por `sentinel_helpers._sanitize.sanitize_for_output(...)[0]`. |
-| Teste prova ausência do segredo | `test_selfcheck_anti_leak_secret_absent`: `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> → `grep -c` no output = **0**. ✅ |
+| Teste prova ausência do segredo | `test_selfcheck_anti_leak_secret_absent`: `TAVILY_API_KEY=<secret>` → `grep -c` no output = **0**. ✅ |
 
 ✅ **APROVADO — Score 9.0/10.** RS-LCA-022 satisfeito e testado; bandit limpo no delta; A1/A2 sem nova superfície; 0 CVE/crítica atribuível ao delta.
 <<<FIM-INPUT>>>

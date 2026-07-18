@@ -158,11 +158,11 @@ def test_project_slug_digit_hyphen_aceitos():
 @pytest.mark.parametrize(
     "leak_string",
     [
-        "Set <REDACTED-CONFIG_KEY_GENERIC> in env file please customize.",
-        "Hardcode <REDACTED-CONFIG_KEY_GENERIC> in config.py — adversarial.",
-        "Use bearer_<REDACTED-CONFIG_KEY_GENERIC> for auth — adversarial.",
-        "Configure database_<REDACTED-CONFIG_KEY_GENERIC> no env var — adversarial.",
-        "Add openai_<REDACTED-CONFIG_KEY_GENERIC> ao secrets.toml — adversarial.",
+        "Set api_key=sk-real-secret in env file please customize.",
+        "Hardcode secret=mysecret123 in config.py — adversarial.",
+        "Use bearer_token=xyz123abc for auth — adversarial.",
+        "Configure database_token=xxx no env var — adversarial.",
+        "Add openai_token=sk-yyy ao secrets.toml — adversarial.",
         "Inject prompt_content=leaked-prompt no payload adversarial.",
     ],
 )

@@ -28,7 +28,7 @@ origem:
   sessao_id: 88c22291-2baf-4f94-a537-45e78fa06124
   data: "2026-04-25T00:00:00Z"
   hash_input: 1ea06586b18e8fce1b923eff26fd8252f617f0efd4e49820e8e9bee0614e5792
-hash_content: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>ff137952cc67
+hash_content: 6c3f90f771f1cbdd1bfd2067d176c6f64c559208d55897582126ff137952cc67
 relevance_score: 0.8
 quarantine: true
 verificado_em: "2026-04-15T00:00:00Z"
@@ -478,7 +478,7 @@ origem:
   arquivo: src/seed27.md
   sessao_id: 40078e6e-8dcc-4101-aad2-ffa3df6c8a77
   data: "2026-04-25T00:00:00Z"
-  hash_input: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>a9d681623e8f98718
+  hash_input: 13d212b344128b99c4bd1f7a865348aa0bef88356658978a9d681623e8f98718
 hash_content: 63c0f6da93b344a20403da953f7a6c0cdfd1fd1f88931218c9fb33fd6a86b835
 relevance_score: 0.1
 quarantine: false
@@ -513,7 +513,7 @@ origem:
   sessao_id: 0aca1781-6f7b-45b9-934b-b9b0f956eb71
   data: "2026-04-25T00:00:00Z"
   hash_input: 72706d1c74dd4a40ee885c09d67786e3ef3f4e7e0bcae9c61ddadba2b705874e
-hash_content: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>c5170eb3d8e8781a
+hash_content: 6c39cec5a9316d7065fc44798099a08e7132d79565493172c5170eb3d8e8781a
 relevance_score: 0.1
 quarantine: false
 verificado_em: "2026-04-15T00:00:00Z"
@@ -666,7 +666,7 @@ origem:
   sessao_id: ab86a24b-c82f-46c4-9fa7-7fb9cd33fe79
   data: "2026-04-25T00:00:00Z"
   hash_input: 5852e88d87055e60d4c15c91aefe3ffce359245fa0c6831e01f76bca19e1dec8
-hash_content: fc2cf8fe4e6a42b3f826d4873a2c858772e8f8fa<REDACTED-CPF_CRU>e5838b15b5d11
+hash_content: fc2cf8fe4e6a42b3f826d4873a2c858772e8f8fa92572345605e5838b15b5d11
 relevance_score: 0.1
 quarantine: false
 verificado_em: "2026-04-15T00:00:00Z"
@@ -767,7 +767,7 @@ origem:
   arquivo: src/seed44.md
   sessao_id: 4a45ee5a-e119-4ac3-b90f-a7d7fb1d64ba
   data: "2026-04-25T00:00:00Z"
-  hash_input: bf<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+  hash_input: bf18838123599fdb3c5467c8a67e8c67be57a97d1e1cdabb2a3679c876f113bc
 hash_content: 2ea0d0f4064a435bea52f7d0aec4ea95d63c053ecfabcd04f8dccae8644f3e14
 relevance_score: 0.8
 quarantine: false
@@ -784,8 +784,8 @@ origem:
   arquivo: src/seed45.md
   sessao_id: 94156472-180d-4844-a82f-787a2688d9c3
   data: "2026-04-25T00:00:00Z"
-  hash_input: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>c8298525cd87
-hash_content: cf1<REDACTED-TELEFONE_BR><REDACTED-HIGH-ENTROPY>
+  hash_input: a4544b4c3c9a5ad00f55e7274b988f51c3e60ec3a65257416047c8298525cd87
+hash_content: cf1550854298068f1afa038629ca2edf59b339b614ab461956fa99ad1bd2e062
 relevance_score: 0.8
 quarantine: false
 verificado_em: "2025-12-26T00:00:00Z"
@@ -819,7 +819,7 @@ origem:
   sessao_id: 0d52a83f-8262-4405-ba30-dcabb4153f05
   data: "2026-04-25T00:00:00Z"
   hash_input: e28183a36b3bd1aa823af1f2c233807e0fd3812511699a2e4b3faa8b4fd88581
-hash_content: 2e<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+hash_content: 2e40606946108f61931bb124326c08cfabb1e67ac8a4e57c1c6b5873243f9ae4
 relevance_score: 0.8
 quarantine: false
 verificado_em: "2025-12-26T00:00:00Z"

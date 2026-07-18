@@ -48,7 +48,7 @@ def _origem(n: int) -> dict:
     return {
         "projeto": "curadoria-sintetica",
         "arquivo": f"lib/mod{n}.py",
-        "sessao_id": f"00000000-0000-0000-0000-<REDACTED-CPF_CRU>{n}",
+        "sessao_id": f"00000000-0000-0000-0000-00000000000{n}",
         "data": "2026-07-03T10:00:00Z",
     }
 

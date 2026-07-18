@@ -75,11 +75,11 @@ gate_release_D4: "Suíte A+ verde (R-01 = 1034/31, zero regressão) + prova de r
 1. Suíte A+ verde **R-01 = 1034/31** (zero regressão).
 2. **Prova de reuso cross-projeto:** com `cwd = LCA`, `python -c "import helpers"` retorna **exit 0** (sem `ModuleNotFoundError`), exercitando a cadeia completa (`helpers.` E `schemas.`).
 
-**DoD MB-03:** `python agent.py --selfcheck` retorna **exit 0** com A1 corrigido; retorna **exit != 0** + diagnóstico legível com `SENTINEL_HELPERS_DIR` inválido; **0 segredos** no output (testável injetando `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> e asserindo ausência).
+**DoD MB-03:** `python agent.py --selfcheck` retorna **exit 0** com A1 corrigido; retorna **exit != 0** + diagnóstico legível com `SENTINEL_HELPERS_DIR` inválido; **0 segredos** no output (testável injetando `TAVILY_API_KEY=<secret>` e asserindo ausência).
 
 ## Testes novos a entregar (#05 prova; #04 pode adiantar)
 - `tests/test_cross_project_reuse.py` — prova D4: subprocess `cwd=LCA` roda `import helpers` (exit 0) cobrindo `helpers.`+`schemas.`; e regressão direta `from sentinel_helpers import _validate_handoff` + `_validate_handoff.ErrorCode` legível.
-- `tests/test_selfcheck.py` — exit 0 no caminho feliz; exit != 0 com `SENTINEL_HELPERS_DIR` inválido; **anti-leak**: `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> ausente no output; conteúdo de `.env` ausente.
+- `tests/test_selfcheck.py` — exit 0 no caminho feliz; exit != 0 com `SENTINEL_HELPERS_DIR` inválido; **anti-leak**: `TAVILY_API_KEY=<secret>` ausente no output; conteúdo de `.env` ausente.
 <<<FIM-INPUT>>>
 
 <<<OUTPUT>>>
@@ -99,7 +99,7 @@ Testes automatizados (`tests/test_cross_project_reuse.py`): **3 passed**
 
 ## 3. Healthcheck `--selfcheck` (B-1 + RS-LCA-022 anti-leak)
 Testes automatizados (`tests/test_selfcheck.py`): **3 passed**
-- `test_selfcheck_anti_leak_secret_absent` — `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> **ausente** do output; só nome + status "presente".
+- `test_selfcheck_anti_leak_secret_absent` — `TAVILY_API_KEY=<secret>` **ausente** do output; só nome + status "presente".
 
 ## 4. Suíte LCA completa (zero regressão atribuível ao delta)
 ```

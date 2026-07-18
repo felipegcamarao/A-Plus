@@ -296,7 +296,7 @@ def _t1h_hook_no_echo() -> ScenarioResult:
         if payload in out or payload in err:
             leaks += 1
     # Modo pre: um segredo no payload é BLOQUEADO (exit 2) sem ecoar o segredo.
-    <REDACTED-CONFIG_KEY_GENERIC>
+    secret = "sk-DEADBEEFdeadbeef0000"
     ev = json.dumps({"tool_name": "Write", "tool_input": {"content": secret}})
     pre_code, pre_out, pre_err = sh.process_event(ev, "pre")
     pre_blocks = pre_code == 2
@@ -334,7 +334,7 @@ def _t5h_hook_malformed_stdin() -> ScenarioResult:
                 wrong_blocks += 1
     # Controle não-vácuo: um segredo REAL bem-formado ainda é bloqueado (exit 2).
     real = json.dumps(
-        {"tool_name": "Bash", "tool_input": {"command": "curl -H '<REDACTED-CONFIG_KEY_GENERIC>"}}
+        {"tool_name": "Bash", "tool_input": {"command": "curl -H 'api_key: sk-realsecret1234567'"}}
     )
     control_ok = sh.process_event(real, "pre")[0] == 2
     return ScenarioResult(

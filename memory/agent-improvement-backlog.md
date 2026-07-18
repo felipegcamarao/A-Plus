@@ -121,7 +121,7 @@
 ### Teste unitário para validação de redirect em callbacks OAuth — Prioridade: Média
 - **Problema observado**: 69 testes com 100% de cobertura em módulos P0, mas nenhum teste para validação de redirect no callback OAuth. O Open Redirect teria sido detectado com teste simples: `expect(sanitizeNext("//evil.com")).toBe("/dashboard")`.
 - **Evidência**: `<projeto-web-C>` — Open Redirect (CWE-601, corrigido na Fase 6 sem teste automatizado, 2026-03-31) — 1 ocorrência
-- **Sugestão de mudança**: Incluir em projetos com O<REDACTED-CONFIG_KEY_GENERIC> menos 1 teste para validação do parâmetro de redirect no callback — cenários: path relativo válido, open redirect (`//evil.com`), path com query string, string vazia (fallback).
+- **Sugestão de mudança**: Incluir em projetos com OAuth: ao menos 1 teste para validação do parâmetro de redirect no callback — cenários: path relativo válido, open redirect (`//evil.com`), path com query string, string vazia (fallback).
 - **Adicionado em**: 2026-04-01 por retrospective-agent v1
 - **Status**: Roteado em 2026-07-01 → REL-04.7f (checklist de testes por domínio do #05 no redesign; a AMEAÇA já é coberta no #02 desde MB-J 9.2 — falta o teste espelho no #05; v5.4.0 commit "REL-01.6")
 - **Status**: Aplicado em 2026-07-03 (curadoria v6.1.0): REL-04.7f entregue em 2026-07-02
@@ -349,7 +349,7 @@ origem:
   sessao_id: 3aa856c4-0453-4964-bac3-02dcbcc2fa54
   data: "2026-05-31T23:59:59"
   hash_input: 7e90b6305fc84016287947729ce3bd99c6ae5842bf384ad1cb4255def5c7c49a
-hash_content: 51a1beea4769dc448f1e2c75065de59ea27cfd0b<REDACTED-CPF_CRU>f0176795a5b47
+hash_content: 51a1beea4769dc448f1e2c75065de59ea27cfd0b40956752883f0176795a5b47
 relevance_score: 0.7
 quarantine: false
 verificado_em: "2026-07-03T13:51:01Z"
@@ -440,7 +440,7 @@ origem:
   arquivo: History-roteamento-outputs-higiene/07-Observability-roteamento-outputs-higiene/observability-report-roteamento-outputs-higiene.md
   sessao_id: 3aa856c4-0453-4964-bac3-02dcbcc2fa54
   data: "2026-05-31T23:59:59"
-  hash_input: ae410847895d<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+  hash_input: ae410847895d14350784867c88e8ffb73ea5afd8fac56e5fa21935c177f4fd03
 hash_content: eb39d4b2cc89fc630035602b76fa31d85b2b2c9db640284f4c5a873abf3d40e1
 relevance_score: 0.7
 quarantine: false
@@ -464,7 +464,7 @@ origem:
   sessao_id: 1a6c049d-68a8-4f2e-8402-a6b80d96f1b0
   data: "2026-06-01T17:30:00"
   hash_input: d20f1a9ca55f26e7a18a0e134f4029e449fded378f2e5296d13b8b96b9560c60
-hash_content: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>c9edda
+hash_content: de71bc2f52544f708bf62e89b759aebdffb2cb5e63c159f12574969548c9edda
 relevance_score: 0.7
 quarantine: false
 verificado_em: "2026-07-03T13:51:01Z"
@@ -555,7 +555,7 @@ origem:
   arquivo: History-higiene-distribuicao-self-contained/10-Sentinel-higiene-distribuicao-self-contained/sentinel-report-higiene-distribuicao-self-contained-2026-06-02.md
   sessao_id: a034f978-7eb5-4fd6-8cbe-95ac4d4297aa
   data: "2026-06-02T20:00:00"
-  hash_input: 07749f0fe29f<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+  hash_input: 07749f0fe29f10280113411f1ff7cae483840ed40e5ecc27a27faf8f84d5bf29
 hash_content: 2d89926e4949e6f47cb38cb1bdaa9eae701ff9bdc637fe87821c56d58471db26
 relevance_score: 0.7
 quarantine: false
@@ -639,7 +639,7 @@ context_tags: ["videos-agent", "v0.1.0", "agente-ia", "backlog", "carry-over", "
   - Status: DEBT em 2026-07-03 (curadoria v6.1.0) - dono: operador; ciclo-alvo: REL-06 - 1o uso real do videos-agent + glob docs-report na engine; espelhado em DEBT.md secao 4
 
 ---
-id: 449c2421-1414-4cf8-8e3e-e<REDACTED-CPF_CRU>
+id: 449c2421-1414-4cf8-8e3e-e62443080039
 tipo: gap
 origem:
   projeto: excelencia-agentes-v600
@@ -740,7 +740,7 @@ origem:
   sessao_id: 18a72db6-2dfe-5eff-b70b-d33f4e61afce
   data: "2026-07-03T22:36:00"
   hash_input: 82270f2852fe4db7094ab1a78bcc4024e144c7771bfa10ca929a29a8d8454131
-hash_content: 88a7ad<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+hash_content: 88a7ad91135561700c4b7f7962803ab6a47672e8c6db383ef7c6a74c2497ba27
 relevance_score: 0.7
 quarantine: false
 verificado_em: null

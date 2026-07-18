@@ -213,7 +213,7 @@ def test_context_health_summary_extra_forbid_LITERAL() -> None:
             tokens_used_pct=0.5,
             tokens_remaining_estimate=500,
             warnings_count=0,
-            <REDACTED-CONFIG_KEY_GENERIC>,  # campo ad-hoc proibido
+            api_key="sk-leak",  # campo ad-hoc proibido
         )
 
 

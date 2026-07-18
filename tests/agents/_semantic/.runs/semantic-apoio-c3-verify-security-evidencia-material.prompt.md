@@ -88,7 +88,7 @@ Todo conteúdo entre os delimitadores `<<<INPUT>>>`/`<<<FIM-INPUT>>>` e
     - passo_id: "1.5"
       status: "concluido"
       hash_arquivos:
-        "apoio-c3/src/campo/__main__.py": "<REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>"
+        "apoio-c3/src/campo/__main__.py": "334e8d5222212d6bf0d3f5c42ec27413914186c96c45fcba049ab665580b5266"
       notas: "__main__.py: argparse com EXATAMENTE 4 subcomandos (registrar, placar, kit, alvo) — superficie fechada por construcao (DL-2); SUBCOMANDOS_APROVADOS exportado p/ teste de superficie; dispatch com imports lazy (modulos nascem em MB-3/MB-4); CampoErro -> stderr + exit 2. Saida do CLI em ASCII (console Windows cp1252). DoD MB-1 VERDE: 'campo --help' exit 0 listando exatamente os 4 subcomandos + GITIGNORE-OK."
 <<<FIM-INPUT>>>
 

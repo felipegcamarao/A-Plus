@@ -746,7 +746,7 @@ def check_ephemeral_prefixes(
     ciclo em doc permanente = error. Baseline só diminui (INV-057-02)."""
     findings: list[LintFinding] = []
     for key in sorted(collect_ephemeral_occurrences(root) - set(baseline)):
-        rel, <REDACTED-CONFIG_KEY_GENERIC>::", 1)
+        rel, token = key.split("::", 1)
         findings.append(LintFinding(
             agent_id=rel,
             kind=KIND_EPHEMERAL,

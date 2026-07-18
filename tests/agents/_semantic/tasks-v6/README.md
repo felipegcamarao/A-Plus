@@ -14,7 +14,7 @@ verify, review, retrospective), nos MESMOS moldes das tarefas v5
 python -m pytest tests/agents/_semantic/test_semantic_eval.py -q
 
 # v6: aponta o harness para estas tarefas (mesma rubrica/judge)
-<REDACTED-HIGH-ENTROPY> \
+PIPELINE_SEMANTIC_TASKS_DIR=tests/agents/_semantic/tasks-v6 \
 PIPELINE_EVAL_MODE=claude-code \
 python -m pytest tests/agents/_semantic/test_semantic_eval.py -q
 ```

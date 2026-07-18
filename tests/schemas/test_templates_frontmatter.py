@@ -31,7 +31,7 @@ TEMPLATES = _paths.templates_dir()
 
 _FM_RE = re.compile(r"^---\s*\n(?P<yaml>.*?)\n---", re.DOTALL)
 _TPL_EXPR_RE = re.compile(r"<%.*?%>", re.DOTALL)
-_TPL_<REDACTED-CONFIG_KEY_GENERIC>
+_TPL_TOKEN = "__TPL__"
 
 # Valores schema-válidos para os campos cujo valor é um placeholder Templater.
 _SUBS = {

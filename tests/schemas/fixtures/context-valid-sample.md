@@ -24,7 +24,7 @@ pipeline_position:
   fase_atual: 4
   fase_concluidas: [0, 1, 2, 3]
   proxima_fase: 5
-run_id: "11111111-2222-3333-4444-<REDACTED-TELEFONE_BR>"
+run_id: "11111111-2222-3333-4444-555555555555"
 schema_version: "3.1.0"
 adrs: ["ADR-001", "ADR-004"]
 created_at: "2026-04-26T00:00:00"

@@ -70,9 +70,7 @@ jobs:
         working-directory: engine
         run: python -m helpers.slo_report --report-only
 
-      # apoio-c3 (auditoria 2026-07-11): suíte da ferramenta de campo do
-      # discovery C3 (42 testes, stdlib pura) — estava fora de todos os gates.
-      # Sem -c pytest.ini: usa o rootdir/config do próprio apoio-c3.
-      - name: apoio-c3 — suíte da ferramenta de campo (discovery C3)
-        working-directory: engine
-        run: pytest ../apoio-c3/tests -q --no-cov -p no:cacheprovider
+      # apoio-c3 (ferramenta de campo do discovery C3) NÃO é publicada nesta
+      # réplica pública — o subprojeto e seus dados ficam fora do espelho por
+      # privacidade. Logo, o passo `pytest ../apoio-c3/tests` foi removido aqui.
+      # No repositório privado de origem, essa suíte continua no gate.

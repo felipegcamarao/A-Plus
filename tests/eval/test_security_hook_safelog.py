@@ -53,7 +53,7 @@ def test_hook_pre_persists_trail_without_runtime_warning(tmp_path, monkeypatch):
     import helpers._paths as _paths_mod
 
     monkeypatch.setattr(_paths_mod, "safelog_dir", lambda: tmp_path)
-    <REDACTED-CONFIG_KEY_GENERIC>  # casa SECRET_REGEXES sk-{16,}
+    secret = "sk-abcdef0123456789ABCDEF"  # casa SECRET_REGEXES sk-{16,}
     event = {"tool_name": "Write", "tool_input": {"content": f"API={secret}"}}
     with warnings.catch_warnings():
         warnings.simplefilter("error")  # QUALQUER warning vira falha do teste

@@ -109,13 +109,13 @@ class TavilyClientWrapper:
     """Wrapper preguiçoso para tavily-python."""
 
     def __init__(self):
-        <REDACTED-CONFIG_KEY_GENERIC>TAVILY_API_KEY")
+        api_key = os.getenv("TAVILY_API_KEY")
         if not api_key:
             raise RuntimeError("TAVILY_API_KEY indisponivel")
         from tavily import TavilyClient as _Cli  # lazy import
         # RS-SEG-015/AT-12 (anti-SSRF): PIN do endpoint ao host fixo (TAVILY_BASE_URL),
         # nunca um host/URL derivado de payload/config — egress só para api.tavily.com.
-        self._client = _Cli(<REDACTED-CONFIG_KEY_GENERIC> api_base_url=TAVILY_BASE_URL)
+        self._client = _Cli(api_key=api_key, api_base_url=TAVILY_BASE_URL)
 
     def search(self, query: str, max_results: int = 5) -> dict:
         # RS-SEG-015/AT-13 (anti-DoS): timeout EXPLÍCITO — requisição pendurada não

@@ -99,7 +99,7 @@ origem:
   arquivo: History-memoria-v610/07-Retrospective-memoria-v610/curadoria-triagem-proposta-memoria-v610.md
   sessao_id: curadoria-v610-2026-07-03
   data: "2026-07-03T18:45:00"
-  hash_input: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+  hash_input: 24fdd497d9030a86a25c4bbbb75509682458a23f0f1293c54723c0d1f5be78e3
 hash_content: 3e87cf17a5ba2b2a12e94f4f15fb26d3a8833adfaa99fda8665629cbde9c8789
 relevance_score: 0.7
 quarantine: false
@@ -121,7 +121,7 @@ origem:
   sessao_id: curadoria-v610-2026-07-03
   data: "2026-07-03T18:45:00"
   hash_input: a121381d44e562f3c8554b8479cd8a9b80aeb2816843b34869a6344c0b9d590c
-hash_content: 7155b<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+hash_content: 7155b07808337221d0dd4e9c5ad6ad805370629bc32a6341470f95656265a72e
 relevance_score: 0.7
 quarantine: false
 verificado_em: null

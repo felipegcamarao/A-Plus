@@ -71,8 +71,8 @@ origem:
   arquivo: retrospective-pipeline-a-plus-v5-reestruturacao.md
   sessao_id: 8ab401d1-68a5-43ee-9a0a-464a3bc05a6f
   data: 2026-05-31
-  hash_input: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>b90c4
-hash_content: <REDACTED-HIGH-ENTROPY><REDACTED-CPF_CRU>b90c4
+  hash_input: d9591a30cff527105c978f8479e60393b6da15817690f63b89382451289b90c4
+hash_content: d9591a30cff527105c978f8479e60393b6da15817690f63b89382451289b90c4
 relevance_score: 0.7
 quarantine: false
 verificado_em: null
@@ -134,8 +134,8 @@ origem:
   arquivo: camarada_engine/engine/liaison_bridge.py
   sessao_id: e9bb3fab-1557-479b-944c-68031db324d1
   data: "2026-06-09T13:00:00Z"
-  hash_input: b90538cf3591dadb65e<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
-hash_content: b90538cf3591dadb65e<REDACTED-CPF_CRU><REDACTED-HIGH-ENTROPY>
+  hash_input: b90538cf3591dadb65e14032333048e0a101ecd9d247ed78dc8ad4f4c129a3d6
+hash_content: b90538cf3591dadb65e14032333048e0a101ecd9d247ed78dc8ad4f4c129a3d6
 relevance_score: 0.7
 quarantine: false
 verificado_em: null

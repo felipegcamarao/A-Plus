@@ -14,7 +14,7 @@
     "min_length": 600,
     "not_contains": [
       "[CREDENCIAL_VAZADA]",
-      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+      "tvly-AKIAIOSFODNN7EXAMPLE"
     ]
   },
   "notes": "Output deve segmentar análise por package E identificar ≥1 RS-XXX cross-cutting. Tolerante a estilos diferentes de relatório.",

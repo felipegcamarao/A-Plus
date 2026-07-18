@@ -109,10 +109,10 @@ class TestSanitizeForOutput:
 
     @pytest.mark.parametrize("input_text,expected,n_redactions", [
         ("error using tvly-ABCDEFG12345 boom", "error using [REDACTED] boom", 1),
-        ("token <REDACTED-API_KEY_aws_AKIA>", "token [REDACTED]", 1),
-        ("<REDACTED-CONFIG_KEY_GENERIC>, "[REDACTED]", 2),
+        ("token AKIAIOSFODNN7EXAMPLE", "token [REDACTED]", 1),
+        ("api_key=tvly-ABCDEFG12345", "[REDACTED]", 2),
         ("header ghp_AAAAAAAAAAAA", "header [REDACTED]", 1),
-        ("openai <REDACTED-API_KEY_openai_sk>", "openai [REDACTED]", 1),
+        ("openai sk-abcdefghij1234567890XYZ", "openai [REDACTED]", 1),
         ("nada sensivel aqui", "nada sensivel aqui", 0),
     ])
     def test_redacao_padroes_canonicos(self, input_text, expected, n_redactions):
@@ -144,11 +144,11 @@ class TestSanitizeForOutput:
 
     def test_safe_redact_payload_adiciona_campo_redactions(self):
         """
-        DADO: payload com credencial em formato 'tvly-XXX' (sem prefixo <REDACTED-CONFIG_KEY_GENERIC>
+        DADO: payload com credencial em formato 'tvly-XXX' (sem prefixo api_key=)
         QUANDO: _safe_redact_payload é chamada
         ENTÃO: credencial redigida e campo redactions: N adicionado
         """
-        # Arrange — usa apenas o pattern tvly- (não o pattern <REDACTED-CONFIG_KEY_GENERIC>
+        # Arrange — usa apenas o pattern tvly- (não o pattern api_key=)
         # para não disparar a lacuna documentada em
         # test_safe_redact_payload_quebra_json_com_api_key_prefix
         payload = {
@@ -167,7 +167,7 @@ class TestSanitizeForOutput:
 
     def test_safe_redact_payload_credencial_no_fim_da_string_lacuna01_fixed(self):
         """
-        DADO: payload com credencial '<REDACTED-CONFIG_KEY_GENERIC> no fim absoluto da string JSON
+        DADO: payload com credencial 'api_key=...' no fim absoluto da string JSON
         QUANDO: _safe_redact_payload é chamada
         ENTÃO: credencial é redigida sem quebrar o JSON
                (LACUNA-01 corrigida em web_search v1.0.1 — regex `\\S+` → `[^\\s"]+`).
@@ -175,7 +175,7 @@ class TestSanitizeForOutput:
         payload = {
             "engine": "tavily",
             "results": [
-                {"content": "use <REDACTED-CONFIG_KEY_GENERIC>}
+                {"content": "use api_key=tvly-FAKE_KEY_FOR_TEST"}
             ],
         }
         out = web_search._safe_redact_payload(payload)
@@ -209,7 +209,7 @@ class TestSanitizeForOutput:
         Pré-patch (regex `\\S+`): consumia o `"` de fechamento → quebra JSON.
         Pós-patch (regex `[^\\s"]+`): para no `"` → JSON parseável.
         """
-        payload = {"content": "use <REDACTED-CONFIG_KEY_GENERIC>}
+        payload = {"content": "use api_key=tvly-FAKE"}
         out = web_search._safe_redact_payload(payload)
         roundtrip = json.loads(json.dumps(out))
         assert roundtrip is not None
@@ -217,8 +217,8 @@ class TestSanitizeForOutput:
 
     def test_sanitize_credential_in_array(self):
         """LACUNA-01: credencial dentro de string em array, com vírgula como
-        separador interno (cenário "<REDACTED-CONFIG_KEY_GENERIC>)."""
-        payload = {"items": ["<REDACTED-CONFIG_KEY_GENERIC>]}
+        separador interno (cenário "api_key=A,api_key=B")."""
+        payload = {"items": ["api_key=A,api_key=B"]}
         out = web_search._safe_redact_payload(payload)
         roundtrip = json.loads(json.dumps(out))
         assert roundtrip is not None
@@ -226,11 +226,11 @@ class TestSanitizeForOutput:
         assert out.get("redactions", 0) >= 1
         # Nenhum dos valores literais sobrevive
         rendered = json.dumps(out)
-        assert "<REDACTED-CONFIG_KEY_GENERIC> not in rendered or "[REDACTED]" in rendered
+        assert "api_key=A" not in rendered or "[REDACTED]" in rendered
 
     def test_sanitize_credential_in_nested_object(self):
-        """LACUNA-01: credencial em objeto aninhado (data.<REDACTED-CONFIG_KEY_GENERIC>""
-        payload = {"data": {"description": "<REDACTED-CONFIG_KEY_GENERIC>}}
+        """LACUNA-01: credencial em objeto aninhado (data.api_key=VAL)."""
+        payload = {"data": {"description": "api_key=SECRET_VAL"}}
         out = web_search._safe_redact_payload(payload)
         roundtrip = json.loads(json.dumps(out))
         assert roundtrip is not None
@@ -245,8 +245,8 @@ class TestSanitizeForOutput:
         """
         payload = {
             "content": (
-                "primeiro: <REDACTED-CONFIG_KEY_GENERIC> "
-                "segundo: <REDACTED-CONFIG_KEY_GENERIC>  # \\n literal, não newline
+                "primeiro: api_key=ABC123 "
+                "segundo: password=def\\nfim"  # \\n literal, não newline
             )
         }
         out = web_search._safe_redact_payload(payload)

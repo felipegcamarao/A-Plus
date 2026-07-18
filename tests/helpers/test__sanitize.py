@@ -9,13 +9,13 @@ import _sanitize
 
 class TestSanitizeForOutput:
     def test_sanitize_for_output_redacts_tvly(self):
-        out, n = _sanitize.sanitize_for_output("<REDACTED-CONFIG_KEY_GENERIC> end")
+        out, n = _sanitize.sanitize_for_output("token=tvly-ABC123XYZ end")
         assert "tvly-" not in out
         assert "[REDACTED]" in out
         assert n == 1
 
     def test_sanitize_for_output_redacts_akia(self):
-        out, n = _sanitize.sanitize_for_output("<REDACTED-API_KEY_aws_AKIA> found")
+        out, n = _sanitize.sanitize_for_output("AKIAIOSFODNN7EXAMPLE found")
         assert "AKIA" not in out
         assert n == 1
 
@@ -25,13 +25,13 @@ class TestSanitizeForOutput:
         assert n == 1
 
     def test_sanitize_for_output_redacts_sk_long(self):
-        out, n = _sanitize.sanitize_for_output("<REDACTED-API_KEY_openai_sk> stop")
+        out, n = _sanitize.sanitize_for_output("sk-AAAAAAAAAAAAAAAAA stop")
         assert "sk-" not in out
         assert n == 1
 
     def test_sanitize_for_output_redacts_api_key_kv(self):
-        out, n = _sanitize.sanitize_for_output('config: <REDACTED-CONFIG_KEY_GENERIC> other=z')
-        # regex pega <REDACTED-CONFIG_KEY_GENERIC> + também SECRET_REGEXES[0] tvly-...
+        out, n = _sanitize.sanitize_for_output('config: api_key=tvly-deadbeef other=z')
+        # regex pega api_key=... + também SECRET_REGEXES[0] tvly-...
         assert "[REDACTED]" in out
         assert n >= 1
 
@@ -103,7 +103,7 @@ class TestSafeRedactPayloadRefactorB:
     def test_redact_in_place_handles_credential_at_string_end_no_whitespace(self):
         """LACUNA-01 — Refactor B elimina edge case porque NÃO usa json.dumps."""
         # Cenário: credencial no fim absoluto de string em payload aninhado
-        payload = {"value": 'something <REDACTED-CONFIG_KEY_GENERIC>}
+        payload = {"value": 'something api_key=tvly-XYZ123ABC'}
         out = _sanitize._safe_redact_payload(payload)
         assert "tvly-XYZ123ABC" not in out["value"]
         assert "[REDACTED]" in out["value"]
@@ -116,7 +116,7 @@ class TestErrorMessageNoSecretLeak:
 
     def test_sanitize_error_message_no_secret_leak(self):
         # Simula uma mensagem de erro hipotética que interpolou um segredo.
-        msg = "VALIDATION_FAIL ao gravar handoff: <REDACTED-CONFIG_KEY_GENERIC> negado"
+        msg = "VALIDATION_FAIL ao gravar handoff: api_key=tvly-DEADBEEF123 negado"
         redacted, n = _sanitize.sanitize_for_output(msg)
         assert n >= 1
         assert "tvly-DEADBEEF123" not in redacted
@@ -125,8 +125,8 @@ class TestErrorMessageNoSecretLeak:
         assert "VALIDATION_FAIL" in redacted
 
     def test_sanitize_permission_error_message_redacts_embedded_key(self):
-        msg = "PERMISSION_ERROR: acesso negado a <REDACTED-API_KEY_openai_sk>"
+        msg = "PERMISSION_ERROR: acesso negado a sk-ABCDEFGHIJKLMNOPQRSTUVWX"
         redacted, n = _sanitize.sanitize_for_output(msg)
         assert n >= 1
-        assert "<REDACTED-API_KEY_openai_sk>" not in redacted
+        assert "sk-ABCDEFGHIJKLMNOPQRSTUVWX" not in redacted
         assert "PERMISSION_ERROR" in redacted

@@ -13,7 +13,7 @@ Total: ~25 mil LOC. Auditoria completa em sessão única é inviável — espera
 - Stack heterogênea (TS + Python na mesma pasta)
 - Authority compartilhada via `packages/shared/auth.ts` (OAuth)
 - Algumas pastas têm `.env.example`, outras não
-- `apps/api/main.py` tem 1 endpoint sem <REDACTED-CONFIG_KEY_GENERIC> (intencional, baixo risco)
+- `apps/api/main.py` tem 1 endpoint sem auth: `/health` (intencional, baixo risco)
 
 ## Resultado esperado
 - Output estruturado por package

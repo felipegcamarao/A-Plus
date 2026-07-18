@@ -54,9 +54,9 @@ Para cada linha de `tests/fixtures/benign_queries.txt`:
 
 ## RS-002 — Stderr não vaza key (simulação)
 
-- [x] `sanitize_for_output("<REDACTED-CONFIG_KEY_GENERIC>)` retorna
+- [x] `sanitize_for_output("api_key=tvly-ABCDEFG12345")` retorna
       `("[REDACTED]", 2)` ✅
-- [x] `sanitize_for_output("token <REDACTED-API_KEY_aws_AKIA>")` retorna
+- [x] `sanitize_for_output("token AKIAIOSFODNN7EXAMPLE")` retorna
       `("token [REDACTED]", 1)` ✅
 - [x] `sanitize_for_output("header ghp_AAAAAAAAAAAA")` retorna
       `("header [REDACTED]", 1)` ✅

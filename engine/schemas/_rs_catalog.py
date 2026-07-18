@@ -430,7 +430,7 @@ RS_TOKEN_RE = re.compile(r"\bRS-(?:B\d{2}|(?:[A-Z]{2,4}-)?\d{1,3})\b")
 R_TOKEN_RE = re.compile(r"\bR-(?:\d{2}|INV\s?#?\d|OBS-\d{2}|SEQ|DEL|GIT|CANON|XX|NN)\b")
 
 
-def _normalize_r(<REDACTED-CONFIG_KEY_GENERIC> -> str:
+def _normalize_r(token: str) -> str:
     """'R-INV #1'/'R-INV#1' → 'R-INV1' (chave canônica do catálogo)."""
     return token.replace(" ", "").replace("#", "")
 

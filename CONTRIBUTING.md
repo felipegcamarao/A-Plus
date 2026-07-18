@@ -113,7 +113,7 @@ O `.env` canônico do workspace-of-agents é `./.env` — **NÃO**
 `<workspace>/.env`. Para colaboradores:
 
 1. Criar `./.env` (não-versionado — protegido pelo `.gitignore`).
-2. Adicionar `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> (e demais chaves listadas em `.env.example`).
+2. Adicionar `TAVILY_API_KEY=tvly-...` (e demais chaves listadas em `.env.example`).
 3. NÃO comitar a chave; NÃO imprimir o conteúdo em logs/relatórios (R-06).
 
 Detalhes do ADR-022 (motivação, alternativas rejeitadas, plano de remoção): ver `ADRs/`.

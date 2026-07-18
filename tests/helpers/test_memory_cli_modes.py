@@ -31,7 +31,7 @@ def _run_help(argv_prefix: list[str]) -> subprocess.CompletedProcess:
     )
 
 
-def _assert_help_ok(proc: subprocess.CompletedProcess, <REDACTED-CONFIG_KEY_GENERIC> -> None:
+def _assert_help_ok(proc: subprocess.CompletedProcess, token: str) -> None:
     assert proc.returncode == 0, (
         f"esperado exit 0, veio {proc.returncode} — stderr:\n{proc.stderr}"
     )

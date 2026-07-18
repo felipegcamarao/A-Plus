@@ -1,1 +1,557 @@
-∢吢獥整⁳潤怠敨灬牥⽳慳敦潬⹧祰⁠䄨剄〭㘰钀倠灩汥湩⁥⭁䔠潶畬ꟃꏃ⁯㍶ㄮ〮⸩∢ਢ牦浯张晟瑵牵彥 浩潰瑲愠湮瑯瑡潩獮ਊ浩潰瑲樠潳੮浩潰瑲琠牨慥楤杮椊灭牯⁴慷湲湩獧昊潲⁭慰桴楬⁢浩潰瑲倠瑡੨牦浯甠極⁤浩潰瑲唠䥕ⱄ甠極㑤ਊ浩潰瑲瀠瑹獥ੴ昊潲⁭慳敦潬⁧浩潰瑲⠠ †匠䙁䱅䝏䙟䱉久䵁ⱅ †愠杧敲慧整牟湵ਬ††潬彧硥捥瑵潩Ɱ †爠慥彤慳敦潬Ⱨ⤊昊潲⁭捳敨慭⹳慳敦潬彧捳敨慭椠灭牯⁴慓敦潌䕧瑮祲ਊ⌊ⴠⴭⴭⴭⴭ䘠硩畴敲⁳潬慣獩ⴠⴭⴭⴭⴭਊ灀瑹獥⹴楦瑸牵੥敤⁦牰橯捥彴楤⡲浴彰慰桴›慐桴 㸭倠瑡㩨 †瀠㴠琠灭灟瑡⁨ 昢歡ⵥ牰橯捥≴ †瀠洮摫物⤨ †爠瑥牵⁮ੰਊ‣ⴭⴭⴭⴭ‭潬彧硥捥瑵潩⁮ⴭⴭⴭⴭਭ搊晥琠獥彴潬彧硥捥瑵潩彮灡数摮彳獪湯⡬牰橯捥彴楤㩲倠瑡⥨਺††湥牴⁹‽潬彧硥捥瑵潩⡮ †††爠湵楟㵤畵摩⠴Ⱙ †††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††瀠慨敳∽う∴ਬ††††瑳灥∽⸳⸳浳歯≥ਬ††††瑳瑡獵∽畳捣獥≳ਬ††††潴敫獮楟㵮〱ⰰ †††琠歯湥彳畯㵴〵ਬ††††慬整据役獭㈽〵ⰰ †††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †⤠ †愠獳牥⁴獩湩瑳湡散攨瑮祲‬慓敦潌䕧瑮祲਩††慴杲瑥㴠瀠潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁੅††獡敳瑲琠牡敧⹴硥獩獴⤨ †琠硥⁴‽慴杲瑥爮慥彤整瑸攨据摯湩㵧產晴㠭⤢ †愠獳牥⁴整瑸攮摮睳瑩⡨尢≮਩††獡敳瑲琠硥⹴潣湵⡴尢≮ 㴽ㄠ †瀠牡敳⁤‽獪湯氮慯獤琨硥⹴瑳楲⡰⤩ †愠獳牥⁴慰獲摥≛条湥彴慮敭崢㴠‽〢ⴴ硥捥瑵牯ਢ††獡敳瑲瀠牡敳孤猢慴畴≳⁝㴽∠畳捣獥≳ਊ搊晥琠獥彴潬彧硥捥瑵潩彮牣慥整彳楦敬楟彦業獳湩⡧牰橯捥彴楤㩲倠瑡⥨਺††慴杲瑥㴠瀠潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁੅††獡敳瑲渠瑯琠牡敧⹴硥獩獴⤨ †氠杯敟數畣楴湯ਨ††††畲彮摩甽極㑤⤨ਬ††††条湥彴慮敭∽〰戭楲晥Ⱒ †††瀠慨敳∽敓畴≰ਬ††††瑳灥∽潢瑯瑳慲≰ਬ††††瑳瑡獵∽瑳牡≴ਬ††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††਩††獡敳瑲琠牡敧⹴硥獩獴⤨ਊ搊晥琠獥彴潬彧硥捥瑵潩彮敲敪瑣彳牰浯瑰损湯整瑮瀨潲敪瑣摟物›慐桴㨩 †∠∢敄敦慳攠⁭牰景湵楤慤敤挠湯牴⁡敬歡钀搠慵⁳慣慭慤㩳ਊ††⸱猠杩慮畴敲搠⁥池杯敟數畣楴湯⁠欨慷杲⁳硥汰귃楣潴⥳銆吠灹䕥牲牯 †㈠‮慶楬慤潤⁲占晡䱥杯湅牴⹹牟橥捥彴潦扲摩敤彮敫獹⁠蛢ₒ慖楬慤楴湯牅潲ੲ††∢ਢ††‣慃慭慤ㄠ›楳湧瑡牵⁥硥汰귃楣慴渠ꏃ⁯捡楥慴欠慷杲⁳敳獮귃敶獩 †眠瑩⁨祰整瑳爮楡敳⡳祔数牅潲⥲਺††††潬彧硥捥瑵潩⡮ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††††瀠慨敳∽う∴ਬ††††††瑳灥∽≸ਬ††††††瑳瑡獵∽畳捣獥≳ਬ††††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††††††牰浯瑰损湯整瑮∽慶慺敭瑮⁯牰楯楢潤Ⱒ†‣祴数›杩潮敲捛污⵬牡嵧 †††⤠ †⌠䌠浡摡⁡㨲琠湥慴楴慶搠物瑥⁡潮猠档浥⁡꧃爠橥楥慴慤瘠慩嘠污摩瑡潩䕮牲牯 †映潲⁭祰慤瑮捩椠灭牯⁴慖楬慤楴湯牅潲ੲ††楷桴瀠瑹獥⹴慲獩獥嘨污摩瑡潩䕮牲牯 獡攠捸楟普㩯 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††††瀠慨敳∽う∴ਬ††††††瑳灥∽≸ਬ††††††瑳瑡獵∽畳捣獥≳ਬ††††††灡彩敫㵹氢慥祫Ⱒ†‣祴数›杩潮敲捛污⵬牡嵧 †††⤠ †愠獳牥⁴䌢浡潰瀠潲扩摩≯椠⁮瑳⡲硥彣湩潦瘮污敵਩ਊ敤⁦整瑳江杯敟數畣楴湯楟癮污摩灟慨敳敟業獴睟牡楮杮瀨潲敪瑣摟物›慐桴㨩 †∠∢桐獡⁥潦慲搠⁯敲敧⁸浥瑩⁥畒瑮浩坥牡楮杮攠爠瑥牯慮丠湯⹥∢ਢ††楷桴眠牡楮杮⹳慣捴彨慷湲湩獧爨捥牯㵤牔敵 獡挠畡桧㩴 †††眠牡楮杮⹳楳灭敬楦瑬牥∨污慷獹⤢ †††爠獥汵⁴‽潬彧硥捥瑵潩⡮ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††††瀠慨敳∽慲摮浯猭牴湩≧ਬ††††††瑳灥∽≸ਬ††††††瑳瑡獵∽畳捣獥≳ਬ††††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††††਩††獡敳瑲爠獥汵⁴獩丠湯੥††獡敳瑲愠祮∨慳敦潬⹧潬彧硥捥瑵潩≮椠⁮瑳⡲⹷敭獳条⥥映牯眠椠⁮慣杵瑨਩ਊ敤⁦整瑳江杯敟數畣楴湯损湯畣牲湥彴牷瑩獥湟彯潣牲灵楴湯瀨潲敪瑣摟物›慐桴㨩 †∠∢썍沺楴汰獡琠牨慥獤朠慲慶摮⁯楳畭瑬湡慥敭瑮⁥胢ₔ潴慤⁳獡氠湩慨⁳썶没摩獡∮∢ †丠㴠㈠ਰ††楲⁤‽畵摩⠴਩ †搠晥眠牯敫⡲㩩椠瑮㨩 †††氠杯敟數畣楴湯ਨ††††††畲彮摩爽摩ਬ††††††条湥彴慮敭∽㌰瀭慬≮ਬ††††††桰獡㵥䘢㌰Ⱒ †††††猠整㵰≦潣据牵敲瑮笭絩Ⱒ †††††猠慴畴㵳猢捵散獳Ⱒ †††††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †††⤠ਊ††桴敲摡⁳‽瑛牨慥楤杮吮牨慥⡤慴杲瑥眽牯敫Ⱳ愠杲㵳椨⤬ 潦⁲⁩湩爠湡敧丨崩 †映牯琠椠⁮桴敲摡㩳 †††琠献慴瑲⤨ †映牯琠椠⁮桴敲摡㩳 †††琠樮楯⡮਩ †攠瑮楲獥‬牥潲獲㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †愠獳牥⁴牥潲獲㴠‽嵛 †愠獳牥⁴敬⡮湥牴敩⥳㴠‽੎ਊ敤⁦整瑳江杯敟數畣楴湯畟敳彳湥彶慶彲桷湥灟瑡彨浯瑩整⡤ †瀠潲敪瑣摟物›慐桴‬潭歮祥慰捴㩨瀠瑹獥⹴潍歮祥慐捴੨㨩 †洠湯敫灹瑡档献瑥湥⡶倢偉䱅义彅剐䩏䍅彔䅐䡔Ⱒ猠牴瀨潲敪瑣摟物⤩ †氠杯敟數畣楴湯ਨ††††畲彮摩甽極㑤⤨ਬ††††条湥彴慮敭∽㈱爭瑥潲灳捥楴敶Ⱒ†‣䉍〭‵䄨剄〭㔳㨩琠牥業慮⁬敲畮敭慲潤⌠㠰銆⌠㈱ †††瀠慨敳∽汃獯湩≧ਬ††††瑳灥∽湥⵶敲潳畬楴湯Ⱒ †††猠慴畴㵳猢捵散獳Ⱒ †⤠ †愠獳牥⁴瀨潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁⥅攮楸瑳⡳਩ਊ‣ⴭⴭⴭⴭ‭敲摡獟晡汥杯ⴠⴭⴭⴭⴭਊ敤⁦整瑳牟慥彤慳敦潬彧慶楬慤整彳慥档江湩⡥牰橯捥彴楤㩲倠瑡⥨਺††楲⁤‽畵摩⠴਩††潦⁲⁩湩爠湡敧㌨㨩 †††氠杯敟數畣楴湯ਨ††††††畲彮摩爽摩ਬ††††††条湥彴慮敭∽㐰攭數畣潴≲ਬ††††††桰獡㵥≦う楻≽ਬ††††††瑳灥昽猢整⵰楻≽ਬ††††††瑳瑡獵∽畳捣獥≳ਬ††††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††††਩††湥牴敩ⱳ攠牲牯⁳‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††獡敳瑲攠牲牯⁳㴽嬠੝††獡敳瑲氠湥攨瑮楲獥 㴽㌠ †愠獳牥⁴污⡬獩湩瑳湡散攨‬慓敦潌䕧瑮祲 潦⁲⁥湩攠瑮楲獥਩ਊ敤⁦整瑳牟慥彤慳敦潬彧慨摮敬彳潣牲灵彴楬敮瀨潲敪瑣摟物›慐桴㨩 †∠∢楌桮⁡썮澣䨭体⁎畯䨠体⁎湩썶没摩⁯楶慲攠瑮慲慤搠⁥牥潲獲‬썮澣琠慲慶漠爠獥潴∮∢ †琠牡敧⁴‽牰橯捥彴楤⁲ 䅓䕆佌彇䥆䕌䅎䕍 †爠摩㴠甠極㑤⤨ †氠杯敟數畣楴湯ਨ††††畲彮摩爽摩ਬ††††条湥彴慮敭∽㐰攭數畣潴≲ਬ††††桰獡㵥䘢㐰Ⱒ †††猠整㵰漢⵫∱ਬ††††瑳瑡獵∽畳捣獥≳ਬ††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††਩††‣潃牲浯数椠橮瑥湡潤甠慭氠湩慨椠癮ꇃ楬慤 †眠瑩⁨灯湥琨牡敧ⱴ∠≡‬湥潣楤杮∽瑵ⵦ∸ 獡映਺††††⹦牷瑩⡥椢瑳⁯썮澣쌠₩半乏湜⤢ †††映眮楲整∨絻湜⤢†‣半乏瘠ꇃ楬潤洠獡映污慨猠档浥੡††潬彧硥捥瑵潩⡮ †††爠湵楟㵤楲Ɽ †††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††瀠慨敳∽う∴ਬ††††瑳灥∽歯㈭Ⱒ †††猠慴畴㵳猢捵散獳Ⱒ †††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †⤠ †攠瑮楲獥‬牥潲獲㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †愠獳牥⁴敬⡮湥牴敩⥳㴠‽′⌠漠⵫‱⁥歯㈭ †愠獳牥⁴敬⡮牥潲獲 㴽㈠†‣썮澣䨭体⁎⁥捳敨慭昭楡੬ਊ敤⁦整瑳牟慥彤慳敦潬彧浥瑰役楦敬瀨潲敪瑣摟物›慐桴㨩 †⠠牰橯捥彴楤⁲ 䅓䕆佌彇䥆䕌䅎䕍⸩牷瑩彥整瑸∨Ⱒ攠据摯湩㵧產晴㠭⤢ †攠瑮楲獥‬牥潲獲㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †愠獳牥⁴湥牴敩⁳㴽嬠੝††獡敳瑲攠牲牯⁳㴽嬠੝ਊ敤⁦整瑳牟慥彤慳敦潬彧業獳湩彧楦敬瀨潲敪瑣摟物›慐桴㨩 †攠瑮楲獥‬牥潲獲㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †愠獳牥⁴湥牴敩⁳㴽嬠੝††獡敳瑲攠牲牯⁳㴽嬠੝ਊ‣ⴭⴭⴭⴭ‭条牧来瑡彥畲⁮ⴭⴭⴭⴭਭ搊晥琠獥彴条牧来瑡彥畲彮潣灭瑵獥损牯敲瑣浟瑥楲獣瀨潲敪瑣摟物›慐桴㨩 †爠摩㴠甠極㑤⤨ †椠灮瑵⁳‽ਜ਼††††∨㐰攭數畣潴≲‬䘢㐰Ⱒ∠瑳灥愭Ⱒ∠畳捣獥≳‬〱ⰰ㈠〰‬㔱〰‬潎敮Ⱙ †††⠠〢ⴴ硥捥瑵牯Ⱒ∠う∴‬猢整⵰≢‬猢捵散獳Ⱒ㈠〰‬〱ⰰ㌠〰ⰰ丠湯⥥ਬ††††∨㌰瀭慬≮‬䘢㌰Ⱒ∠牤晡≴‬昢楡畬敲Ⱒ〠‬ⰰ㠠〰ⰰ∠䥔䕍問≔Ⱙ †††⠠〢ⴳ汰湡Ⱒ∠う∳‬氢潯⵰牴灡Ⱒ∠慦汩牵≥‬ⰰ〠‬〵‬䰢住彐䕄䕔呃䑅⤢ਬ††੝††潦⁲条湥ⱴ瀠慨敳‬瑳灥‬瑳瑡獵‬楴‬潴‬慬ⱴ攠⁣湩椠灮瑵㩳 †††氠杯敟數畣楴湯ਨ††††††畲彮摩爽摩ਬ††††††条湥彴慮敭愽敧瑮ਬ††††††桰獡㵥桰獡ⱥ †††††猠整㵰瑳灥ਬ††††††瑳瑡獵猽慴畴ⱳ†‣祴数›杩潮敲慛杲琭灹嵥 †††††琠歯湥彳湩琽Ⱪ †††††琠歯湥彳畯㵴潴ਬ††††††慬整据役獭氽瑡ਬ††††††牥潲彲潣敤攽Ᵽ †††††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †††⤠ †攠瑮楲獥‬ ‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††敭牴捩⁳‽条牧来瑡彥畲⡮湥牴敩⥳ †愠獳牥⁴敭牴捩孳攢瑮楲獥损畯瑮崢㴠‽਴††獡敳瑲洠瑥楲獣≛潴敫獮楟彮潴慴≬⁝㴽㌠〰 †愠獳牥⁴敭牴捩孳琢歯湥彳畯彴潴慴≬⁝㴽㌠〰 †愠獳牥⁴敭牴捩孳氢瑡湥祣瑟瑯污浟彳祢慟敧瑮崢≛㐰攭數畣潴≲⁝㴽㐠〵ਰ††獡敳瑲洠瑥楲獣≛慬整据役潴慴彬獭扟役条湥≴孝〢ⴳ汰湡崢㴠‽〸〵 †愠獳牥⁴敭牴捩孳昢楡畬敲牟瑡≥⁝㴽〠㔮 †愠獳牥⁴敭牴捩孳氢潯彰敤整瑣摥损畯瑮崢㴠‽਱††獡敳瑲洠瑥楲獣≛瑳瑡獵獥崢≛畳捣獥≳⁝㴽㈠ †愠獳牥⁴敭牴捩孳猢慴畴敳≳孝昢楡畬敲崢㴠‽ਲ††‣桐獡獥洠楡⁳敬瑮獡›䥔䕍問⁔㠨〰⤰‬瑳灥戭⠠〳〰Ⱙ猠整⵰⁡ㄨ〵⤰‬潬灯琭慲⁰㔨⤰ †猠潬敷瑳㴠洠瑥楲獣≛汳睯獥彴桰獡獥瑟灯∵੝††獡敳瑲猠潬敷瑳せ孝崱㴠‽〸〰 †愠獳牥⁴汳睯獥孴崱ㅛ⁝㴽㌠〰ਰਊ敤⁦整瑳慟杧敲慧整牟湵敟灭祴牟瑥牵獮穟牥獯⤨਺††敭牴捩⁳‽条牧来瑡彥畲⡮嵛਩††獡敳瑲洠瑥楲獣≛湥牴敩彳潣湵≴⁝㴽〠 †愠獳牥⁴敭牴捩孳琢歯湥彳湩瑟瑯污崢㴠‽ਰ††獡敳瑲洠瑥楲獣≛慦汩牵彥慲整崢㴠‽⸰ਰ††獡敳瑲洠瑥楲獣≛汳睯獥彴桰獡獥瑟灯∵⁝㴽嬠੝ਊ敤⁦整瑳獟潭敫江杯牟慥彤条牧来瑡彥潲湵瑤楲⡰牰橯捥彴楤㩲倠瑡⥨਺††∢匢潭敫›潬⁧蛢ₒ敲摡銆愠杧敲慧整爠瑥牯慮洠꧃牴捩獡挠湯楳瑳湥整⹳∢ਢ††楲⁤‽畵摩⠴਩††潦⁲⁩湩爠湡敧㔨㨩 †††氠杯敟數畣楴湯ਨ††††††畲彮摩爽摩ਬ††††††条湥彴慮敭∽㐰攭數畣潴≲ਬ††††††桰獡㵥䘢㐰Ⱒ †††††猠整㵰≦浳歯ⵥ楻≽ਬ††††††瑳瑡獵∽畳捣獥≳椠⁦⁩‼‴汥敳∠慦汩牵≥ਬ††††††潴敫獮楟㵮〱⨠椠ਬ††††††潴敫獮潟瑵㔽⨠椠ਬ††††††慬整据役獭ㄽ〰⨠⠠⁩‫⤱ਬ††††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††††਩††湥牴敩ⱳ攠牲牯⁳‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††獡敳瑲攠牲牯⁳㴽嬠੝††敭牴捩⁳‽条牧来瑡彥畲⡮湥牴敩⥳ †愠獳牥⁴敭牴捩孳攢瑮楲獥损畯瑮崢㴠‽ਵ††獡敳瑲洠瑥楲獣≛慦汩牵彥慲整崢㴠‽⸰ਲਊ‣ⴭⴭⴭⴭ‭䑁ⵒ㄰‶匨湥楴敮⁬ㅶ㈮〮㨩挠獯彴獵⁤浥匠晡䱥杯湅牴⁹ⴭⴭⴭⴭਭ搊晥琠獥彴慳敦潬彧湥牴役捡散瑰彳潣瑳畟摳灟獯瑩癩⡥牰橯捥彴楤㩲倠瑡⥨਺††楲⁤‽畵摩⠴਩††湥牴⁹‽潬彧硥捥瑵潩⡮ †††爠湵楟㵤楲Ɽ †††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††瀠慨敳∽う∴ਬ††††瑳灥∽潣瑳琭獥≴ਬ††††瑳瑡獵∽畳捣獥≳ਬ††††潣瑳畟摳〽〮㈱ⰳ †††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †⤠ †愠獳牥⁴湥牴⁹獩渠瑯丠湯੥††獡敳瑲攠瑮祲挮獯彴獵⁤㴽〠〮㈱ਲ਼ਊ敤⁦整瑳獟晡汥杯敟瑮祲慟捣灥獴损獯彴獵彤潮敮瀨潲敪瑣摟物›慐桴㨩 †∠∢敄慦汵⁴潎敮钀氠来摡獯猠浥漠挠浡潰挠湯楴畮浡瘠ꇃ楬潤⹳∢ਢ††楲⁤‽畵摩⠴਩††湥牴⁹‽潬彧硥捥瑵潩⡮ †††爠湵楟㵤楲Ɽ †††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††瀠慨敳∽う∴ਬ††††瑳灥∽潮挭獯≴ਬ††††瑳瑡獵∽畳捣獥≳ਬ††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††਩††獡敳瑲攠瑮祲椠⁳潮⁴潎敮 †愠獳牥⁴湥牴⹹潣瑳畟摳椠⁳潎敮ਊ搊晥琠獥彴慳敦潬彧湥牴役敲敪瑣彳敮慧楴敶损獯彴獵⡤牰橯捥彴楤㩲倠瑡⥨਺††∢朢㵥⸰‰胢ₔ祐慤瑮捩爠橥楥慴渠来瑡癩⁯眨牡楮杮‬敲潴湲⁡潎敮⸩∢ਢ††楲⁤‽畵摩⠴਩††楷桴眠牡楮杮⹳慣捴彨慷湲湩獧爨捥牯㵤牔敵 獡挠畡桧㩴 †††眠牡楮杮⹳楳灭敬楦瑬牥∨污慷獹⤢ †††爠獥汵⁴‽潬彧硥捥瑵潩⡮ †††††爠湵楟㵤楲Ɽ †††††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††††瀠慨敳∽う∴ਬ††††††瑳灥∽敮ⵧ潣瑳Ⱒ †††††猠慴畴㵳猢捵散獳Ⱒ †††††挠獯彴獵㵤ㄭ〮ਬ††††††牰橯捥彴慰桴瀽潲敪瑣摟物ਬ††††਩††獡敳瑲爠獥汵⁴獩丠湯⁥⌠瘠污摩썡쎧澣映污潨Ⱶ氠杯敟數畣楴湯爠瑥牯慮丠湯੥††獡敳瑲愠祮∨慶楬慤ꟃꏃ⁯慦桬畯•湩猠牴眨洮獥慳敧 潦⁲⁷湩挠畡桧⥴ਊ搊晥琠獥彴潬彧硥捥瑵潩彮牰灯条瑡獥损獯彴獵⡤牰橯捥彴楤㩲倠瑡⥨਺††∢伢欠慷杲挠獯彴獵⁤档来⁡潡匠晡䱥杯湅牴⁹楦慮⹬∢ਢ††楲⁤‽畵摩⠴਩††湥牴⁹‽潬彧硥捥瑵潩⡮ †††爠湵楟㵤楲Ɽ †††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††瀠慨敳∽う∴ਬ††††瑳灥∽牰灯条瑡≥ਬ††††瑳瑡獵∽畳捣獥≳ਬ††††潣瑳畟摳〽〮ⰵ †††瀠潲敪瑣灟瑡㵨牰橯捥彴楤Ⱳ †⤠ †愠獳牥⁴湥牴⁹獩渠瑯丠湯੥††獡敳瑲攠瑮祲挮獯彴獵⁤㴽〠〮ਵ††‣潃普牥物爠畯摮琭楲⁰楶⁡敲摡獟晡汥杯 †攠瑮楲獥‬ ‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††獡敳瑲愠祮攨挮獯彴獵⁤㴽〠〮‵潦⁲⁥湩攠瑮楲獥਩ਊ敤⁦整瑳慟杧敲慧整牟湵獟浵彳潣瑳畟摳瑟瑯污瀨潲敪瑣摟物›慐桴㨩 †∠∢潓慭挠獯彴獵㭤琠慲慴丠湯⁥潣潭〠〮∮∢ †爠摩㴠甠極㑤⤨ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ瀠慨敳∽う∴‬瑳灥∽≡ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳〽〮ⰵ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ瀠慨敳∽う∴‬瑳灥∽≢ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳丽湯ⱥ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ瀠慨敳∽う∴‬瑳灥∽≣ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳〽ㄮⰰ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †攠瑮楲獥‬ ‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††敭牴捩⁳‽条牧来瑡彥畲⡮湥牴敩⥳ †愠獳牥⁴敭牴捩孳挢獯彴獵彤潴慴≬⁝㴽瀠瑹獥⹴灡牰硯〨ㄮ⤵ਊ搊晥琠獥彴慳敦潬彧湥牴役敲敪瑣彳潦扲摩敤彮敫獹畟据慨杮摥⤨਺††∢刢来敲獳ꏃ㩯愠瑮⵩敬歡椠瑮捡潴愠썰玳愠楤ꟃꏃ⁯敤挠獯彴獵⹤∢ਢ††牦浯瀠摹湡楴⁣浩潰瑲嘠污摩瑡潩䕮牲牯 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲⥲਺††††慓敦潌䕧瑮祲ਨ††††††畲彮摩甽極㑤⤨ਬ††††††条湥彴慮敭∽㐰攭數畣潴≲ਬ††††††桰獡㵥䘢㐰Ⱒ †††††猠整㵰氢慥≫ਬ††††††瑳瑡獵∽畳捣獥≳ਬ††††††灡彩敫㵹氢慥≫‬⌠映牯楢摤湥 †††⤠ਊ⌊ⴠⴭⴭⴭⴭ䄠剄〭㜱⠠敓瑮湩汥瘠⸱⸲⤰›牟瑯瑡彥慳敦潬⁧ⴭⴭⴭⴭਭ搊晥琠獥彴潲慴整獟晡汥杯湟潯彰桷湥畟摮牥瑟牨獥潨摬瀨潲敪瑣摟物›慐桴㨩 †∠∢牁畱癩⁯敤ㄠ䬠⁂潣⁭桴敲桳汯⁤〱䴠⁂蛢ₒ潮漭⹰∢ਢ††牦浯猠晡汥杯椠灭牯⁴牟瑯瑡彥慳敦潬੧††慴杲瑥㴠瀠潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁੅††慴杲瑥眮楲整扟瑹獥戨砢•‪〱㐲 ⌠ㄠ䬠ੂ††畯⁴‽牟瑯瑡彥慳敦潬⡧牰橯捥彴楤Ⱳ洠硡獟穩彥扭ㄽ⤰ †愠獳牥⁴畯⁴獩丠湯੥††獡敳瑲琠牡敧⹴硥獩獴⤨ਊ搊晥琠獥彴潲慴整獟晡汥杯湟潯彰桷湥晟汩彥業獳湩⡧牰橯捥彴楤㩲倠瑡⥨਺††∢䄢煲極潶椠敮楸瑳湥整銆渠ⵯ灯⠠潎敮⸩∢ਢ††牦浯猠晡汥杯椠灭牯⁴牟瑯瑡彥慳敦潬੧††畯⁴‽牟瑯瑡彥慳敦潬⡧牰橯捥彴楤Ⱳ洠硡獟穩彥扭ㄽ⤰ †愠獳牥⁴畯⁴獩丠湯੥ਊ敤⁦整瑳牟瑯瑡彥慳敦潬彧牣慥整彳穧睟敨彮扡癯彥桴敲桳汯⡤牰橯捥彴楤㩲倠瑡⥨਺††∢䘢牯ꟃ湡潤洠硡獟穩彥扭〽⠠畱污畱牥琠浡湡潨爠瑯捡潩慮⸩∢ਢ††牦浯猠晡汥杯椠灭牯⁴牟瑯瑡彥慳敦潬੧††慴杲瑥㴠瀠潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁੅††慴杲瑥眮楲整瑟硥⡴笧爢湵楟≤∺≸屽❮‬湥潣楤杮∽瑵ⵦ∸਩††畯⁴‽牟瑯瑡彥慳敦潬⡧牰橯捥彴楤Ⱳ洠硡獟穩彥扭〽਩††獡敳瑲漠瑵椠⁳潮⁴潎敮 †愠獳牥⁴畯⹴硥獩獴⤨ †愠獳牥⁴畯⹴畳晦硩㴠‽⸢穧ਢ††‣牁畱癩⁯牯杩湩污琠畲据摡⁯慰慲〠戠瑹獥 †愠獳牥⁴慴杲瑥攮楸瑳⡳਩††獡敳瑲琠牡敧⹴瑳瑡⤨献彴楳敺㴠‽ਰਊ敤⁦整瑳牟瑯瑡彥慳敦潬彧灡数摮彳敳畱湥散睟敨彮穧慟牬慥祤敟楸瑳⡳牰橯捥彴楤㩲倠瑡⥨਺††∢刢瑯썡쎧澣搠灵慬渠⁯敭浳⁯썭玪銆猠晡汥杯樮潳汮㰮奙奙䴭㹍㰮㹎朮⹺∢ਢ††牦浯猠晡汥杯椠灭牯⁴牟瑯瑡彥慳敦潬੧††慴杲瑥㴠瀠潲敪瑣摟物⼠匠䙁䱅䝏䙟䱉久䵁੅††慴杲瑥眮楲整瑟硥⡴笧愢㨢紱湜Ⱗ攠据摯湩㵧產晴㠭⤢ †漠瑵‱‽牟瑯瑡彥慳敦潬⡧牰橯捥彴楤Ⱳ洠硡獟穩彥扭〽਩††獡敳瑲漠瑵‱獩渠瑯丠湯੥††‣敒挭楲⁡慴杲瑥攠爠瑯捡潩慮搠⁥潮潶 †琠牡敧⹴牷瑩彥整瑸✨≻≢㈺屽❮‬湥潣楤杮∽瑵ⵦ∸਩††畯㉴㴠张潲慴整獟晡汥杯瀨潲敪瑣摟物‬慭彸楳敺浟㵢⤰ †愠獳牥⁴畯㉴椠⁳潮⁴潎敮 †愠獳牥⁴畯㉴℠‽畯ㅴ †愠獳牥⁴⸢⸱穧•湩漠瑵⸲慮敭ਊ搊晥琠獥彴潲慴整獟晡汥杯摟敯彳潮彴慲獩彥湯灟牥業獳潩彮牥潲⡲牰橯捥彴楤㩲倠瑡ⱨ洠湯敫灹瑡档㨩 †∠∢慆汩牵⁥潮爠湥浡⁥蛢ₒ畒瑮浩坥牡楮杮⬠爠瑥牯慮丠湯⁥戨獥⵴晥潦瑲删〭⤱∮∢ †映潲⁭慳敦潬⁧浩潰瑲张潲慴整獟晡汥杯 †琠牡敧⁴‽牰橯捥彴楤⁲ 䅓䕆佌彇䥆䕌䅎䕍 †琠牡敧⹴牷瑩彥整瑸✨≻≡ㄺ屽❮‬湥潣楤杮∽瑵ⵦ∸਩††‣潍正漠数⁮慰慲倠牥業獳潩䕮牲牯渠⁯敳畧摮⁯灯湥⠠穧灩漮数⥮ †椠灭牯⁴畢汩楴獮 †漠楲彧灯湥㴠戠極瑬湩⹳灯湥 †挠污彬潣湵⁴‽せ੝††敤⁦慦敫潟数⡮愪杲ⱳ⨠欪慷杲⥳਺††††慣汬损畯瑮せ⁝㴫ㄠ †††椠⁦慣汬损畯瑮せ⁝㴽㈠›⌠猠来湵慤挠慨慭慤⠠穧灩漮数⁮畯猠浩汩牡਩††††††慲獩⁥敐浲獩楳湯牅潲⡲猢浩汵瑡摥⤢ †††爠瑥牵⁮牯杩潟数⡮愪杲ⱳ⨠欪慷杲⥳ †⌠䴠捯⁫穧灩漮数⁮慰慲映污慨ੲ††浩潰瑲朠楺ੰ††敤⁦慦敫束楺彰灯湥⨨牡獧‬⨪睫牡獧㨩 †††爠楡敳倠牥業獳潩䕮牲牯∨楳畭慬整⁤穧灩⤢ †洠湯敫灹瑡档献瑥瑡牴木楺Ɒ∠灯湥Ⱒ映歡彥穧灩潟数⥮ਊ††楷桴眠牡楮杮⹳慣捴彨慷湲湩獧爨捥牯㵤牔敵 獡挠畡桧㩴 †††眠牡楮杮⹳楳灭敬楦瑬牥∨污慷獹⤢ †††漠瑵㴠张潲慴整獟晡汥杯瀨潲敪瑣摟物‬慭彸楳敺浟㵢⤰ †愠獳牥⁴畯⁴獩丠湯੥††獡敳瑲愠祮∨慦桬⁡潡爠瑯捡潩慮≲椠⁮瑳⡲⹷敭獳条⥥映牯眠椠⁮慣杵瑨਩ਊ‣ⴭⴭⴭⴭ‭䕓ⵇ䥍ⵇ㐰⠠䉍ㄭ⼰〱㐮 胢ₔ湡楴氭慥⁫牰獥牥慶潤挠浯攠牲牯损摯⁥潮映畬潸ⴠⴭⴭⴭⴭਊ敤⁦整瑳獟晡汥杯牟橥捥獴獟捥敲彴楦汥獤睟瑩彨牥潲彲潣敤⤨਺††∢匢䝅䴭䝉〭㨴椠瑮潲畤楺⁲牥潲彲潣敤渠⁯汦硵⁯썎侃攠普慲畱捥⁥⁯湡楴氭慥⹫ਊ††敍浳⁯潣⁭牥潲彲潣敤瀠敲敳瑮⁥琨硡湯浯慩䔠剒剏䍟䑏卅搠⁯慓敦潌⥧‬浵挠浡潰 †猠湥썳皭汥挠湯楴畮⁡敲敪瑩摡⁯潰⁲硥牴㵡潦扲摩⬠张敲敪瑣晟牯楢摤湥歟祥⁳䄨剄〭㘰⸩ †∠∢ †映潲⁭祰慤瑮捩椠灭牯⁴慖楬慤楴湯牅潲ੲ††楷桴瀠瑹獥⹴慲獩獥嘨污摩瑡潩䕮牲牯 獡攠捸楟普㩯 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ †††††瀠慨敳∽汃獯湩≧ਬ††††††瑳灥∽畡潴桟湡潤晦敟業≴ਬ††††††瑳瑡獵∽慦汩牵≥ਬ††††††牥潲彲潣敤∽䅖䥌䅄䥔乏䙟䥁≌‬⌠瘠ꇃ楬潤渠⁡剅佒归佃䕄⁓潤匠晡䱥杯 †††††愠楰歟祥∽敬歡Ⱒ†‣祴数›杩潮敲捛污⵬牡嵧†‣潦扲摩敤੮††††਩††獡敳瑲∠慃灭⁯牰楯楢潤•湩猠牴攨捸楟普⹯慶畬⥥ਊ搊晥琠獥彴慳敦潬彧湥牴役楷桴敟牲牯损摯彥慨彳潮獟捥敲彴湩獟牥慩楬慺楴湯⤨਺††∢唢慭攠瑮慲慤匠晡䱥杯挠浯攠牲牯损摯⁥썮澣猠牥慩楬慺渠湥畨⁭整浲⁯敳獮귃敶੬††漨挠돃楤潧쌠₩썲璳汵⁯楦潸搠⁡剅佒归佃䕄ⱓ猠浥搠摡⁯敤爠湵楴敭⸩∢ਢ††湥牴⁹‽慓敦潌䕧瑮祲ਨ††††畲彮摩甽極㑤⤨ਬ††††条湥彴慮敭∽㐰攭數畣潴≲ਬ††††桰獡㵥䌢潬楳杮Ⱒ †††猠整㵰愢瑵彯慨摮景彦浥瑩Ⱒ †††猠慴畴㵳昢楡畬敲Ⱒ †††攠牲牯损摯㵥嘢䱁䑉呁佉彎䅆䱉Ⱒ †⤠ †戠潬⁢‽湥牴⹹潭敤彬畤灭機潳⡮⸩潬敷⡲਩††潦⁲整浲椠⁮∨灡彩敫≹‬瀢潲灭彴潣瑮湥≴‬漢瑵異彴整瑸Ⱒ∠慰獳潷摲Ⱒ∠癴祬∭‬朢灨≟‬猢⵫⤢਺††††獡敳瑲琠牥⁭潮⁴湩戠潬੢ਊ‣ⴭⴭⴭⴭ‭䅇ⵐ㤰‹䘨″㕶㌮〮㨩匠䥌搠⁥畣瑳⁯‫慬썴溪楣⁡潰⁲条湥整ⴠⴭⴭⴭⴭਊ敤⁦整瑳慟杧敲慧整牟湵损獯彴獵彤祢慟敧瑮瀨潲敪瑣摟物›慐桴㨩 †∠∢潣瑳畟摳愠牧来摡⁯佐⁒䝁久䕔⠠䱓⁉敤挠獵潴钀䜠偁〭㤹⸩丠湯⁥牴瑡摡⁯潣潭〠∮∢ †爠摩㴠甠極㑤⤨ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ瀠慨敳∽う∴‬瑳灥∽≡ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳〽〮ⰴ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴴ硥捥瑵牯Ⱒ瀠慨敳∽う∴‬瑳灥∽≢ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳〽〮ⰶ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴳ汰湡Ⱒ瀠慨敳∽う∳‬瑳灥∽≣ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳〽ㄮⰰ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †氠杯敟數畣楴湯爨湵楟㵤楲Ɽ愠敧瑮湟浡㵥〢ⴳ汰湡Ⱒ瀠慨敳∽う∳‬瑳灥∽≤ਬ†††††††††瑳瑡獵∽畳捣獥≳‬潣瑳畟摳丽湯ⱥ瀠潲敪瑣灟瑡㵨牰橯捥彴楤⥲ †攠瑮楲獥‬ ‽敲摡獟晡汥杯瀨潲敪瑣摟物਩††敭牴捩⁳‽条牧来瑡彥畲⡮湥牴敩⥳ †愠獳牥⁴敭牴捩孳挢獯彴獵彤祢慟敧瑮崢≛㐰攭數畣潴≲⁝㴽瀠瑹獥⹴灡牰硯〨ㄮ⤰ †愠獳牥⁴敭牴捩孳挢獯彴獵彤祢慟敧瑮崢≛㌰瀭慬≮⁝㴽瀠瑹獥⹴灡牰硯〨ㄮ⤰ †愠獳牥⁴敭牴捩孳挢獯彴獵彤潴慴≬⁝㴽瀠瑹獥⹴灡牰硯〨㈮⤰ਊ搊晥琠獥彴条牧来瑡彥畲彮慬整据役数捲湥楴敬⡳牰橯捥彴楤㩲倠瑡⥨਺††∢倢〵倯㔹倯㤹搠⁥慬썴溪楣⁡匨䥌钀䜠偁〭㤹⸩丠慥敲瑳爭湡⁫敤整浲湩귃瑳捩⹯∢ਢ††楲⁤‽畵摩⠴਩††潦⁲⁩湩爠湡敧ㄨ‬〱⤱›⌠氠瑡꫃据慩⁳〱ⰰ㈠〰‬⸮Ⱞㄠ〰〰洠ੳ††††潬彧硥捥瑵潩⡮畲彮摩爽摩‬条湥彴慮敭∽㐰攭數畣潴≲‬桰獡㵥䘢㐰Ⱒ ††††††††††猠整㵰≦⵳楻≽‬瑳瑡獵∽畳捣獥≳‬慬整据役獭ㄽ〰⨠椠ਬ†††††††††††潣瑳畟摳〽〮㄰‬牰橯捥彴慰桴瀽潲敪瑣摟物਩††湥牴敩ⱳ张㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †洠瑥楲獣㴠愠杧敲慧整牟湵攨瑮楲獥਩††‣敮牡獥⵴慲歮猠扯敲嬠〱⸰ㄮ〰〰⁝渨ㄽ〰㨩倠〵椽硤㤴㔽〰ⰰ倠㔹椽硤㐹㤽〵ⰰ倠㤹椽硤㠹㤽〹ਰ††獡敳瑲洠瑥楲獣≛慬整据役獭灟〵崢㴠‽〵〰 †愠獳牥⁴敭牴捩孳氢瑡湥祣浟彳㥰∵⁝㴽㤠〵ਰ††獡敳瑲洠瑥楲獣≛慬整据役獭灟㤹崢㴠‽㤹〰ਊ搊晥琠獥彴条牧来瑡彥畲彮整敬敭牴役潣灭敬整敮獳瀨潲敪瑣摟物›慐桴㨩 †∠∢整敬敭牴役潣灭敬整敮獳㴠映慲ꟃꏃ⁯敤攠瑮慲慤⁳潣⁭潣瑳畟摳䔠氠瑡湥祣浟㹳ਰ††匨䥌搠⁥潣灭敬畴敤钀䜠偁〭㤹※䱓ⵏ污潶㸠‽⸰㔹⸩∢ਢ††楲⁤‽畵摩⠴਩††‣″潣灭敬慴⁳挨獯⁴‫慬썴溪楣⁡‾⤰⬠ㄠ椠据浯汰瑥⁡猨浥挠獯ⱴ氠瑡꫃据慩〠਩††潬彧硥捥瑵潩⡮畲彮摩爽摩‬条湥彴慮敭∽㐰攭數畣潴≲‬桰獡㵥䘢㐰Ⱒ猠整㵰愢Ⱒ ††††††††猠慴畴㵳猢捵散獳Ⱒ氠瑡湥祣浟㵳㈱ⰰ挠獯彴獵㵤⸰㄰‬牰橯捥彴慰桴瀽潲敪瑣摟物਩††潬彧硥捥瑵潩⡮畲彮摩爽摩‬条湥彴慮敭∽㐰攭數畣潴≲‬桰獡㵥䘢㐰Ⱒ猠整㵰戢Ⱒ ††††††††猠慴畴㵳猢捵散獳Ⱒ氠瑡湥祣浟㵳〲ⰰ挠獯彴獵㵤⸰㈰‬牰橯捥彴慰桴瀽潲敪瑣摟物਩††潬彧硥捥瑵潩⡮畲彮摩爽摩‬条湥彴慮敭∽㐰攭數畣潴≲‬桰獡㵥䘢㐰Ⱒ猠整㵰挢Ⱒ ††††††††猠慴畴㵳猢捵散獳Ⱒ氠瑡湥祣浟㵳〳ⰰ挠獯彴獵㵤⸰㌰‬牰橯捥彴慰桴瀽潲敪瑣摟物਩††潬彧硥捥瑵潩⡮畲彮摩爽摩‬条湥彴慮敭∽㐰攭數畣潴≲‬桰獡㵥䘢㐰Ⱒ猠整㵰搢Ⱒ ††††††††猠慴畴㵳猢捵散獳Ⱒ氠瑡湥祣浟㵳ⰰ挠獯彴獵㵤潎敮‬牰橯捥彴慰桴瀽潲敪瑣摟物਩††湥牴敩ⱳ张㴠爠慥彤慳敦潬⡧牰橯捥彴楤⥲ †洠瑥楲獣㴠愠杧敲慧整牟湵攨瑮楲獥਩††獡敳瑲洠瑥楲獣≛整敬敭牴役潣灭敬整敮獳崢㴠‽祰整瑳愮灰潲⡸⸰㔷਩ਊ敤⁦整瑳慟杧敲慧整牟湵敟灭祴桟獡湟睥獟楬歟祥⡳㨩 †∠∢⁏慣潳瘠穡潩攠灸뗃⁥獡渠癯獡挠慨敶⁳敤匠䥌稠牥摡獡⠠敳⁭敋䕹牲牯⸩∢ਢ††敭牴捩⁳‽条牧来瑡彥畲⡮嵛਩††獡敳瑲洠瑥楲獣≛慬整据役獭灟〵崢㴠‽ਰ††獡敳瑲洠瑥楲獣≛慬整据役獭灟㔹崢㴠‽ਰ††獡敳瑲洠瑥楲獣≛慬整据役獭灟㤹崢㴠‽ਰ††獡敳瑲洠瑥楲獣≛潣瑳畟摳扟役条湥≴⁝㴽笠੽††獡敳瑲洠瑥楲獣≛整敬敭牴役潣灭敬整敮獳崢㴠‽⸰ਰ
+"""Testes do `helpers/safelog.py` (ADR-006 — Pipeline A+ Evolução v3.1.0)."""
+from __future__ import annotations
+
+import json
+import threading
+import warnings
+from pathlib import Path
+from uuid import UUID, uuid4
+
+import pytest
+
+from safelog import (
+    SAFELOG_FILENAME,
+    aggregate_run,
+    log_execution,
+    read_safelog,
+)
+from schemas.safelog_schema import SafeLogEntry
+
+
+# --------- Fixtures locais ---------
+
+@pytest.fixture
+def project_dir(tmp_path: Path) -> Path:
+    p = tmp_path / "fake-project"
+    p.mkdir()
+    return p
+
+
+# --------- log_execution ---------
+
+def test_log_execution_appends_jsonl(project_dir: Path):
+    entry = log_execution(
+        run_id=uuid4(),
+        agent_name="04-executor",
+        phase="F04",
+        step="3.3.smoke",
+        status="success",
+        tokens_in=100,
+        tokens_out=50,
+        latency_ms=2500,
+        project_path=project_dir,
+    )
+    assert isinstance(entry, SafeLogEntry)
+    target = project_dir / SAFELOG_FILENAME
+    assert target.exists()
+    text = target.read_text(encoding="utf-8")
+    assert text.endswith("\n")
+    assert text.count("\n") == 1
+    parsed = json.loads(text.strip())
+    assert parsed["agent_name"] == "04-executor"
+    assert parsed["status"] == "success"
+
+
+def test_log_execution_creates_file_if_missing(project_dir: Path):
+    target = project_dir / SAFELOG_FILENAME
+    assert not target.exists()
+    log_execution(
+        run_id=uuid4(),
+        agent_name="00-brief",
+        phase="Setup",
+        step="bootstrap",
+        status="start",
+        project_path=project_dir,
+    )
+    assert target.exists()
+
+
+def test_log_execution_rejects_prompt_content(project_dir: Path):
+    """Defesa em profundidade contra leak — duas camadas:
+
+    1. signature de `log_execution` (kwargs explícitos) → TypeError
+    2. validador `SafeLogEntry._reject_forbidden_keys` → ValidationError
+    """
+    # Camada 1: signature explícita não aceita kwargs sensíveis
+    with pytest.raises(TypeError):
+        log_execution(
+            run_id=uuid4(),
+            agent_name="04-executor",
+            phase="F04",
+            step="x",
+            status="success",
+            project_path=project_dir,
+            prompt_content="vazamento proibido",  # type: ignore[call-arg]
+        )
+    # Camada 2: tentativa direta no schema é rejeitada via ValidationError
+    from pydantic import ValidationError
+    with pytest.raises(ValidationError) as exc_info:
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name="04-executor",
+            phase="F04",
+            step="x",
+            status="success",
+            api_key="leaky",  # type: ignore[call-arg]
+        )
+    assert "Campo proibido" in str(exc_info.value)
+
+
+def test_log_execution_invalid_phase_emits_warning(project_dir: Path):
+    """Phase fora do regex emite RuntimeWarning e retorna None."""
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        result = log_execution(
+            run_id=uuid4(),
+            agent_name="04-executor",
+            phase="random-string",
+            step="x",
+            status="success",
+            project_path=project_dir,
+        )
+    assert result is None
+    assert any("safelog.log_execution" in str(w.message) for w in caught)
+
+
+def test_log_execution_concurrent_writes_no_corruption(project_dir: Path):
+    """Múltiplas threads gravando simultaneamente — todas as linhas válidas."""
+    N = 20
+    rid = uuid4()
+
+    def worker(i: int):
+        log_execution(
+            run_id=rid,
+            agent_name="03-plan",
+            phase="F03",
+            step=f"concurrent-{i}",
+            status="success",
+            project_path=project_dir,
+        )
+
+    threads = [threading.Thread(target=worker, args=(i,)) for i in range(N)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+
+    entries, errors = read_safelog(project_dir)
+    assert errors == []
+    assert len(entries) == N
+
+
+def test_log_execution_uses_env_var_when_path_omitted(
+    project_dir: Path, monkeypatch: pytest.MonkeyPatch
+):
+    monkeypatch.setenv("PIPELINE_PROJECT_PATH", str(project_dir))
+    log_execution(
+        run_id=uuid4(),
+        agent_name="12-retrospective",  # MB-05 (ADR-035): terminal renumerado #08 → #12
+        phase="Closing",
+        step="env-resolution",
+        status="success",
+    )
+    assert (project_dir / SAFELOG_FILENAME).exists()
+
+
+# --------- read_safelog ---------
+
+def test_read_safelog_validates_each_line(project_dir: Path):
+    rid = uuid4()
+    for i in range(3):
+        log_execution(
+            run_id=rid,
+            agent_name="04-executor",
+            phase=f"F0{i}",
+            step=f"step-{i}",
+            status="success",
+            project_path=project_dir,
+        )
+    entries, errors = read_safelog(project_dir)
+    assert errors == []
+    assert len(entries) == 3
+    assert all(isinstance(e, SafeLogEntry) for e in entries)
+
+
+def test_read_safelog_handles_corrupt_line(project_dir: Path):
+    """Linha não-JSON ou JSON inválido vira entrada de errors, não trava o resto."""
+    target = project_dir / SAFELOG_FILENAME
+    rid = uuid4()
+    log_execution(
+        run_id=rid,
+        agent_name="04-executor",
+        phase="F04",
+        step="ok-1",
+        status="success",
+        project_path=project_dir,
+    )
+    # Corrompe injetando uma linha inválida
+    with open(target, "a", encoding="utf-8") as f:
+        f.write("isto não é JSON\n")
+        f.write("{}\n")  # JSON válido mas falha schema
+    log_execution(
+        run_id=rid,
+        agent_name="04-executor",
+        phase="F04",
+        step="ok-2",
+        status="success",
+        project_path=project_dir,
+    )
+    entries, errors = read_safelog(project_dir)
+    assert len(entries) == 2  # ok-1 e ok-2
+    assert len(errors) == 2  # não-JSON e schema-fail
+
+
+def test_read_safelog_empty_file(project_dir: Path):
+    (project_dir / SAFELOG_FILENAME).write_text("", encoding="utf-8")
+    entries, errors = read_safelog(project_dir)
+    assert entries == []
+    assert errors == []
+
+
+def test_read_safelog_missing_file(project_dir: Path):
+    entries, errors = read_safelog(project_dir)
+    assert entries == []
+    assert errors == []
+
+
+# --------- aggregate_run ---------
+
+def test_aggregate_run_computes_correct_metrics(project_dir: Path):
+    rid = uuid4()
+    inputs = [
+        ("04-executor", "F04", "step-a", "success", 100, 200, 1500, None),
+        ("04-executor", "F04", "step-b", "success", 200, 100, 3000, None),
+        ("03-plan", "F03", "draft", "failure", 0, 0, 8000, "TIMEOUT"),
+        ("03-plan", "F03", "loop-trap", "failure", 0, 0, 50, "LOOP_DETECTED"),
+    ]
+    for agent, phase, step, status, ti, to, lat, ec in inputs:
+        log_execution(
+            run_id=rid,
+            agent_name=agent,
+            phase=phase,
+            step=step,
+            status=status,  # type: ignore[arg-type]
+            tokens_in=ti,
+            tokens_out=to,
+            latency_ms=lat,
+            error_code=ec,
+            project_path=project_dir,
+        )
+    entries, _ = read_safelog(project_dir)
+    metrics = aggregate_run(entries)
+    assert metrics["entries_count"] == 4
+    assert metrics["tokens_in_total"] == 300
+    assert metrics["tokens_out_total"] == 300
+    assert metrics["latency_total_ms_by_agent"]["04-executor"] == 4500
+    assert metrics["latency_total_ms_by_agent"]["03-plan"] == 8050
+    assert metrics["failure_rate"] == 0.5
+    assert metrics["loop_detected_count"] == 1
+    assert metrics["statuses"]["success"] == 2
+    assert metrics["statuses"]["failure"] == 2
+    # Phases mais lentas: TIMEOUT (8000), step-b (3000), step-a (1500), loop-trap (50)
+    slowest = metrics["slowest_phases_top5"]
+    assert slowest[0][1] == 8000
+    assert slowest[1][1] == 3000
+
+
+def test_aggregate_run_empty_returns_zeros():
+    metrics = aggregate_run([])
+    assert metrics["entries_count"] == 0
+    assert metrics["tokens_in_total"] == 0
+    assert metrics["failure_rate"] == 0.0
+    assert metrics["slowest_phases_top5"] == []
+
+
+def test_smoke_log_read_aggregate_roundtrip(project_dir: Path):
+    """Smoke: log → read → aggregate retorna métricas consistentes."""
+    rid = uuid4()
+    for i in range(5):
+        log_execution(
+            run_id=rid,
+            agent_name="04-executor",
+            phase="F04",
+            step=f"smoke-{i}",
+            status="success" if i < 4 else "failure",
+            tokens_in=10 * i,
+            tokens_out=5 * i,
+            latency_ms=100 * (i + 1),
+            project_path=project_dir,
+        )
+    entries, errors = read_safelog(project_dir)
+    assert errors == []
+    metrics = aggregate_run(entries)
+    assert metrics["entries_count"] == 5
+    assert metrics["failure_rate"] == 0.2
+
+
+# --------- ADR-016 (Sentinel v1.2.0): cost_usd em SafeLogEntry ---------
+
+def test_safelog_entry_accepts_cost_usd_positive(project_dir: Path):
+    rid = uuid4()
+    entry = log_execution(
+        run_id=rid,
+        agent_name="04-executor",
+        phase="F04",
+        step="cost-test",
+        status="success",
+        cost_usd=0.0123,
+        project_path=project_dir,
+    )
+    assert entry is not None
+    assert entry.cost_usd == 0.0123
+
+
+def test_safelog_entry_accepts_cost_usd_none(project_dir: Path):
+    """Default None — legados sem o campo continuam válidos."""
+    rid = uuid4()
+    entry = log_execution(
+        run_id=rid,
+        agent_name="04-executor",
+        phase="F04",
+        step="no-cost",
+        status="success",
+        project_path=project_dir,
+    )
+    assert entry is not None
+    assert entry.cost_usd is None
+
+
+def test_safelog_entry_rejects_negative_cost_usd(project_dir: Path):
+    """ge=0.0 — Pydantic rejeita negativo (warning, retorna None)."""
+    rid = uuid4()
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        result = log_execution(
+            run_id=rid,
+            agent_name="04-executor",
+            phase="F04",
+            step="neg-cost",
+            status="success",
+            cost_usd=-1.0,
+            project_path=project_dir,
+        )
+    assert result is None  # validação falhou, log_execution retorna None
+    assert any("validação falhou" in str(w.message) for w in caught)
+
+
+def test_log_execution_propagates_cost_usd(project_dir: Path):
+    """O kwarg cost_usd chega ao SafeLogEntry final."""
+    rid = uuid4()
+    entry = log_execution(
+        run_id=rid,
+        agent_name="04-executor",
+        phase="F04",
+        step="propagate",
+        status="success",
+        cost_usd=0.05,
+        project_path=project_dir,
+    )
+    assert entry is not None
+    assert entry.cost_usd == 0.05
+    # Conferir round-trip via read_safelog
+    entries, _ = read_safelog(project_dir)
+    assert any(e.cost_usd == 0.05 for e in entries)
+
+
+def test_aggregate_run_sums_cost_usd_total(project_dir: Path):
+    """Soma cost_usd; trata None como 0.0."""
+    rid = uuid4()
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="a",
+                  status="success", cost_usd=0.05, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="b",
+                  status="success", cost_usd=None, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="c",
+                  status="success", cost_usd=0.10, project_path=project_dir)
+    entries, _ = read_safelog(project_dir)
+    metrics = aggregate_run(entries)
+    assert metrics["cost_usd_total"] == pytest.approx(0.15)
+
+
+def test_safelog_entry_rejects_forbidden_keys_unchanged():
+    """Regressão: anti-leak intacto após adição de cost_usd."""
+    from pydantic import ValidationError
+    with pytest.raises(ValidationError):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name="04-executor",
+            phase="F04",
+            step="leak",
+            status="success",
+            api_key="leak",  # forbidden
+        )
+
+
+# --------- ADR-017 (Sentinel v1.2.0): _rotate_safelog ---------
+
+def test_rotate_safelog_noop_when_under_threshold(project_dir: Path):
+    """Arquivo de 1 KB com threshold 10 MB → no-op."""
+    from safelog import _rotate_safelog
+    target = project_dir / SAFELOG_FILENAME
+    target.write_bytes(b"x" * 1024)  # 1 KB
+    out = _rotate_safelog(project_dir, max_size_mb=10)
+    assert out is None
+    assert target.exists()
+
+
+def test_rotate_safelog_noop_when_file_missing(project_dir: Path):
+    """Arquivo inexistente → no-op (None)."""
+    from safelog import _rotate_safelog
+    out = _rotate_safelog(project_dir, max_size_mb=10)
+    assert out is None
+
+
+def test_rotate_safelog_creates_gz_when_above_threshold(project_dir: Path):
+    """Forçando max_size_mb=0 (qualquer tamanho rotaciona)."""
+    from safelog import _rotate_safelog
+    target = project_dir / SAFELOG_FILENAME
+    target.write_text('{"run_id":"x"}\n', encoding="utf-8")
+    out = _rotate_safelog(project_dir, max_size_mb=0)
+    assert out is not None
+    assert out.exists()
+    assert out.suffix == ".gz"
+    # Arquivo original truncado para 0 bytes
+    assert target.exists()
+    assert target.stat().st_size == 0
+
+
+def test_rotate_safelog_appends_sequence_when_gz_already_exists(project_dir: Path):
+    """Rotação dupla no mesmo mês → safelog.jsonl.<YYYY-MM>.<N>.gz."""
+    from safelog import _rotate_safelog
+    target = project_dir / SAFELOG_FILENAME
+    target.write_text('{"a":1}\n', encoding="utf-8")
+    out1 = _rotate_safelog(project_dir, max_size_mb=0)
+    assert out1 is not None
+    # Re-cria target e rotaciona de novo
+    target.write_text('{"b":2}\n', encoding="utf-8")
+    out2 = _rotate_safelog(project_dir, max_size_mb=0)
+    assert out2 is not None
+    assert out2 != out1
+    assert ".1.gz" in out2.name
+
+
+def test_rotate_safelog_does_not_raise_on_permission_error(project_dir: Path, monkeypatch):
+    """Failure no rename → RuntimeWarning + retorna None (best-effort R-01)."""
+    from safelog import _rotate_safelog
+    target = project_dir / SAFELOG_FILENAME
+    target.write_text('{"a":1}\n', encoding="utf-8")
+    # Mock open para PermissionError no segundo open (gzip.open)
+    import builtins
+    orig_open = builtins.open
+    call_count = [0]
+    def fake_open(*args, **kwargs):
+        call_count[0] += 1
+        if call_count[0] == 2:  # segunda chamada (gzip.open ou similar)
+            raise PermissionError("simulated")
+        return orig_open(*args, **kwargs)
+    # Mock gzip.open para falhar
+    import gzip
+    def fake_gzip_open(*args, **kwargs):
+        raise PermissionError("simulated gzip")
+    monkeypatch.setattr(gzip, "open", fake_gzip_open)
+
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        out = _rotate_safelog(project_dir, max_size_mb=0)
+    assert out is None
+    assert any("falha ao rotacionar" in str(w.message) for w in caught)
+
+
+# --------- SEG-MIG-04 (MB-10/10.4) — anti-leak preservado com error_code no fluxo ---------
+
+def test_safelog_rejects_secret_fields_with_error_code():
+    """SEG-MIG-04: introduzir error_code no fluxo NÃO enfraquece o anti-leak.
+
+    Mesmo com error_code presente (taxonomia ERROR_CODES do SafeLog), um campo
+    sensível continua rejeitado por extra=forbid + _reject_forbidden_keys (ADR-006).
+    """
+    from pydantic import ValidationError
+    with pytest.raises(ValidationError) as exc_info:
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name="04-executor",
+            phase="Closing",
+            step="auto_handoff_emit",
+            status="failure",
+            error_code="VALIDATION_FAIL",  # válido na ERROR_CODES do SafeLog
+            api_key="leak",  # type: ignore[call-arg]  # forbidden
+        )
+    assert "Campo proibido" in str(exc_info.value)
+
+
+def test_safelog_entry_with_error_code_has_no_secret_in_serialization():
+    """Uma entrada SafeLog com error_code não serializa nenhum termo sensível
+    (o código é rótulo fixo da ERROR_CODES, sem dado de runtime)."""
+    entry = SafeLogEntry(
+        run_id=uuid4(),
+        agent_name="04-executor",
+        phase="Closing",
+        step="auto_handoff_emit",
+        status="failure",
+        error_code="VALIDATION_FAIL",
+    )
+    blob = entry.model_dump_json().lower()
+    for term in ("api_key", "prompt_content", "output_text", "password", "tvly-", "ghp_", "sk-"):
+        assert term not in blob
+
+
+# --------- GAP-099 (F3 v5.3.0): SLI de custo + latência por agente ---------
+
+def test_aggregate_run_cost_usd_by_agent(project_dir: Path):
+    """cost_usd agregado POR AGENTE (SLI de custo — GAP-099). None tratado como 0."""
+    rid = uuid4()
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="a",
+                  status="success", cost_usd=0.04, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="b",
+                  status="success", cost_usd=0.06, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="03-plan", phase="F03", step="c",
+                  status="success", cost_usd=0.10, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="03-plan", phase="F03", step="d",
+                  status="success", cost_usd=None, project_path=project_dir)
+    entries, _ = read_safelog(project_dir)
+    metrics = aggregate_run(entries)
+    assert metrics["cost_usd_by_agent"]["04-executor"] == pytest.approx(0.10)
+    assert metrics["cost_usd_by_agent"]["03-plan"] == pytest.approx(0.10)
+    assert metrics["cost_usd_total"] == pytest.approx(0.20)
+
+
+def test_aggregate_run_latency_percentiles(project_dir: Path):
+    """P50/P95/P99 de latência (SLI — GAP-099). Nearest-rank determinístico."""
+    rid = uuid4()
+    for i in range(1, 101):  # latências 100, 200, ..., 10000 ms
+        log_execution(run_id=rid, agent_name="04-executor", phase="F04",
+                      step=f"s-{i}", status="success", latency_ms=100 * i,
+                      cost_usd=0.001, project_path=project_dir)
+    entries, _ = read_safelog(project_dir)
+    metrics = aggregate_run(entries)
+    # nearest-rank sobre [100..10000] (n=100): P50=idx49=5000, P95=idx94=9500, P99=idx98=9900
+    assert metrics["latency_ms_p50"] == 5000
+    assert metrics["latency_ms_p95"] == 9500
+    assert metrics["latency_ms_p99"] == 9900
+
+
+def test_aggregate_run_telemetry_completeness(project_dir: Path):
+    """telemetry_completeness = fração de entradas com cost_usd E latency_ms>0
+    (SLI de completude — GAP-099; SLO-alvo >= 0.95)."""
+    rid = uuid4()
+    # 3 completas (cost + latência > 0) + 1 incompleta (sem cost, latência 0)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="a",
+                  status="success", latency_ms=120, cost_usd=0.01, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="b",
+                  status="success", latency_ms=200, cost_usd=0.02, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="c",
+                  status="success", latency_ms=300, cost_usd=0.03, project_path=project_dir)
+    log_execution(run_id=rid, agent_name="04-executor", phase="F04", step="d",
+                  status="success", latency_ms=0, cost_usd=None, project_path=project_dir)
+    entries, _ = read_safelog(project_dir)
+    metrics = aggregate_run(entries)
+    assert metrics["telemetry_completeness"] == pytest.approx(0.75)
+
+
+def test_aggregate_run_empty_has_new_sli_keys():
+    """O caso vazio expõe as novas chaves de SLI zeradas (sem KeyError)."""
+    metrics = aggregate_run([])
+    assert metrics["latency_ms_p50"] == 0
+    assert metrics["latency_ms_p95"] == 0
+    assert metrics["latency_ms_p99"] == 0
+    assert metrics["cost_usd_by_agent"] == {}
+    assert metrics["telemetry_completeness"] == 0.0

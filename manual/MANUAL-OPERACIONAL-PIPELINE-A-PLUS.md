@@ -135,8 +135,8 @@ Faça este checklist UMA vez por workstation antes de invocar o primeiro agente.
 
 ### 3.3 `.env` canônico (`[[ADR-022]]`)
 - [ ] Arquivo em `<raiz de A+ AGENTS>/.env` (resolvido via `_aplus_root()`, sem hardcode).
-- [ ] `TAVILY_<REDACTED-CONFIG_KEY_GENERIC> — **OBRIGATÓRIO** (1000 queries/mês free; usado por `#10-Sentinel` e `#01c-pesquisa`).
-- [ ] `ANTHROPIC_<REDACTED-CONFIG_KEY_GENERIC> — **OPCIONAL**; sem ela, eval suites rodam em `claude-code-local` ($0).
+- [ ] `TAVILY_API_KEY=tvly-...` — **OBRIGATÓRIO** (1000 queries/mês free; usado por `#10-Sentinel` e `#01c-pesquisa`).
+- [ ] `ANTHROPIC_API_KEY=sk-ant-...` — **OPCIONAL**; sem ela, eval suites rodam em `claude-code-local` ($0).
 - [ ] R-06: nenhum agente loga conteúdo do `.env`.
 
 ### 3.4 Verificação de integridade + baseline R-01

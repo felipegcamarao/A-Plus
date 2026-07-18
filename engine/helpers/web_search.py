@@ -93,7 +93,7 @@ try:
 except Exception:
     pass
 
-TAVILY_<REDACTED-CONFIG_KEY_GENERIC>TAVILY_API_KEY")
+TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 
 # ADR-013 (Sentinel v1.2.0): re-export para compat com callers/tests legados.
 from _sanitize import (  # noqa: E402, F401

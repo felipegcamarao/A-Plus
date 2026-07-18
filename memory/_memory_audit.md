@@ -613,7 +613,7 @@
 
 - timestamp: 2026-07-01T23:41:02Z
   action: write
-  entry_id: 449c2421-1414-4cf8-8e3e-e<REDACTED-CPF_CRU>
+  entry_id: 449c2421-1414-4cf8-8e3e-e62443080039
   module: memory_writer
   status: ok
   detail: 'tipo=gap projeto=excelencia-agentes-v600 quarantine=False matches=[]'
@@ -1106,7 +1106,7 @@
 
 - timestamp: 2026-07-03T16:20:41Z
   action: decay
-  entry_id: 449c2421-1414-4cf8-8e3e-e<REDACTED-CPF_CRU>
+  entry_id: 449c2421-1414-4cf8-8e3e-e62443080039
   module: memory_reader
   status: ok
   detail: 'decayed 0.700 -> 0.350'

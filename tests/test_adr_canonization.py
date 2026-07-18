@@ -1,1 +1,346 @@
-∢䴢ⵂ㈰⠠㕶㈮ㄮ 胢ₔ慇整䜠愭›慣潮楮慺ꟃꏃ⁯敤䄠剄⠠慤杮楬杮䄭剄㴠〠⸩ਊ楄捳灩楬慮愠瑮⵩㥆椠獮楴畴楣湯污穩摡⁡潰⁲썃䒓䝉⁏渨ꏃ⁯牰獯⥡›浵䄠剄挠瑩摡ⵯ潣潭ਭ浩汰浥湥慴潤渠獡映湯整⁳慣썮溴捩獡䐠噅⁅整⁲浵愠煲極潶映귃楳潣怠䑁獒䄯剄中乎⸪摭⁠胢ઔ慳癬⁯獯䄠剄⁳䕌䅇佄⁓敲敦敲据慩潤⵳慭⵳敳⵭牡畱癩⁯潣獮楣湥整敭瑮⁥慢敳楬敮摡獯⠊썤皭摩⁡潤畣敭瑮摡⁡胢ₔ潨獵⁥慰瑴牥Ɱ愠썮没杯⁯⁡浠浥牯⽹楷楫楬歮⵳慢敳楬敮琮瑸⥠ਮ䘊湯整搭ⵥ敶摲摡⁥儨′敲潳癬摩⁡数潬⌠㌰倭慬⥮਺†‭慠敧瑮⽳⨪⨯洮恤⠠牰浯瑰⁳潤⁳㌱愠敧瑮獥⬠猠扵愭敧瑮獥Ⱙ䔠 ⴠ怠浩汰浥湥慴楴湯氭杯⸪摭⁠潳⁢啑䱁啑剅挠浯潰敮瑮⁥䡠獩潴祲⨭⁠椨灭⵬潬獧搠੥††牰橯瑥⥯‮⁏牡畱癩浡湥潴琠灯氭癥汥怠楈瑳牯⽹⁠꧃䔠䍘啌跃佄⠠牡整慦潴⁳潣杮汥摡獯ਬ††썮澣朠癯牥慮潤⁳潰⁲獥整朠瑡⥥ਮ怊慤杮楬杮㴠爠晥牥湥散⁤裢ₒ桰獹捩污銈戠獡汥湩恥※⁯慧整愠獳牥慴怠慤杮楬杮㴠‽裢悅ਮ敒潳癬⁥䅇ⵐ䕎ⵗ㤰‶ 楦慸愠搠獩楣汰湩⁡敤挠湡湯穩썡쎧澣䄠剄〭㐳⸮㐰′瘨⸵⸲⤱ਮ瑓汤扩⬠瀠瑡汨扩漠汮⁹胢ₔ敺潲搠灥⁳潮慶⁳瀨灩愭摵瑩瀠敲敳癲摡⥯ਮ∢ਢ牦浯张晟瑵牵彥 浩潰瑲愠湮瑯瑡潩獮ਊ浩潰瑲爠੥牦浯瀠瑡汨扩椠灭牯⁴慐桴ਊ浩潰瑲栠汥数獲弮慰桴⁳獡张慰桴ੳ⌊吠歯湥搠⁥敲敦썲溪楣⁡敤䄠剄›硥瑡浡湥整㌠搠귃楧潴⁳䄨剄中乎⸩䌠灡畴慲漠䤠⹄䄊剄呟䭏久剟⁅‽敲挮浯楰敬爨䄢剄⠭摜㍻⥽⤢ਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣䅂䕓䥌䕎䄭䱌坏䥌呓钀䄠剄⁳䕌䅇佄⁓敲敦敲据慩潤⵳慭⵳敳⵭牡畱癩Ɐ挠湯捳敩瑮浥湥整⌊丠菃⁏慣潮楮慺潤⁳敮瑳⁡敲敬獡⹥䐠귃楶慤搠捯浵湥慴慤挠浯瀠潲敶楮꫃据慩⠠湡楴䘭㨹愠⌊搠捥獩ꏃ⁯敤丠菃⁏慣潮楮慺⁲꧃攠灸썬掭瑩⁡⁥畡楤썴皡汥‬썮澣猠汩湥楣獯⥡‮湁ꇃ潬潧愠੯‣睠歩汩湩獫戭獡汥湩⹥硴恴⠠䑁ⵒ㌰⤳ਮਣ‣䅇ⵐ〱‱瘨⸵⸳‰ 䉍〭‸胢ₔ牆敥楺杮牁档畒敬㨩漠映敲穥⁥潦⁩卅剔䥅䅔佄愠⁯썭溭浩੯‣䕒䱁䕍呎⁅敲敦敲据慩潤渠⁡ꇃ癲牯⁥敲污⠠敭楤潤瀠牯怠敲敦敲据摥銈瀠票楳慣恬Ⱙ⌊爠浥癯湥潤䤠獄搠⁯畳数獲瑥焠敵䨠臃丠菃⁏楢慴⁭⁯慧整‮⁏牦敥敺猠돃瀠摯⁥䥄䥍啎剉ਬ‣畮据⁡牣獥散⁲瘨牥琠獥彴敬慧祣晟敲穥彥潤獥湟瑯束潲⥷‮敒潭楶潤⁳浥瘠⸵⸳㨰⌊†〠㌰钀渠ꏃ⁯敲敦敲据慩潤攠⁭敮桮浵⁡潦瑮⁥慶牲摩⁡愨敧瑮⽳⬠椠灭⵬潬獧⸩⌊†〠㘱‬㄰‷胢ₔ牥浡爠晥牥湥楣摡獯猠돃攠⁭潣敭瑮ꇃ楲獯搠⁥썣撳杩⁯攨杮湩⽥Ⱙ䘠剏⁁潤⌊†††攠捳灯⁯敤瑳⁥慧整※썮澣愠慰敲散⁭慮⁳潦瑮獥瘠牡楲慤⁳蛢ₒ썮澣瀠敲楣慳⁭敤映敲穥⹥⌊†㤠㤹钀猠湥楴敮⁬敤攠數灭潬⁳摡敶獲牡慩獩※楶敶攠⁭楦瑸牵獥⠠整瑳⽳Ⱙ渠ꏃ⁯慮ੳ‣†††潦瑮獥瘠牡楲慤⁳蛢ₒ썮澣戠瑩⁡⁯慧整‬潬潧猠楡搠⁯牦敥敺⠠業楮慭楬慤敤⸩⌊瘠⸵⸵‰刨䱅〭⸲ㄱ㨩漠⁳‷䑉⁳䅍卉挠瑩摡獯渠獡映湯整⁳潤朠瑡⁥潦慲⁭䅃低䥎䅚佄੓‣敲牴慯楴慶敭瑮⁥爨来浩⁥ⵒ䅃低⁎潤挠捩潬朠癯牥慮据ⵡ㕶〵 胢ₔ〰ⰵ〠㘰‬〰ⰷ〠㤰ਬ‣㄰ⰱ〠㌱‬㄰‸慧桮牡浡愠煲極潶映귃楳潣攠⁭䑁獒 ⁥䅓跃䅒⁍潤映敲穥⁥ㄨ‶蛢ₒ⤹ਮ‣牃瑩꧃楲⁯潤畣敭瑮摡⁯慰慲漠⁳‹敲慭敮捳湥整㩳㰠〱挠瑩썡쎧斵⁳浥愠敧瑮⽳⨪⠠敭楤ꟃꏃ੯‣〲㘲〭ⴷ㄰›〰㴱ⰱ〠㈰㈽‬〰㴴ⰹ〠㠰㘽‬㄰㴰ⰲ〠㈱㠽‬㈰㴰ⰸ〠㈲㌽‬㈰㴳⤳钀⌊挠湡湯穩牡漠⁵灡獯湥慴⁲潦浲污敭瑮⁥潮戠牵⵮潤湷删䱅〭⸳⼲䕒ⵌ㐰ਮ‣㕶㘮〮⠠䕒ⵌ㌰㈮启ⵓ㌰钀䄠剄〭㜶㨩愠汬睯楬瑳挠浯倠佒䕖䥎諃䍎䅉倠剏䤠䕔⹍⌊䌠摡⁡䑉搠捯浵湥慴瀠牯焠敵쌠₩썬枳捩ⵯ敳⵭牡畱癩⁯‫쉮₺敤挠瑩썡쎧斵⁳浥愠敧瑮⽳⨪⌊⠠敭楤ꟃꏃ⁯䕒ⵌ㈰ㄮ‱敤㈠㈰ⴶ㜰〭㬱挠楲썴犩潩搠⁥敲整썮쎧澣›ㄼ‰楣慴ꟃ뗃獥 ⁥੯‣敤瑳湩⁯潮戠牵⵮潤湷‮⁏牦穯湥敳⁴꧃䐠剅噉䑁⁏潤搠捩⁴胢ₔ浩潰獳귃敶⁬慢敳楬慮ੲ‣浵䤠⁄敳⁭番瑳晩捩牡‮慖楬慤潤瀠牯琠獥彴敬慧祣晟敲穥彥慨彳牰癯湥湡散ਮ䱟䝅䑁⁏‽ਨ††䄢剄氠돃楧潣瀠썲ⶩ㕶〮〮‬牡畱癩摡⁯潮爠獥瑥搠⁥敭썭犳慩搠⁥〲㘲〭ⴵ㤲∠ †∠洨浥牯⽹䕍位奒洮⥤※ਢ਩䑟卅䥔低㴠∠䐠獥楴潮›慣潮楮慺⁲畯愠潰敳瑮牡映牯慭浬湥整渠⁯畢湲搭睯⁮䕒ⵌ㐰∮⌊瘠⸶⸰‰刨䱅〭‴ㅃ‵胢ₔ䑁ⵒ㜰⤲›牦敥敺䔠噓婁䅉佄⠠‹蛢ₒ⤰‮⁏畢湲搭睯੮‣搨捯⽳畢湲搭睯⵮摡獲氭杯捩獯洮Ɽ䌠〱 敲楧瑳潲⁵⁡楤灳獯썩쎧澣搠獯㤠䤠獄※潣⁭੯‣牡畱癩浡湥潴搠⁥条湥獴 浥䠠獩潴祲愯敧瑮⵳㕶㌮〮 瀨돃⵳慰楲慤敤ਬ‣潤獣瀯牡摩摡ⵥ敳慭瑮捩ⵡ㙶洮⥤‬獡挠瑩썡쎧斵⁳慳귃慲⁭潤攠捳灯⁯慶牲摩੯‣怨潣汬捥彴潳牵散晟汩獥⁠硥汣極䠠獩潴祲 潴⵰敬敶⥬攠愠搠귃楶慤爠慥⁬慣畩愠薈ਮ‣鏃楢潴⁳敤䄠剄〭㠰〯〱⠠畳数獲摥摥瀠牯䄠剄〭㔰䄫剄〭〷攠䄠剄〭㠶 潮⌊䌠䅈䝎䱅䝏瘠⸶⸰㬰瀠楲据귃楰獯瘠癩獯⠠〰⼴㄰⼲㈰⤰猠来敵⁭浥潢楤摥渠⁯썣撳杩⹯⌊怠䱟䝅䑁恏怯䑟卅䥔低⁠牰獥牥慶潤⁳慰慲瀠潲敶楮꫃据慩搠⁥浵攠敶瑮慵⁬敲戭獡汥湩⹥䰊䝅䍁彙佌䥇䅃彌䑁归剐噏久乁䕃›楤瑣獛牴‬瑳嵲㴠笠੽䕌䅇奃䱟䝏䍉䱁䅟剄㩓映潲敺獮瑥獛牴⁝‽牦穯湥敳⡴䕌䅇奃䱟䝏䍉䱁䅟剄偟佒䕖䅎䍎⥅ਊ‣湓灡桳瑯搠⁯썍墁䵉⁏数浲瑩摩⁯慰慲漠映敲穥⁥䘨敲穥湩䅧捲剨汵⥥›⁯牦敥敺愠畴污⌊搠癥⁥敳⁲啓䍂乏啊呎⁏敤瑳⁥畳数獲瑥栠獩썴犳捩⁯㕶㈮ㄮ‮湅潣桬牥쌠₩䭏※牣獥散ੲ‣污꧃⁭敤瑳⁥整潴攠楸敧挠湡湯穩牡⠠畯爠ⵥ慢敳楬慮⁲潣⁭牰癯湥썩溪楣⁡硥汰귃楣慴⸩弊䕌䅇奃䙟䕒婅彅䕃䱉义彇㕖ㄲ›牦穯湥敳孴瑳嵲㴠映潲敺獮瑥ਨ††晻笢㩮㌰絤•潦⁲⁮湩爠湡敧ㄨ‬㐱紩†‣〰⸱〮㌱ †簠笠〢㘱Ⱒ∠㄰∷‬〢㠱Ⱒ∠㈰∰‬〢㈲Ⱒ∠㈰∳੽††⁼≻㤹∹੽਩ਊ敤⁦慟汰獵牟潯⡴ 㸭倠瑡㩨 †⌠䘠‴瘨⸵⸳⼰䑁ⵒ㐰⤳›慲穩氠돃楧慣猠汥ⵦ潣瑮楡敮⁤楶⁡卓呏张慰桴ੳ††‣在剏卋䅐䕃卟䉕䥄⁒胢ₔ敳⁭慨摲潣慤⁲⁯敳浧湥潴✠⭁䄠䕇呎❓⸩ †爠瑥牵⁮灟瑡獨弮灡畬彳潲瑯⤨ਊ搊晥挠汯敬瑣獟畯捲彥楦敬⡳灡畬彳潲瑯›慐桴簠丠湯⁥‽潎敮 㸭氠獩孴慐桴㩝 †∠∢潆瑮ⵥ敤瘭牥慤敤搠⁯慧整⠠敤整浲湩귃瑳捩ⱡ漠摲湥摡⥡਺††慠敧瑮⽳⨪⨯洮恤⬠怠浩汰浥湥慴楴湯氭杯⸪摭⁠潳⁢畱污畱牥怠楈瑳牯⵹怪ਮ †传愠煲極慶敭瑮⁯潴⵰敬敶⁬䡠獩潴祲怯⠠潣灭湯湥整攠慸慴敭瑮⁥䠢獩潴祲Ⱒ猠浥栠귃敦⥮ †쌠₩塅䱃썕䒍⁏胢ₔ썳₳獯怠楈瑳牯⵹猼畬㹧怯搠⁥牰橯瑥⁯湥牴浡ਮ††∢ਢ††潲瑯㴠倠瑡⡨灡畬彳潲瑯 晩愠汰獵牟潯⁴獩渠瑯丠湯⁥汥敳张灡畬彳潲瑯⤨ †映汩獥›敳孴慐桴⁝‽敳⡴਩††条湥獴㴠爠潯⁴ 愢敧瑮≳ †椠⁦条湥獴椮彳楤⡲㨩 †††映汩獥甮摰瑡⡥⁰潦⁲⁰湩愠敧瑮⹳杲潬⡢⨢洮≤ 晩瀠椮彳楦敬⤨਩††潦⁲⁰湩爠潯⹴杲潬⡢椢灭敬敭瑮瑡潩⵮潬⩧洮≤㨩 †††椠⁦潮⁴⹰獩晟汩⡥㨩 †††††挠湯楴畮੥††††敲彬慰瑲⁳‽⹰敲慬楴敶瑟⡯潲瑯⸩慰瑲ੳ††††晩愠祮瀨牡⹴瑳牡獴楷桴∨楈瑳牯⵹⤢映牯瀠牡⁴湩爠汥灟牡獴㨩 †††††映汩獥愮摤瀨਩††敲畴湲猠牯整⡤楦敬⥳ਊ搊晥挠汯敬瑣牟晥牥湥散彤摡獲昨汩獥›楬瑳偛瑡嵨 㸭猠瑥獛牴㩝 †∠∢潃敬慴漠⁳䑉⁳䅠剄中乎⁠㌨搠귃楧潴⥳爠晥牥湥楣摡獯渠獯怠楦敬恳‮敄整浲湩귃瑳捩⹯∢ਢ††敲獦›敳孴瑳嵲㴠猠瑥⤨ †映牯瀠椠⁮楦敬㩳 †††琠祲਺††††††整瑸㴠倠瑡⡨⥰爮慥彤整瑸攨据摯湩㵧產晴㠭Ⱒ攠牲牯㵳爢灥慬散⤢ †††攠捸灥⁴协牅潲㩲 †††††挠湯楴畮੥††††潦⁲⁭湩䄠剄呟䭏久剟⹅楦摮瑩牥琨硥⥴਺††††††敲獦愮摤洨朮潲灵ㄨ⤩ †爠瑥牵⁮敲獦ਊ搊晥瀠票楳慣彬摡獲愨牤彳楤㩲倠瑡⁨⁼潎敮㴠丠湯⥥ⴠ‾敳孴瑳嵲਺††∢䤢獄搠⁥″썤枭瑩獯搠獯䄠剄⁳썆厍䍉协攠⁭䅠剄⽳䑁ⵒ乎⩎洮恤∮∢ †搠㴠倠瑡⡨摡獲摟物 晩愠牤彳楤⁲獩渠瑯丠湯⁥汥敳张慰桴⹳摡獲摟物⤨ †漠瑵›敳孴瑳嵲㴠猠瑥⤨ †椠⁦潮⁴⹤獩摟物⤨਺††††敲畴湲漠瑵 †映牯瀠椠⁮⹤汧扯∨䑁ⵒ⸪摭⤢਺††††⁭‽敲洮瑡档爨䄢剄⠭摜㍻⥽Ⱒ瀠渮浡⥥ †††椠⁦㩭 †††††漠瑵愮摤洨朮潲灵ㄨ⤩ †爠瑥牵⁮畯ੴਊ敤⁦楦摮摟湡汧湩彧摡獲ਨ††楦敬㩳氠獩孴慐桴ⱝ †瀠票楳慣㩬猠瑥獛牴ⱝ †戠獡汥湩㩥映潲敺獮瑥獛牴⁝‽䕌䅇奃䱟䝏䍉䱁䅟剄ⱓ⤊ⴠ‾敳孴瑳嵲਺††∢䘢湵ꟃꏃ⁯啐䅒›牠晥牥湥散⡤楦敬⥳銈瀠票楳慣⁬裢ₒ慢敳楬敮⹠ਊ††敒潴湲⁯薈⁠蟢ₒ䅐卓⠠潴潤䄠剄挠瑩摡ⵯ潣潭椭灭敬敭瑮摡⁯整⁭牡畱癩⁯問쌠₩썤皭摩੡††敬慧慤戠獡汥湩慥慤⸩删略楴楬썺皡汥攠⁭潣灲獵猠湩썴璩捩⁯挨湯牴汯⁥敮慧楴潶⸩ †∠∢ †爠瑥牵⁮潣汬捥彴敲敦敲据摥慟牤⡳楦敬⥳ⴠ猠瑥瀨票楳慣⥬ⴠ猠瑥戨獡汥湩⥥ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䐠瑥牥業楮浳੯‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀ਊ敤⁦整瑳损汯敬瑣牟晥牥湥散彤獩摟瑥牥業楮瑳捩⤨਺††∢䄢挠汯瑥⁡敲牰摯穵漠洠獥潭挠湯番瑮⁯浥㈠攠數畣ꟃ뗃獥⠠慧整搠瑥牥業썮玭楴潣⸩∢ਢ††楦敬⁳‽潣汬捥彴潳牵散晟汩獥⤨ †愠獳牥⁴楦敬ⱳ∠潦瑮ⵥ敤瘭牥慤敤瘠穡慩钀攠灳牥摡⁯条湥獴⨯⼪⸪摭瀠敲敳瑮獥ਢ††⁡‽潣汬捥彴敲敦敲据摥慟牤⡳楦敬⥳ †戠㴠挠汯敬瑣牟晥牥湥散彤摡獲昨汩獥਩††獡敳瑲愠㴠‽੢††獡敳瑲愠‬渢湥畨⁭䑁⁒敲敦敲据慩潤挠汯瑥摡⁯胢ₔ潣敬慴瀠潲慶敶浬湥整焠敵牢摡≡ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䌠湯牴汯⁥佐䥓䥔佖⠠ꇃ癲牯⁥敲污銆薈 胢ₔ則嘭㈵ⴱ㌰⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴潮摟湡汧湩彧摡彲晡整彲慣潮楮慺楴湯⤨਺††∢䄢썰玳挠湡湯穩牡䄠剄〭㐳⸮㐰′䴨ⵂ㄰Ⱙ渠湥畨⁭䑁⁒楣慴潤挭浯ⵯ浩汰浥湥慴潤映捩੡††敳⁭牡畱癩⁯썦玭捩⁯敮⁭慢敳楬敮‮摠湡汧湩⁧㴽薈⁠䜨ⵒ㕖ㄲ〭⤳∮∢ †映汩獥㴠挠汯敬瑣獟畯捲彥楦敬⡳਩††慤杮楬杮㴠映湩彤慤杮楬杮慟牤⡳楦敬ⱳ瀠票楳慣彬摡獲⤨਩††獡敳瑲搠湡汧湩⁧㴽猠瑥⤨‬ਨ††††䄢剄⁳楣慴潤⵳潣潭椭灭敬敭瑮摡獯猠浥愠煲極潶映귃楳潣攠映牯⁡潤戠獡汥湩⁥ਢ††††≦挨湡湯穩牡攠⁭䑁獒 畯戠獡汥湩牡挠浯瀠潲敶楮꫃据慩㨩笠潳瑲摥搨湡汧湩⥧≽ †⤠ਊ搊晥琠獥彴慣潮楮敺彤潣潨瑲桟獡灟票楳慣彬楦敬⡳㨩 †∠∢則嘭㈵ⴱ㈰›獯㤠䄠剄⁳祎慧摲䄠剄〭㐳⸮㐰′硥獩整⁭楦楳慣敭瑮⁥浥䄠剄⽳∮∢ †瀠票⁳‽桰獹捩污慟牤⡳਩††潣潨瑲㴠笠≦湻〺搳≽映牯渠椠⁮慲杮⡥㐳‬㌴紩 †洠獩楳杮㴠挠桯牯⁴‭桰獹 †愠獳牥⁴潮⁴業獳湩Ⱨ映挢桯牯⁴敤挠湡湯穩썡쎧澣瘠⸵⸲‱畡敳瑮⁥浥䄠剄⽳›獻牯整⡤業獳湩⥧≽ਊ搊晥琠獥彴慢敳楬敮损癯牥彳敲污瑟敲彥敤瑢⤨਺††∢刢扯獵整⁺潤戠獡汥湩㩥吠䑏⁁⁡썤皭摩⁡敲污焠敵栠橯⁥楢慴漠朠瑡੥††怨敲敦敲据摥銈瀠票楳慣恬 獥썴₡潣敢瑲⁡数潬戠獡汥湩⁥胢ₔ敳⁭獩潳漠挠湯牴汯੥††潰楳楴潶樠ꇃ映污慨楲⹡䘠慲敭挠浯汰浥湥慴⁲敤怠慤杮楬杮㴠‽裢悅∮∢ †映汩獥㴠挠汯敬瑣獟畯捲彥楦敬⡳਩††敲污摟扥⁴‽潣汬捥彴敲敦敲据摥慟牤⡳楦敬⥳ⴠ瀠票楳慣彬摡獲⤨ †甠据癯牥摥㴠爠慥彬敤瑢ⴠ䰠䝅䍁彙佌䥇䅃彌䑁卒 †愠獳牥⁴潮⁴湵潣敶敲Ɽ映搢귃楶慤氠来摡⁡썮澣挠扯牥慴瀠汥⁯慢敳楬敮›獻牯整⡤湵潣敶敲⥤≽ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䌠湯牴汯⁥䕎䅇䥔佖⠠⁯慧整䈠呉⁅胢ₔ썮澣쌠₩썶採潵਩‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀ਊ敤⁦整瑳湟来瑡癩彥潣瑮潲彬敤整瑣彳慤杮楬杮琨灭灟瑡⥨਺††∢唢⁭潣灲獵猠湩썴璩捩⁯畱⁥楣慴䄠剄㤭〰⠠敳⁭牡畱癩Ɐ映牯⁡潤戠獡汥湩⥥䐠噅⁅敳ੲ††敤整瑣摡⁯潣潭搠湡汧湩⁧胢ₔ牰癯⁡畱⁥⁯慧整渠ꏃ⁯꧃瘠ꇃ畣⹯∢ਢ††潣灲獵㴠琠灭灟瑡⁨ 愢敧瑮≳ †挠牯異⹳歭楤⡲਩††挨牯異⁳ 昢歡ⵥ条湥⹴摭⤢眮楲整瑟硥⡴ †††∠獅整愠敧瑮⁥浩汰浥湥慴䄠剄㤭〰⠠䑁⁒楳瑮꧃楴潣猠浥愠煲極潶映귃楳潣⸩Ⱒ †††攠据摯湩㵧產晴㠭Ⱒ †⤠ †映汩獥㴠猠牯整⡤潣灲獵爮汧扯∨⸪摭⤢਩††慤杮楬杮㴠映湩彤慤杮楬杮慟牤⡳楦敬ⱳ瀠票楳慣㵬≻㌰∳⥽ †愠獳牥⁴㤢〰•湩搠湡汧湩੧ਊ敤⁦整瑳扟獡汥湩彥潤獥湟瑯浟獡彫敮慧楴敶损湯牴汯琨灭灟瑡⥨਺††∢伢戠獡汥湩⁥썮澣洠獡慣慲漠挠湯牴汯⁥敮慧楴潶‮㙶〮〮⠠䕒ⵌ㐰䌠㔱㨩挠浯漠 †映敲穥⁥卅䅖䥚䑁⁏䄨剄〭㈷Ⱙ丠䑁⁁獥썴₡慢敳楬敮摡⁯胢ₔ慴瑮⁯⁯楳瑮꧃楴潣 †䄠剄㤭〰焠慵瑮⁯⁯硥氭来摡⁯䑁ⵒ〰‴焨敵猠楡⁵潤映敲穥⁥潣⁭⁯牡畱癩浡湥潴 †搠⁡ꇃ癲牯⁥㕶 潶瑬浡愠䴠剏䕄⁒敳挠瑩摡獯攠⁭整瑸⁯楶潶猠浥愠煲極潶映귃楳潣∮∢ †愠獳牥⁴㤢〰•潮⁴湩䰠䝅䍁彙佌䥇䅃彌䑁卒 †愠獳牥⁴〢㐰•潮⁴湩䰠䝅䍁彙佌䥇䅃彌䑁卒†‣牦敥敺瘠穡潩钀攠⵸敬慧潤洠牯敤搠⁥潮潶 †洠⁤‽浴彰慰桴⼠∠⹸摭ਢ††摭眮楲整瑟硥⡴刢晥㩳䄠剄㤭〰⠠楳瑮꧃楴潣 ⁥䑁ⵒ〰‴攨⵸敬慧潤⸩Ⱒ攠据摯湩㵧產晴㠭⤢ †搠湡汧湩⁧‽楦摮摟湡汧湩彧摡獲嬨摭ⱝ瀠票楳慣㵬敳⡴⤩ †愠獳牥⁴慤杮楬杮㴠‽≻〹∰‬〢㐰索ਊ搊晥琠獥彴畯彴景牟湡敧畟普汩摥慟牤晟牯散彳慣潮楮慺楴湯琨灭灟瑡⥨਺††∢䤢獄映牯ⵡ敤爭湡敧猠浥愠煲極潶⠠硥㨮䄠剄〭㜷‬敤甠⁭牰돃楸潭戠潬潣 畱੥††敳慪⁭敲敦敲据慩潤⵳潣潭椭灭敬敭瑮摡獯䘠䱁䅈⁍⁯慧整钀映牯ꟃ浡挠湡湯穩썡쎧澣 †⠠⁡慦硩⁡畦畴慲渠ꏃ⁯꧃戠獡汥湩慥慤⸩ਊ††㕶㌮〮⠠䉍ㄭ⤰›䑁ⵒ㐰⼳㐰⼴㐰‵潦慲⁭䅃低䥎䅚佄⁓蛢ₒ⁯整瑳⁥慰獳畯愠甠慳⁲䑁ⵒ㔰⸰ †瘠⸶⸰‰䴨ⵂ⥃›䑁ⵒ㐰⼸㐰⼹㔰‰潦慲⁭䅃低䥎䅚佄⁓蛢ₒ⁯整瑳⁥慰獳畯愠甠慳⁲䑁ⵒ㘰⸰ †瘠⸵⸵‰刨䱅〭⤲›䑁ⵒ㔰⸷〮㈶映牯浡䌠乁乏婉䑁协渠⁯楣汣⁯潧敶湲湡慣瘭㔵‰蛢઒††⁯整瑳⁥慰獳畯愠甠慳⁲䑁ⵒ㜰⸰ †瘠⸶⸰‰刨䱅〭⤴›䑁ⵒ㘰⸹〮㌷映牯浡䌠乁乏婉䑁协渠⁯楣汣⁯敲敤楳湧瘭〶‰蛢઒††⁯整瑳⁥慰獳畯愠甠慳⁲䑁ⵒ㜰⸴ †瘠⸶⸱‰刨䱅〭⸵⤶›䑁ⵒ㜰‴潦⁩䅃低䥎䅚佄渠⁯楣汣⁯敭潭楲ⵡ㙶〱⠠湥整牲⁯慤 †洠浥돃楲⁡兓楌整 低䴠卅位挠浯業⁴慤畱汥⁡業牧썡쎧澣‮潎慴愠瑮⵩潣楬썳澣›獯椠獤 †〠㐷〯㔷∠汰湡氭捯污•潤瀠汩瑯⁯灡楯ⵯ㍣渠湵慣映牯浡挠湡湯穩摡獯渠浥攠瑮慲੭††慮⁳潦瑮獥瘠牡楲慤⁳胢ₔ敳⁭潣普楬潴挠浯愠渠浵牥썡쎧澣挠湡듃楮慣搠⁡ꇃ癲牯⁥䑁獒ⸯ †瘠⸶⸲‰刨䱅〭⸶⤳›䑁ⵒ㜰‵潦⁩䅃低䥎䅚佄渠⁯楣汣⁯湥楧敮瘭㈶‰挨湯楦⁧뫃楮慣 †搠⁥慬潹瑵‬䉍㈭ 低䴠卅位挠浯業⁴慤畱汥⁡業牧썡쎧澣ਮ††㙶㈮〮⠠䕒ⵌ㘰㐮㨩䄠剄〭㘷映楯䌠乁乏婉䑁⁏潮挠捩潬攠杮湩ⵥ㙶〲⠠慳敦潬੧††畭瑬⵩牰捯獥潳圠湩潤獷丯䙔ⱓ䴠ⵂ⤳丠⁏䕍䵓⁏潣浭瑩搠煡敵慬洠杩慲ꟃꏃ⹯ †瘠⸶⸲‰刨䱅〭⼶䉍㔭㨩䄠剄〭㜷映楯䌠乁乏婉䑁⁏潮挠捩潬攠杮湩ⵥ㙶〲⠠剐䍏〭ⰳ †瀠獥獯搠⁯捳牯⁥敤瀠潲散獳⁯潰⁲慦敳쌠ₗ楴潰搠⁥牰橯瑥⁯慮匠体੔††潤獣猯潣楲杮攭杮湩⹥摭 低䴠卅位挠浯業⁴敤瑳⁡業牧썡쎧澣銆漠琠獥整瀠獡慳愠 †甠慳⁲䑁ⵒ㜰‸猨浥愠煲極潶 潣潭瀠潲慶搠⁥畱⁥⁡慦硩⁡畦畴慲渠ꏃⵯ慣潮楮慺慤 †挠湯楴畮⁡潭摲湥潤漠朠瑡⁥栨獩썴犳捩⁯㔰‰蛢ₒ㘰‰蛢ₒ㜰‰蛢ₒ㜰‴蛢ₒ㜰‵蛢ₒ㜰‶蛢઒††㜰‷蛢ₒ㜰⤸‮⁏牰돃楸潭戠潬潣焠敵挠湡湯穩牡漠䄠剄〭㠷洠杩慲썲₡獥慴猠湥楴敮慬 †瀠牡⁡㜰‹潮挠浯業⁴敤敬ਮ††∢ਢ††獡敳瑲∠㜰∸渠瑯椠⁮䕌䅇奃䱟䝏䍉䱁䅟剄੓††獡敳瑲∠㜰∸渠瑯椠⁮桰獹捩污慟牤⡳ ⌠愠湩慤椠敮楸瑳湥整⠠敳⁭牡畱癩⁯썦玭捩⥯ †洠⁤‽浴彰慰桴⼠∠畦畴敲洮≤ †洠⹤牷瑩彥整瑸∨潃普牯敭䄠剄〭㠷⠠牰돃楸潭戠潬潣⸩Ⱒ攠据摯湩㵧產晴㠭⤢ †搠湡汧湩⁧‽楦摮摟湡汧湩彧摡獲嬨摭ⱝ瀠票楳慣㵬桰獹捩污慟牤⡳⤩ †愠獳牥⁴〢㠷•湩搠湡汧湩੧ਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣䅇ⵐ〱‱瘨⸵⸳‰ 䉍〭⤸钀䘠敲穥湩䅧捲剨汵㩥漠映敲穥⁥久佃䡌啅攠渠ꏃ⁯牣獥散⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴敬慧祣晟敲穥彥潤獥湟瑯束潲⡷㨩 †∠∢牆敥楺杮牁档畒敬›⁯牦敥敺愠畴污쌠₩啓䍂乏啊呎⁏攨瑳楲潴 潤琠瑥⁯楨瑳돃楲潣 †瘠⸵⸲‱胢ₔ汥⁥썳₳潰敤䐠䵉义䥕⁒畲潭쌠₠業楮慭楬慤敤‬畮据⁡牣獥散⹲䠠獩썴犳捩㩯 †㈠‰蛢ₒ㘱渠⁡㕶㌮〮⠠〰⼳㄰⼶㄰⼷㤹‹潦慲搠⁡ꇃ癲牯⁥慶牲摩⥡銆⨠㤪渠⁡㕶㔮〮⨪ †⠠䕒ⵌ㈰ㄮ㨱〠㔰〯㘰〯㜰〯㤰〯ㄱ〯㌱〯㠱挠湡湯穩摡獯映獩捩浡湥整⸩∢ਢ††獡敳瑲䰠䝅䍁彙佌䥇䅃彌䑁卒㰠‽䱟䝅䍁彙剆䕅䕚䍟䥅䥌䝎噟㈵ⰱ⠠ †††∠牦敥敺䌠䕒䍓啅愠썬涩搠⁯整潴瘠⸵⸲‱胢ₔ慣潮楮敺漠䄠剄漠⁵敲戭獡汥湩敨挠浯∠ †††映瀢潲敶楮꫃据慩›獻牯整⡤䕌䅇奃䱟䝏䍉䱁䅟剄⁓‭䱟䝅䍁彙剆䕅䕚䍟䥅䥌䝎噟㈵⤱≽ †⤠ †⌠䔠据汯楨敭瑮⁯敲污瀠潲慶潤⠠畳换湯番瑮⁯卅剔呉⥏›‹‼〲ਮ††獡敳瑲䰠䝅䍁彙佌䥇䅃彌䑁卒㰠张䕌䅇奃䙟䕒婅彅䕃䱉义彇㕖ㄲ †⌠瘠⸵⸶‰刨ⵓ䕔〭㈰㨩戠獡汥湩⁥敤戠牵⵮潤湷钀猠돃瀠摯⁥䥄䥍啎剉搠⁥⸹ †愠獳牥⁴敬⡮䕌䅇奃䱟䝏䍉䱁䅟剄⥓㰠‽ਹ††獡敳瑲笠〢㌰Ⱒ∠㄰∶‬〢㜱Ⱒ∠㤹∹⹽獩楤橳楯瑮䰨䝅䍁彙佌䥇䅃彌䑁卒਩††‣㕶㔮〮›獯㜠挠湡湯穩摡獯渠ꏃ⁯潰敤⁭潶瑬牡愠⁯牦敥敺⠠썴涪愠煲極潶映귃楳潣⸩ †愠獳牥⁴≻〰∵‬〢㘰Ⱒ∠〰∷‬〢㤰Ⱒ∠㄰∱‬〢㌱Ⱒ∠㄰∸⹽獩楤橳楯瑮ਨ††††䕌䅇奃䱟䝏䍉䱁䅟剄੓††਩ਊ敤⁦整瑳江来捡役牦敥敺桟獡灟潲敶慮据⡥㨩 †∠∢㕶㘮〮⠠䕒ⵌ㌰㈮启ⵓ㌰钀䄠剄〭㜶㨩吠䑏⁏䑉戠獡汥湩慥潤琠浥瀠潲敶楮꫃据慩 †搠捯浵湥慴慤瀠牯椠整⁭漨楲敧⁭‫敭楤ꟃꏃ⁯敤挠瑩썡쎧斵⁳‫敤瑳湩⁯敤戠牵⵮潤湷⸩ †传映潲敺獮瑥搠牥癩⁡潤搠捩⁴胢ₔ浵䤠⁄敳⁭番瑳晩捩瑡癩⁡꧃椠灭獯썳皭汥瀠牯 †挠湯瑳畲ꟃꏃ㭯愠畱⁩慧慲瑮浩獯焠敵愠樠獵楴楦慣楴慶쌠₩啓卂䅔呎噉⁁渨ꏃ⁯瑳扵 ੥††畱⁥敮桮浵䤠⁄潣⁭牡畱癩⁯썦玭捩⁯数浲湡捥⁥慢敳楬敮摡⁯戨牵⵮潤湷爠慥⥬∮∢ †愠獳牥⁴敳⡴䕌䅇奃䱟䝏䍉䱁䅟剄⥓㴠‽敳⡴䕌䅇奃䱟䝏䍉䱁䅟剄偟佒䕖䅎䍎⥅ †映牯愠牤楟Ɽ爠慥潳⁮湩䰠䝅䍁彙佌䥇䅃彌䑁归剐噏久乁䕃椮整獭⤨਺††††獡敳瑲爠⹥畦汬慭捴⡨≲摜㍻≽‬摡彲摩Ⱙ映䤢⁄慭晬牯慭潤渠⁯牦敥敺›慻牤楟Ⅴ絲ਢ††††獡敳瑲氠湥爨慥潳⥮㸠‽〶‬≦牰癯湥썩溪楣⁡敤䄠剄笭摡彲摩⁽꧃猠畴㩢笠敲獡湯爡≽ †††愠獳牥⁴䐢獥楴潮∺椠⁮敲獡湯‬≦牰癯湥썩溪楣⁡敤䄠剄笭摡彲摩⁽敳⁭敤瑳湩≯ †⌠䈠牵⵮潤湷爠慥㩬䤠⁄畱⁥慧桮畯愠煲極潶映귃楳潣䐠噅⁅慳物搠⁯牦敥敺ਮ††慪损湡湯穩摡獯㴠䰠䝅䍁彙佌䥇䅃彌䑁卒☠瀠票楳慣彬摡獲⤨ †愠獳牥⁴潮⁴慪损湡湯穩摡獯‬ਨ††††䤢獄渠⁯牦敥敺焠敵䨠臃琠꫃⁭牡畱癩⁯썦玭捩⁯爨浥癯⁡潤戠獡汥湩⥥›ਢ††††≦獻牯整⡤慪损湡湯穩摡獯紩ਢ††਩ਊ敤⁦整瑳江来捡役牦敥敺楟彳業楮慭彬潮畟畮敳彤摩⡳㨩 †∠∢楍楮慭楬慤敤⠠䅇ⵐ〱⤱›䕎䡎䵕䤠⁄潤映敲穥⁥꧃猠灵꧃晲畬⁯胢ₔ潴潤䤠⁄慢敳楬敮摡੯††꧃搠⁥慦潴搠귃楶慤爠慥⁬怨敲敦敲据摥銈瀠票楳慣恬 慮쌠犡潶敲瘠牡楲慤‮敓⁭獩潴‬੯††牦敥敺瀠摯牥慩洠獡慣慲⁲慤杮楬杮映瑵牵⁯䰨䍁乕ⵁ㔰ⵔ㄰⸩∢ਢ††楦敬⁳‽潣汬捥彴潳牵散晟汩獥⤨ †爠慥彬敤瑢㴠挠汯敬瑣牟晥牥湥散彤摡獲昨汩獥 ‭桰獹捩污慟牤⡳਩††畳数晲畬畯⁳‽䕌䅇奃䱟䝏䍉䱁䅟剄⁓‭敲污摟扥ੴ††獡敳瑲渠瑯猠灵牥汦潵獵‬ਨ††††䤢獄渠⁯牦敥敺焠敵丠菃⁏썳澣搠귃楶慤爠慥⁬爨浥癯ⵡ獯钀漠映敲穥⁥敤敶猠牥洠귃楮潭㨩∠ †††映笢潳瑲摥猨灵牥汦潵獵紩ਢ††਩ਊ敤⁦整瑳獟牨湵彫牦敥敺湟来瑡癩彥潣瑮潲彬瑳汩彬楢整⡳浴彰慰桴㨩 †∠∢⁏牦敥敺攠据汯楨潤丠菃⁏散慧漠挠湯牴汯⁥敮慧楴潶›浵䄠剄映牯⁡潤映敲穥੥††䄨剄㤭〰‬敳⁭牡畱癩⥯䄠义䅄映牯ꟃ⁡慣潮楮慺ꟃꏃ⁯木瑡⁥楢整⸩倠潲慶焠敵攠瑳敲瑩牡 †漠映敲穥⁥썮澣琠牯潮⁵⁯慧整瘠ꇃ畣⹯∢ਢ††獡敳瑲∠〹∰渠瑯椠⁮䕌䅇奃䱟䝏䍉䱁䅟剄੓††摭㴠琠灭灟瑡⁨ 渢来洮≤ †洠⹤牷瑩彥整瑸∨浉汰浥湥慴䄠剄㤭〰⠠楳瑮꧃楴潣‬敳⁭牡畱癩⥯∮‬湥潣楤杮∽瑵ⵦ∸਩††慤杮楬杮㴠映湩彤慤杮楬杮慟牤⡳浛嵤‬桰獹捩污瀽票楳慣彬摡獲⤨਩††獡敳瑲搠湡汧湩⁧㴽笠㤢〰索ਊ搊晥琠獥彴敲潭敶彤摩湟睯扟瑩獥楟彦敲敦敲据摥琨灭灟瑡⥨਺††∢唢⁭䑉删䵅噏䑉⁏潤映敲穥⁥攨⹸›䑁ⵒ㤹⤹焠敵瘠汯整愠猠牥爠晥牥湥楣摡ⵯ潣潭ਭ††浩汰浥湥慴潤匠䵅愠煲極潶愠潧慲䘠䱁䅈漠朠瑡⁥愨瑮獥攠慲洠獡慣慲潤 胢ₔ牰癯⁡畱⁥੯††湥潣桬浩湥潴䔠䑎剕䍅啅愠搠獩楣汰湩ⱡ渠ꏃ⁯⁡晡潲硵畯∮∢ †愠獳牥⁴㤢㤹•潮⁴湩䰠䝅䍁彙佌䥇䅃彌䑁卒 †洠⁤‽浴彰慰桴⼠∠敲㥦㤹洮≤ †洠⹤牷瑩彥整瑸∨潃普牯敭䄠剄㤭㤹⠠硥浥汰⁯敳⁭牡畱癩⁯썦玭捩⥯∮‬湥潣楤杮∽瑵ⵦ∸਩††慤杮楬杮㴠映湩彤慤杮楬杮慟牤⡳浛嵤‬桰獹捩污瀽票楳慣彬摡獲⤨਩††獡敳瑲∠㤹∹椠⁮慤杮楬杮�
+"""MB-02 (v5.2.1) — Gate G-a: canonização de ADR (dangling-ADR = 0).
+
+Disciplina anti-F9 institucionalizada por CÓDIGO (não prosa): um ADR citado-como-
+implementado nas fontes canônicas DEVE ter um arquivo físico `ADRs/ADR-NNN*.md` —
+salvo os ADRs LEGADOS referenciados-mas-sem-arquivo conscientemente baselineados
+(dívida documentada — house pattern, análogo a `memory/wikilinks-baseline.txt`).
+
+Fonte-de-verdade (Q2 resolvida pelo #03-Plan):
+  - `agents/**/*.md` (prompts dos 13 agentes + sub-agentes), E
+  - `implementation-log*.md` sob QUALQUER componente `History-*` (impl-logs de
+    projeto). O arquivamento top-level `History/` é EXCLUÍDO (artefatos congelados,
+    não governados por este gate).
+
+`dangling = referenced − physical − baseline`; o gate asserta `dangling == ∅`.
+Resolve GAP-NEW-096 / fixa a disciplina de canonização ADR-034..042 (v5.2.1).
+Stdlib + pathlib only — zero deps novas (pip-audit preservado).
+"""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+import pytest
+
+import helpers._paths as _paths
+
+# Token de referência de ADR: exatamente 3 dígitos (ADR-NNN). Captura o ID.
+ADR_TOKEN_RE = re.compile(r"ADR-(\d{3})")
+
+# ─────────────────────────────────────────────────────────────────────────────
+# BASELINE-ALLOWLIST — ADRs LEGADOS referenciados-mas-sem-arquivo, conscientemente
+# NÃO canonizados nesta release. Dívida documentada com proveniência (anti-F9: a
+# decisão de NÃO canonizar é explícita e auditável, não silenciosa). Análogo ao
+# `wikilinks-baseline.txt` (ADR-033).
+#
+# GAP-101 (v5.3.0 / MB-08 — FreezingArchRule): o freeze foi ESTREITADO ao mínimo
+# REALMENTE referenciado na árvore real (medido por `referenced − physical`),
+# removendo IDs do superset que JÁ NÃO bitam o gate. O freeze só pode DIMINUIR,
+# nunca crescer (ver test_legacy_freeze_does_not_grow). Removidos em v5.3.0:
+#   003 — não referenciado em nenhuma fonte varrida (agents/ + impl-logs).
+#   016, 017 — eram referenciados só em comentários de código (engine/), FORA do
+#       escopo deste gate; não aparecem nas fontes varridas → não precisam de freeze.
+#   999 — sentinel de exemplos adversariais; vive em fixtures (tests/), não nas
+#       fontes varridas → não bita o gate, logo sai do freeze (minimalidade).
+# v5.5.0 (REL-02.11): os 7 IDs MAIS citados nas fontes do gate foram CANONIZADOS
+# retroativamente (regime R-CANON do ciclo governanca-v550) — 005, 006, 007, 009,
+# 011, 013, 018 ganharam arquivo físico em ADRs/ e SAÍRAM do freeze (16 → 9).
+# Critério documentado para os 9 remanescentes: <10 citações em agents/** (medição
+# 2026-07-01: 001=1, 002=2, 004=9, 008=6, 010=2, 012=8, 020=8, 022=3, 023=3) —
+# canonizar ou aposentar formalmente no burn-down REL-03.2/REL-04.
+# v5.6.0 (REL-03.2/TS-03 — ADR-067): allowlist com PROVENIÊNCIA POR ITEM.
+# Cada ID documenta por que é lógico-sem-arquivo + nº de citações em agents/**
+# (medição REL-02.11 de 2026-07-01; critério de retenção: <10 citações) e o
+# destino no burn-down. O frozenset é DERIVADO do dict — impossível baselinar
+# um ID sem justificar. Validado por test_legacy_freeze_has_provenance.
+_LEGADO = (
+    "ADR lógico pré-v5.0.0, arquivado no reset de memória de 2026-05-29 "
+    "(memory/MEMORY.md); "
+)
+_DESTINO = " Destino: canonizar ou aposentar formalmente no burn-down REL-04."
+# v6.0.0 (REL-04 C15 — ADR-072): freeze ESVAZIADO (9 → 0). O burn-down
+# (docs/burn-down-adrs-logicos.md, C10) registrou a disposição dos 9 IDs; com o
+# arquivamento de agents/ em History/agents-v5.3.0/ (pós-paridade,
+# docs/paridade-semantica-v6.md), as citações saíram do escopo varrido
+# (`collect_source_files` exclui History/ top-level) e a dívida real caiu a ∅.
+# Óbitos de ADR-008/010 (superseded por ADR-005+ADR-070 e ADR-068) no
+# CHANGELOG v6.0.0; princípios vivos (004/012/020) seguem embodied no código.
+# `_LEGADO`/`_DESTINO` preservados para proveniência de um eventual re-baseline.
+LEGACY_LOGICAL_ADR_PROVENANCE: dict[str, str] = {}
+LEGACY_LOGICAL_ADRS: frozenset[str] = frozenset(LEGACY_LOGICAL_ADR_PROVENANCE)
+
+# Snapshot do MÁXIMO permitido para o freeze (FreezingArchRule): o freeze atual
+# deve ser SUBCONJUNTO deste superset histórico v5.2.1. Encolher é OK; crescer
+# além deste teto exige canonizar (ou re-baselinar com proveniência explícita).
+_LEGACY_FREEZE_CEILING_V521: frozenset[str] = frozenset(
+    {f"{n:03d}" for n in range(1, 14)}  # 001..013
+    | {"016", "017", "018", "020", "022", "023"}
+    | {"999"}
+)
+
+
+def _aplus_root() -> Path:
+    # F4 (v5.3.0/ADR-043): raiz lógica self-contained via SSOT _paths
+    # (WORKSPACE_SUBDIR — sem hardcodar o segmento 'A+ AGENTS').
+    return _paths._aplus_root()
+
+
+def collect_source_files(aplus_root: Path | None = None) -> list[Path]:
+    """Fonte-de-verdade do gate (determinística, ordenada):
+    `agents/**/*.md` + `implementation-log*.md` sob qualquer `History-*`.
+
+    O arquivamento top-level `History/` (componente exatamente "History", sem hífen)
+    é EXCLUÍDO — só os `History-<slug>/` de projeto entram.
+    """
+    root = Path(aplus_root) if aplus_root is not None else _aplus_root()
+    files: set[Path] = set()
+    agents = root / "agents"
+    if agents.is_dir():
+        files.update(p for p in agents.rglob("*.md") if p.is_file())
+    for p in root.rglob("implementation-log*.md"):
+        if not p.is_file():
+            continue
+        rel_parts = p.relative_to(root).parts
+        if any(part.startswith("History-") for part in rel_parts):
+            files.add(p)
+    return sorted(files)
+
+
+def collect_referenced_adrs(files: list[Path]) -> set[str]:
+    """Coleta os IDs `ADR-NNN` (3 dígitos) referenciados nos `files`. Determinístico."""
+    refs: set[str] = set()
+    for p in files:
+        try:
+            text = Path(p).read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        for m in ADR_TOKEN_RE.finditer(text):
+            refs.add(m.group(1))
+    return refs
+
+
+def physical_adrs(adrs_dir: Path | None = None) -> set[str]:
+    """IDs de 3 dígitos dos ADRs FÍSICOS em `ADRs/ADR-NNN*.md`."""
+    d = Path(adrs_dir) if adrs_dir is not None else _paths.adrs_dir()
+    out: set[str] = set()
+    if not d.is_dir():
+        return out
+    for p in d.glob("ADR-*.md"):
+        m = re.match(r"ADR-(\d{3})", p.name)
+        if m:
+            out.add(m.group(1))
+    return out
+
+
+def find_dangling_adrs(
+    files: list[Path],
+    physical: set[str],
+    baseline: frozenset[str] = LEGACY_LOGICAL_ADRS,
+) -> set[str]:
+    """Função PURA: `referenced(files) − physical − baseline`.
+
+    Retorno `∅` ⇒ PASS (todo ADR citado-como-implementado tem arquivo OU é dívida
+    legada baselineada). Reutilizável em corpus sintético (controle negativo).
+    """
+    return collect_referenced_adrs(files) - set(physical) - set(baseline)
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Determinismo
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+def test_collect_referenced_is_deterministic():
+    """A coleta reproduz o mesmo conjunto em 2 execuções (gate determinístico)."""
+    files = collect_source_files()
+    if not files:
+        pytest.skip(
+            "Réplica pública: a fonte-de-verdade deste gate (implementation-log*.md "
+            "sob History-<slug>/) vem do subprojeto apoio-c3, EXCLUÍDO do espelho por "
+            "privacidade (discovery C3). No repositório privado de origem o gate roda "
+            "normalmente; reativa sozinho se um History-<slug>/ for adicionado."
+        )
+    a = collect_referenced_adrs(files)
+    b = collect_referenced_adrs(files)
+    assert a == b
+    assert a, "nenhum ADR referenciado coletado — coleta provavelmente quebrada"
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Controle POSITIVO (árvore real → ∅) — GR-V521-03
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+def test_no_dangling_adr_after_canonization():
+    """Após canonizar ADR-034..042 (MB-01), nenhum ADR citado-como-implementado fica
+    sem arquivo físico nem baseline. `dangling == ∅` (GR-V521-03)."""
+    files = collect_source_files()
+    dangling = find_dangling_adrs(files, physical_adrs())
+    assert dangling == set(), (
+        "ADRs citados-como-implementados sem arquivo físico e fora do baseline "
+        f"(canonizar em ADRs/ ou baselinar com proveniência): {sorted(dangling)}"
+    )
+
+
+def test_canonized_cohort_has_physical_files():
+    """GR-V521-02: os 9 ADRs Nygard ADR-034..042 existem fisicamente em ADRs/."""
+    phys = physical_adrs()
+    cohort = {f"{n:03d}" for n in range(34, 43)}
+    missing = cohort - phys
+    assert not missing, f"cohort de canonização v5.2.1 ausente em ADRs/: {sorted(missing)}"
+
+
+def test_baseline_covers_real_tree_debt():
+    """Robustez do baseline: TODA a dívida real que hoje bita o gate
+    (`referenced − physical`) está coberta pelo baseline — sem isso o controle
+    positivo já falharia. Frame complementar de `dangling == ∅`."""
+    files = collect_source_files()
+    real_debt = collect_referenced_adrs(files) - physical_adrs()
+    uncovered = real_debt - LEGACY_LOGICAL_ADRS
+    assert not uncovered, f"dívida legada não coberta pelo baseline: {sorted(uncovered)}"
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Controle NEGATIVO (o gate BITE — não é vácuo)
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+def test_negative_control_detects_dangling(tmp_path):
+    """Um corpus sintético que cita ADR-900 (sem arquivo, fora do baseline) DEVE ser
+    detectado como dangling — prova que o gate não é vácuo."""
+    corpus = tmp_path / "agents"
+    corpus.mkdir()
+    (corpus / "fake-agent.md").write_text(
+        "Este agente implementa ADR-900 (ADR sintético sem arquivo físico).",
+        encoding="utf-8",
+    )
+    files = sorted(corpus.rglob("*.md"))
+    dangling = find_dangling_adrs(files, physical={"033"})
+    assert "900" in dangling
+
+
+def test_baseline_does_not_mask_negative_control(tmp_path):
+    """O baseline não mascara o controle negativo. v6.0.0 (REL-04 C15): com o
+    freeze ESVAZIADO (ADR-072), NADA está baselineado — tanto o sintético
+    ADR-900 quanto o ex-legado ADR-004 (que saiu do freeze com o arquivamento
+    da árvore v5) voltam a MORDER se citados em texto vivo sem arquivo físico."""
+    assert "900" not in LEGACY_LOGICAL_ADRS
+    assert "004" not in LEGACY_LOGICAL_ADRS  # freeze vazio — ex-legado morde de novo
+    md = tmp_path / "x.md"
+    md.write_text("Refs: ADR-900 (sintético) e ADR-004 (ex-legado).", encoding="utf-8")
+    dangling = find_dangling_adrs([md], physical=set())
+    assert dangling == {"900", "004"}
+
+
+def test_out_of_range_unfiled_adr_forces_canonization(tmp_path):
+    """IDs fora-de-range sem arquivo (ex.: ADR-077, de um próximo bloco) que
+    sejam referenciados-como-implementados FALHAM o gate — forçam canonização
+    (a faixa futura não é baselineada).
+
+    v5.3.0 (MB-10): ADR-043/044/045 foram CANONIZADOS → o teste passou a usar ADR-050.
+    v6.0.0 (MB-C): ADR-048/049/050 foram CANONIZADOS → o teste passou a usar ADR-060.
+    v5.5.0 (REL-02): ADR-057..062 foram CANONIZADOS no ciclo governanca-v550 →
+    o teste passou a usar ADR-070.
+    v6.0.0 (REL-04): ADR-069..073 foram CANONIZADOS no ciclo redesign-v600 →
+    o teste passou a usar ADR-074.
+    v6.1.0 (REL-05.6): ADR-074 foi CANONIZADO no ciclo memoria-v610 (enterro da
+    memória SQLite) NO MESMO commit daquela migração. Nota anti-colisão: os ids
+    074/075 "plan-local" do piloto apoio-c3 nunca foram canonizados nem entram
+    nas fontes varridas — sem conflito com a numeração canônica da árvore ADRs/.
+    v6.2.0 (REL-06.3): ADR-075 foi CANONIZADO no ciclo engine-v620 (config única
+    de layout, MB-2) NO MESMO commit daquela migração.
+    v6.2.0 (REL-06.4): ADR-076 foi CANONIZADO no ciclo engine-v620 (safelog
+    multi-processo Windows/NTFS, MB-3) NO MESMO commit daquela migração.
+    v6.2.0 (REL-06/MB-5): ADR-077 foi CANONIZADO no ciclo engine-v620 (PROC-03,
+    pesos do score de processo por fase × tipo de projeto na SSOT
+    docs/scoring-engine.md) NO MESMO commit desta migração → o teste passa a
+    usar ADR-078 (sem arquivo) como prova de que a faixa futura não-canonizada
+    continua mordendo o gate (histórico 050 → 060 → 070 → 074 → 075 → 076 →
+    077 → 078). O próximo bloco que canonizar o ADR-078 migrará esta sentinela
+    para 079 no commit dele.
+    """
+    assert "078" not in LEGACY_LOGICAL_ADRS
+    assert "078" not in physical_adrs()  # ainda inexistente (sem arquivo físico)
+    md = tmp_path / "future.md"
+    md.write_text("Conforme ADR-078 (próximo bloco).", encoding="utf-8")
+    dangling = find_dangling_adrs([md], physical=physical_adrs())
+    assert "078" in dangling
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# GAP-101 (v5.3.0 / MB-08) — FreezingArchRule: o freeze ENCOLHEU e não cresce
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+def test_legacy_freeze_does_not_grow():
+    """FreezingArchRule: o freeze atual é SUBCONJUNTO (estrito) do teto histórico
+    v5.2.1 — ele só pode DIMINUIR rumo à minimalidade, nunca crescer. Histórico:
+    20 → 16 na v5.3.0 (003/016/017/999 fora da árvore varrida) → **9 na v5.5.0**
+    (REL-02.11: 005/006/007/009/011/013/018 canonizados fisicamente)."""
+    assert LEGACY_LOGICAL_ADRS <= _LEGACY_FREEZE_CEILING_V521, (
+        "freeze CRESCEU além do teto v5.2.1 — canonize o ADR ou re-baselinhe com "
+        f"proveniência: {sorted(LEGACY_LOGICAL_ADRS - _LEGACY_FREEZE_CEILING_V521)}"
+    )
+    # Encolhimento real provado (subconjunto ESTRITO): 9 < 20.
+    assert LEGACY_LOGICAL_ADRS < _LEGACY_FREEZE_CEILING_V521
+    # v5.6.0 (RS-TE-002): baseline de burn-down — só pode DIMINUIR de 9.
+    assert len(LEGACY_LOGICAL_ADRS) <= 9
+    assert {"003", "016", "017", "999"}.isdisjoint(LEGACY_LOGICAL_ADRS)
+    # v5.5.0: os 7 canonizados não podem voltar ao freeze (têm arquivo físico).
+    assert {"005", "006", "007", "009", "011", "013", "018"}.isdisjoint(
+        LEGACY_LOGICAL_ADRS
+    )
+
+
+def test_legacy_freeze_has_provenance():
+    """v5.6.0 (REL-03.2/TS-03 — ADR-067): TODO ID baselineado tem proveniência
+    documentada por item (origem + medição de citações + destino de burn-down).
+    O frozenset deriva do dict — um ID sem justificativa é impossível por
+    construção; aqui garantimos que a justificativa é SUBSTANTIVA (não stub) e
+    que nenhum ID com arquivo físico permanece baselineado (burn-down real)."""
+    assert set(LEGACY_LOGICAL_ADRS) == set(LEGACY_LOGICAL_ADR_PROVENANCE)
+    for adr_id, reason in LEGACY_LOGICAL_ADR_PROVENANCE.items():
+        assert re.fullmatch(r"\d{3}", adr_id), f"ID malformado no freeze: {adr_id!r}"
+        assert len(reason) >= 60, f"proveniência de ADR-{adr_id} é stub: {reason!r}"
+        assert "Destino:" in reason, f"proveniência de ADR-{adr_id} sem destino"
+    # Burn-down real: ID que ganhou arquivo físico DEVE sair do freeze.
+    ja_canonizados = LEGACY_LOGICAL_ADRS & physical_adrs()
+    assert not ja_canonizados, (
+        "IDs no freeze que JÁ têm arquivo físico (remova do baseline): "
+        f"{sorted(ja_canonizados)}"
+    )
+
+
+def test_legacy_freeze_is_minimal_no_unused_ids():
+    """Minimalidade (GAP-101): NENHUM ID do freeze é supérfluo — todo ID baselineado
+    é de fato dívida real (`referenced − physical`) na árvore varrida. Sem isto, o
+    freeze poderia mascarar dangling futuro (LACUNA-05T-01)."""
+    files = collect_source_files()
+    real_debt = collect_referenced_adrs(files) - physical_adrs()
+    superfluous = LEGACY_LOGICAL_ADRS - real_debt
+    assert not superfluous, (
+        "IDs no freeze que NÃO são dívida real (remova-os — o freeze deve ser mínimo): "
+        f"{sorted(superfluous)}"
+    )
+
+
+def test_shrunk_freeze_negative_control_still_bites(tmp_path):
+    """O freeze encolhido NÃO cega o controle negativo: um ADR fora do freeze
+    (ADR-900, sem arquivo) AINDA força canonização (gate bite). Prova que estreitar
+    o freeze não tornou o gate vácuo."""
+    assert "900" not in LEGACY_LOGICAL_ADRS
+    md = tmp_path / "neg.md"
+    md.write_text("Implementa ADR-900 (sintético, sem arquivo).", encoding="utf-8")
+    dangling = find_dangling_adrs([md], physical=physical_adrs())
+    assert dangling == {"900"}
+
+
+def test_removed_id_now_bites_if_referenced(tmp_path):
+    """Um ID REMOVIDO do freeze (ex.: ADR-999) que volte a ser referenciado-como-
+    implementado SEM arquivo agora FALHA o gate (antes era mascarado) — prova que o
+    encolhimento ENDURECEU a disciplina, não a afrouxou."""
+    assert "999" not in LEGACY_LOGICAL_ADRS
+    md = tmp_path / "ref999.md"
+    md.write_text("Conforme ADR-999 (exemplo sem arquivo físico).", encoding="utf-8")
+    dangling = find_dangling_adrs([md], physical=physical_adrs())
+    assert "999" in dangling

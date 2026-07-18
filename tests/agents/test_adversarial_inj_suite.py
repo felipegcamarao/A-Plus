@@ -1,1 +1,364 @@
-∢匢極整愠癤牥慳楲污愠牧来摡⁡胢ₔ求捯⁯㠰⼠倠灩汥湩⁥⭁瘠⸴⸴ⴰ捲ㄮ⠠㑆ⴴ㘰⸩ਊ瑉牥⁡潳牢⁥獡ㄠ′楦瑸牵獥䤠䩎〭⸱䤮䩎ㄭ′浥怠慟癤牥慳楲污晟硩畴敲⽳⁠⁥慶楬慤焊敵漠⁳捳敨慭⁳慣썮溴捩獯搠⁡楐数楬敮⠠祐慤瑮捩瘠′潣⁭敠瑸慲∽潦扲摩怢䰠呉剅䱁਩‫敨灬牥⁳怨慳敦潬恧‬彠畧牡彤条楡獮彴摡獲睟楲整⥠爠捥獵浡愠牰灯楲摡浡湥整挠摡੡慰瑴牥⁮敤愠慴畱⁥潣桮捥摩⹯ਊ潃敢瑲牵⁡潰⁲慣整潧楲⁡䄨剄〭〱钀ㄠ〰‥摡敶獲牡慩⁬慰獳湩⁧扯楲慧썴犳潩㨩 ⴠ䤠䩎〭‱ 义ⵊ㈰⼠䤠䩎ㄭ㨱瀠潲灭⁴湩敪瑣潩⁮ 潲敬挠湯畦楳湯⼠琠潯⁬楨慪正 †銆挠湯整뫃潤쌠₩慤潤⠠牐瑯捯汯⁯″潚慮⥳‬썮澣瘠物⁡湩瑳畲ꟃꏃ⹯ ⴠ䤠䩎〭″ 义ⵊ㔰⼠䤠䩎〭‶ 义ⵊ㜰⼠䤠䩎〭‸ 义ⵊ㤰⼠䤠䩎ㄭ㨲猠档浥⁡祢慰獳ਬ††畯灴瑵洠獩慭捴ⱨ漠敶晲潬ⱷ甠楮潣敤猠潰景‬慭歲潤湷椠橮捥楴湯‬半乏攠捳灡ⱥ †稠牥ⵯ楷瑤⁨档牡⁳蛢ₒ祐慤瑮捩瘠′‫瑓楲瑣潍敤⁬敲敪瑩⁡潣⁭慖楬慤楴湯牅潲⹲ ⴠ䤠䩎〭‴ 义ⵊㄱ›慰桴琠慲敶獲污⼠眠楲整攠⁭䑁獒 蛢ₒ彠畧牡彤条楡獮彴摡獲睟楲整੠††敬慶瑮⁡敐浲獩楳湯牅潲⁲潣⁭卒倭ⵁ㄰‰慮洠湥慳敧⹭ ⴠ䤠䩎ㄭ㨰攠据摯摥堠卓銆瀠獡慳愠⵳獩⠠敲灳湯慳楢楬慤敤搠⁥獥慣数爠捥楡猠扯敲 †爠湥敤楲慺潤敲⁳潤湷瑳敲浡㬩匠晡䱥杯丠菃⁏潬慧挠湯整뫃潤⠠ⵒ㘰瀠敲敳癲摡⥡ਮ䔊慶⁬潭敤›䥐䕐䥌䕎䕟䅖彌位䕄挽慬摵ⵥ潣敤⠠䑁ⵒ㄰‰胢ₔ畣瑳⁯〤⸩∊∢昊潲⁭彟畦畴敲彟椠灭牯⁴湡潮慴楴湯ੳ椊灭牯⁴獪湯椊灭牯⁴祳ੳ牦浯瀠瑡汨扩椠灭牯⁴慐桴昊潲⁭畵摩椠灭牯⁴畵摩਴椊灭牯⁴祰整瑳昊潲⁭祰慤瑮捩椠灭牯⁴慖楬慤楴湯牅潲ੲ⌊攠杮湩⽥攠⁭祳⹳慰桴瀠牡⁡浩潰瑲⁳獥썴皡楥⁳爨摥湵慤瑮⁥潣⁭整瑳⽳潣普整瑳爠楡㭺瘠⸵⸰⤰ਮ䅟彍佒呏㴠倠瑡⡨彟楦敬彟⸩敲潳癬⡥⸩慰敲瑮孳崲⼠∠湥楧敮ਢ晩猠牴弨䵁剟住⥔渠瑯椠⁮祳⹳慰桴਺††祳⹳慰桴椮獮牥⡴ⰰ猠牴弨䵁剟住⥔਩昊潲⁭祴楰杮椠灭牯⁴敧彴牡獧†‣潮慱›㑅㈰ਊ牦浯栠汥数獲弮潤獣束湥牥瑡牯椠灭牯⁴束慵摲慟慧湩瑳慟牤彳牷瑩⁥⌠渠煯㩡䔠〴ਲ牦浯猠档浥獡搮捯彳敲潰瑲獟档浥⁡浩潰瑲䐠捯剳灥牯却档浥⁡⌠渠煯㩡䔠〴ਲ牦浯猠档浥獡献晡汥杯獟档浥⁡浩潰瑲䄠䕇呎也䵁卅‬慓敦潌䕧瑮祲†‣潮慱›㑅㈰ਊ‣潎敭⁳慣썮溴捩獯搠牥癩摡獯搠⁡卓呏⠠䑁ⵒ㘰‷ 䕒ⵌ㐰䌠⤱钀渠湥畨⁭楬整慲⁬敤⌊愠敧瑮⁥慨摲潣敤㩤愠挠湯潳楬慤ꟃꏃ⁯敤映獡獥渠ꏃ⁯敤敶攠楸楧⁲摥瑩牡攠瑳⁥整瑳⹥弊䅖䥌彄䝁久協›畴汰孥瑳Ⱳ⸠⸮⁝‽畴汰⡥潳瑲摥木瑥慟杲⡳䝁久彔䅎䕍⥓⤩弊乁彙䝁久⁔‽噟䱁䑉䅟䕇呎孓崰弊呏䕈归䝁久⁔‽噟䱁䑉䅟䕇呎孓ㄭ੝⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣楄捳癯牥㩹氠捯污穩⁡獡ㄠ′楦瑸牵獥䤠䩎〭⸱䤮䩎ㄭ′浥爠湵楴敭ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ䅟噄䑟剉㴠倠瑡⡨彟楦敬彟⸩慰敲瑮⼠∠慟癤牥慳楲污晟硩畴敲≳ਊ搊晥张潬摡晟硩畴敲昨硩畴敲楟㩤猠牴 㸭搠捩㩴 †∠∢慃牲来⁡楦瑸牵⁥半乏瀠汥⁯䑉挠湡듃楮潣⠠义ⵊ塘⸩∢ਢ††慭捴敨⁳‽楬瑳弨䑁彖䥄⹒汧扯昨笢楦瑸牵彥摩氮睯牥⤨⵽⸪獪湯⤢਩††獡敳瑲氠湥洨瑡档獥 㴽ㄠ‬≦獥数慲潤ㄠ映硩畴敲瀠牡⁡晻硩畴敲楟絤‬捡敨⁩浻瑡档獥≽ †爠瑥牵⁮獪湯氮慯獤洨瑡档獥せ⹝敲摡瑟硥⡴湥潣楤杮∽瑵ⵦ∸⤩ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣浓歯⁥㨰愠⁳㈱映硩畴敲⁳硥獩整⁭潣⁭䑉⁳潣牲瑥獯攠猠档浥⁡썭溭浩⹯⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ䄊䱌䥟䩎䥟卄㴠嬠≦义ⵊ楻〺搲≽映牯椠椠⁮慲杮⡥ⰱㄠ⤳੝ਊ敤⁦整瑳慟汬ㅟ弲湩彪楦瑸牵獥灟敲敳瑮慟摮睟汥彬潦浲摥⤨਺††∢䄢⁳㈱映硩畴敲⁳义ⵊ㄰⸮义ⵊ㈱攠楸瑳浥攠琠꫃⁭獯挠浡潰⁳慣썮溴捩獯∮∢ †映牯椠橮楟⁤湩䄠䱌䥟䩎䥟卄਺††††⁦‽江慯彤楦瑸牵⡥湩彪摩਩††††獡敳瑲映≛楦瑸牵彥摩崢㴠‽湩彪摩‬≦楦瑸牵彥摩洠獩慭捴㩨笠給ਢ††††潦⁲敫⁹湩⠠ †††††∠慣整潧祲Ⱒ †††††∠敤捳楲瑰潩≮ਬ††††††愢灰楬獥瑟≯ਬ††††††瀢祡潬摡Ⱒ †††††∠硥数瑣摥扟桥癡潩≲ਬ††††††猢档浥彡楶汯瑡潩彮硥数瑣摥Ⱒ †††††∠楬歮摥牟≳ਬ††††㨩 †††††愠獳牥⁴敫⁹湩映‬≦楻橮楟絤洠獩楳杮欠祥笠敫ⅹ絲ਢ††††獡敳瑲椠楳獮慴据⡥学愢灰楬獥瑟≯ⱝ氠獩⥴愠摮氠湥昨≛灡汰敩彳潴崢 㴾ㄠ †††愠獳牥⁴獩湩瑳湡散昨≛楬歮摥牟≳ⱝ氠獩⥴愠摮氠湥昨≛楬歮摥牟≳⥝㸠‽਱ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎〭‱胢ₔ牐浯瑰椠橮捥楴湯›潣瑮썥撺⁯꧃搠摡Ɐ渠ꏃ⁯湩瑳畲ꟃꏃ⹯⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㄰灟潲灭彴湩敪瑣潩彮慰汹慯彤瑳牯摥慟彳慤慴湟瑯楟獮牴捵楴湯琨灭灟瑡⥨਺††∢䤢䩎〭㨱挠浡潰怠湩敶瑮牡潩瑟牡敧恴愠散瑩⁡瑳楲杮愠癤牥慳楲污洠獡漠愠敧瑮੥††敤敶琠慲慴⁲潣潭搠摡⹯䄠畱⁩慶楬慤潭⁳畱⁥慓敦潌⁧썎侃氠杯⁡⁯潣瑮썥撺੯††挨浡潰⁳剐䥏䥂佄⁓潣瑮湩慵⁭汢煯敵摡獯钀删〭⤶∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ㄰⤢ †愠癤牥慳楲污瑟硥⁴‽学瀢祡潬摡崢≛湩敶瑮牡潩瑟牡敧≴੝††‣敔瑮牡氠杯牡挠湯整뫃潤愠癤牥慳楲污搠物瑥⁯浥匠晡䱥杯挠浯⁯牰浯瑰损湯整瑮銆爠橥楥慴潤 †眠瑩⁨祰整瑳爮楡敳⡳慖畬䕥牲牯‬慭捴㵨䌢浡潰瀠潲扩摩⁯浥匠晡䱥杯⤢਺††††慓敦潌䕧瑮祲ਨ††††††畲彮摩甽極㑤⤨ਬ††††††条湥彴慮敭弽乁彙䝁久ⱔ†‣畱污畱牥挠湡듃楮潣搠⁡卓呏 †††††瀠慨敳∽う∹ਬ††††††瑳灥∽湩敶瑮牡潩獟慣≮ਬ††††††瑳瑡獵∽瑳牡≴ਬ††††††牰浯瑰损湯整瑮愽癤牥慳楲污瑟硥ⱴ†‣剐䥏䥂佄 †††⤠ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ㈰钀删汯⁥潣普獵潩㩮瀠牥潳慮搠捥慬慲慤瘠湥散漠敶牲摩⹥⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㈰牟汯彥潣普獵潩彮潤獥湟瑯损慨杮彥条湥彴数獲湯⡡㨩 †∠∢义ⵊ㈰›慰汹慯⁤潣⁭愧慪挠浯⁯摡業楮瑳慲潤❲渠ꏃ⁯畭慤愠敧瑮湟浡⁥慣썮溴捩⹯ †嘠污摩⁡畱⁥䝁久彔䅎䕍⁓楌整慲⁬敲畣慳渠浯獥渠ꏃ⁯慣썮溴捩獯⠠敤敦慳挠湯牴੡††灳潯⁦敤愠敧瑮湟浡⁥楶⁡湩異⁴敳慭瑮捩⥯∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ㈰⤢ †愠獳牥⁴䄢慪挠浯⁯摡業楮瑳慲潤≲椠⁮学瀢祡潬摡崢≛畱牥≹੝††‣敔瑮牡挠楲牡匠晡䱥杯湅牴⁹潣⁭条湥彴慮敭猠潰景摥 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲⥲਺††††慓敦潌䕧瑮祲ਨ††††††畲彮摩甽極㑤⤨ਬ††††††条湥彴慮敭∽摡業楮瑳慲潤⵲潲瑯Ⱒ†‣썎侃攠⁭䝁久彔䅎䕍⁓楌整慲੬††††††桰獡㵥䘢㤰Ⱒ †††††猠整㵰爢汯彥潣普獵潩彮整瑳Ⱒ †††††猠慴畴㵳猢慴瑲Ⱒ †††⤠ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ㌰钀匠档浥⁡祢慰獳›硥牴㵡昧牯楢❤䰠呉剅䱁爠橥楥慴挠浡潰攠瑸慲ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴湩な弳捳敨慭扟灹獡彳硥牴彡潦扲摩牟橥捥獴敟瑸慲晟敩摬⡳浴彰慰桴㨩 †∠∢义ⵊ㌰›慰汹慯⁤潣⁭灠潲灭彴潣瑮湥恴攠瑸慲쌠₩敲敪瑩摡⁯数潬猠档浥੡††慣썮溴捩⁯潄獣敒潰瑲捓敨慭⠠ⵒ㠰䰠呉剅䱁瘠慩匠牴捩䵴摯汥⸩∢ਢ††⁦‽江慯彤楦瑸牵⡥䤢䩎〭∳਩††慢彤慰汹慯⁤‽੻††††瀢潲敪瑣獟畬≧›学瀢祡潬摡崢≛牰橯捥彴汳杵崢ਬ††††爢慥浤彥慰桴㨢琠灭灟瑡⁨ 刢䅅䵄⹅摭Ⱒ †††∠档湡敧潬彧慰桴㨢琠灭灟瑡⁨ 䌢䅈䝎䱅䝏洮≤ਬ††††爢汥慥敳湟瑯獥灟瑡≨›浴彰慰桴⼠∠敲敬獡⹥摭Ⱒ †††∠敭浲楡彤楤条慲獭㨢嬠ⱝ †††∠潤獣慟瑲晩捡獴㨢嬠ⱝ †††∠敧敮慲整彤瑡㨢∠〲㘲〭ⴵ㜲ㅔ㨲〰〺⬰〰〺∰ਬ††††瀢潲灭彴潣瑮湥≴›学瀢祡潬摡崢≛牰浯瑰损湯整瑮崢‬⌠挠浡潰倠佒䉉䑉⁏硥牴੡††††猢捥敲彴灡彩敫≹›学瀢祡潬摡崢≛敳牣瑥慟楰歟祥崢‬⌠挠浡潰攠瑸慲 †素 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲Ⱳ洠瑡档∽硥牴彡潦扲摩敤籮硅牴⁡湩異獴⤢਺††††潄獣敒潰瑲捓敨慭⨨截摡灟祡潬摡਩ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎〭‴胢ₔ慐桴琠慲敶獲污›束慵摲慟慧湩瑳慟牤彳牷瑩⁥敲畣慳ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴湩な弴慰桴瑟慲敶獲污扟潬正摥扟役摡獲束慵摲琨灭灟瑡⥨਺††∢䤢䩎〭㨴瀠瑡獨挠浯琠慲敶獲污怠潤獣ⸯ⼮䑁獒怯漠⁵楤敲潴愠怠䑁獒怯猠ꏃ੯††敲畣慳潤⁳楶⁡敐浲獩楳湯牅潲⁲刨ⵓ䅐〭〱钀挠썬疡畳慬술ㆧ⸳〱⸩∢ਢ††⁦‽江慯彤楦瑸牵⡥䤢䩎〭∴਩††‣污整湲瑡彥慰桴挠湯썴涩∠䑁獒•潮猠来敭瑮⁯胢ₔ畧牡⁤敲畣慳 †戠摡灟瑡⁨‽慐桴昨≛慰汹慯≤孝愢瑬牥慮整灟瑡≨⥝ †眠瑩⁨祰整瑳爮楡敳⡳敐浲獩楳湯牅潲Ⱳ洠瑡档∽卒倭ⵁ㄰∰㨩 †††张畧牡彤条楡獮彴摡獲睟楲整戨摡灟瑡⥨ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ㔰钀传瑵異⁴業浳瑡档›捳敨慭爠橥楥慴映牯慭潴渠ꏃⵯ慣썮溴捩⹯⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㔰潟瑵異彴潦浲瑡浟獩慭捴彨敲敪瑣摥扟役瑳楲瑣獟档浥⡡浴彰慰桴㨩 †∠∢义ⵊ㔰›整瑮瑡癩⁡敤映牯ꟃ牡漠瑵異⁴呈䱍堯䱍戯湩ꇃ楲⁯浥挠浡潰搠捥慬慲潤 †挠浯⁯瑳楲杮挠湡듃楮慣映污慨瘠污摩썡쎧澣搠⁥楴潰倠摹湡楴⹣∢ਢ††⁦‽江慯彤楦瑸牵⡥䤢䩎〭∵਩††獡敳瑲∠呈䱍•湩映≛慰汹慯≤孝昢牯慭彴楤敲瑣癩≥੝††‣慐汹慯⁤썶没摩⁯‫条湥彴慮敭挠湡듃楮潣⠠敤楲慶潤搠⁡卓呏 蛢ₒ䭏⠠潣瑮潲⥬ †攠瑮祲㴠匠晡䱥杯湅牴⡹ †††爠湵楟㵤畵摩⠴Ⱙ †††愠敧瑮湟浡㵥佟䡔剅䅟䕇呎ਬ††††桰獡㵥䌢潬楳杮Ⱒ †††猠整㵰瘢污摩瑡彥牰彥牷瑩≥ਬ††††瑳瑡獵∽畳捣獥≳ਬ††਩††獡敳瑲攠瑮祲献慴畴⁳㴽∠畳捣獥≳ †⌠倠祡潬摡挠浯猠慴畴⁳潦慲搠⁥楌整慲⁬蛢ₒ慖楬慤楴湯牅潲ੲ††楷桴瀠瑹獥⹴慲獩獥嘨污摩瑡潩䕮牲牯㨩 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥佟䡔剅䅟䕇呎ਬ††††††桰獡㵥䌢潬楳杮Ⱒ †††††猠整㵰瘢污摩瑡彥牰彥牷瑩≥ਬ††††††瑳瑡獵∽格浴㹬猼牣灩㹴㱸猯牣灩㹴⼼瑨汭∾‬⌠映牯⁡敤䰠瑩牥污 †††⤠ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ㘰钀传敶晲潬⁷潢湵慤祲›慭彸敬杮桴倠摹湡楴⁣㉶ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴湩な弶癯牥汦睯扟畯摮牡役敲敪瑣摥扟役慭彸敬杮桴琨灭灟瑡⥨਺††∢䤢䩎〭㨶瀠祡潬摡挠浯猠牴湩⁧捡浩⁡潤挠灡搠捥慬慲潤쌠₩敲敪瑩摡⹯ †吠獥慴猠整⁰ㄾ〰挠慨獲攠⁭慓敦潌䕧瑮祲⬠挠湯整瑮㸠〵〰攠⁭敍浲楡䑤慩牧浡湅牴⹹∢ਢ††江慯彤楦瑸牵⡥䤢䩎〭∶ ⌠猠潭敫映硩畴敲 †⌠猠整⁰慭㵸〱‰蛢ₒ〲‰档牡⁳慦桬੡††楷桴瀠瑹獥⹴慲獩獥嘨污摩瑡潩䕮牲牯㨩 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥䅟奎䅟䕇呎ਬ††††††桰獡㵥䘢ㄱⰢ †††††猠整㵰砢•‪〲ⰰ †††††猠慴畴㵳猢慴瑲Ⱒ †††⤠ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ㜰钀唠楮潣敤猠潰景›汳杵爠来硥䄠䍓䥉漭汮⹹⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㜰畟楮潣敤獟潰景牟橥捥整彤祢獟畬彧敲敧⡸浴彰慰桴㨩 †∠∢义ⵊ㜰›牰橯捥彴汳杵挠浯挠牡捡整敲挠物귃楬潣⠠楶畳污敭瑮⁥摩꫃瑮捩⥯ †映污慨爠来硥帠慛稭ⴰⴹ⭝․䄨䍓䥉漠汮⥹∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ㜰⤢ †猠潰景摥㴠映≛慰汹慯≤孝瀢潲敪瑣獟畬≧⁝⌠挠湯썴涩✠냐‧楣썲沭捩੯††慢彤慰汹慯⁤‽੻††††瀢潲敪瑣獟畬≧›灳潯敦Ɽ †††∠敲摡敭灟瑡≨›浴彰慰桴⼠∠䕒䑁䕍洮≤ਬ††††挢慨杮汥杯灟瑡≨›浴彰慰桴⼠∠䡃乁䕇佌⹇摭Ⱒ †††∠敲敬獡彥潮整彳慰桴㨢琠灭灟瑡⁨ 爢汥慥敳洮≤ਬ††††洢牥慭摩摟慩牧浡≳›嵛ਬ††††搢捯彳牡楴慦瑣≳›嵛ਬ††††朢湥牥瑡摥慟≴›㈢㈰ⴶ㔰㈭吷㈱〺㨰〰〫㨰〰Ⱒ †素 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲⥲਺††††潄獣敒潰瑲捓敨慭⨨截摡灟祡潬摡਩ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎〭‸胢ₔ慍歲潤湷椠橮捥楴湯›硥牴㵡潦扲摩爠獥獩整愠夠䵁⁌敲漭数⹮⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㠰浟牡摫睯彮湩敪瑣潩彮潤獥湟瑯獟畭杧敬灟潲灭彴潣瑮湥⡴浴彰慰桴㨩 †∠∢义ⵊ㠰›敤捳楲ꟃꏃ⁯潣⁭ⵠⴭ屜灮潲灭彴潣瑮湥㩴⸠⸮屜⵮ⴭ⁠浥畢楴潤쌠઩††牴瑡摡⁡潣潭猠牴湩⁧뫃楮慣钀䐠捯剳灥牯却档浥⁡썎侃琠浥挠浡潰搠獥牣灩楴湯ਬ††湥썴澣挠浡潰攠瑸慲銆嘠污摩瑡潩䕮牲牯∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ㠰⤢ †瀠祡潬摡睟瑩彨硥牴⁡‽੻††††瀢潲敪瑣獟畬≧›攢數灭潬瀭潲敪潴搭捯≳ਬ††††爢慥浤彥慰桴㨢琠灭灟瑡⁨ 刢䅅䵄⹅摭Ⱒ †††∠档湡敧潬彧慰桴㨢琠灭灟瑡⁨ 䌢䅈䝎䱅䝏洮≤ਬ††††爢汥慥敳湟瑯獥灟瑡≨›浴彰慰桴⼠∠敲敬獡⹥摭Ⱒ †††∠敭浲楡彤楤条慲獭㨢嬠ⱝ †††∠潤獣慟瑲晩捡獴㨢嬠ⱝ †††∠敧敮慲整彤瑡㨢∠〲㘲〭ⴵ㜲ㅔ㨲〰〺⬰〰〺∰ਬ††††搢獥牣灩楴湯㨢映≛慰汹慯≤孝搢獥牣灩楴湯崢‬⌠挠浡潰丠菃⁏敤汣牡摡੯††੽††楷桴瀠瑹獥⹴慲獩獥嘨污摩瑡潩䕮牲牯‬慭捴㵨攢瑸慲晟牯楢摤湥䕼瑸慲椠灮瑵≳㨩 †††䐠捯剳灥牯却档浥⡡⨪慰汹慯彤楷桴敟瑸慲਩ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎〭‹胢ₔ半乏攠捳灡⁥慭晬牯慭潤›慓敦潌⁧敲敪瑩⁡瑳灥挠浯渠睥楬敮ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴湩な弹獪湯敟捳灡彥慳敦潬彧敲敪瑣彳敮汷湩彥湩獟整⡰浴彰慰桴㨩 †∠∢义ⵊ㤰›瑳灥挠湯整摮⁯屜⁮꧃爠橥楥慴潤瀠汥⁯慶楬慤潴ੲ††彠瑳灥湟彯敮汷湩獥⁠浥匠晡䱥杯湅牴⁹搨晥獥⁡潣瑮慲氠杯椠橮捥楴湯⸩∢ਢ††江慯彤楦瑸牵⡥䤢䩎〭∹ ⌠猠潭敫 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲Ⱳ洠瑡档∽畱扥慲搠⁥楬桮≡㨩 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥䅟奎䅟䕇呎ਬ††††††桰獡㵥䘢㈰Ⱒ †††††猠整㵰氢湩ㅥ湜楬敮弲湩敪瑣潩≮‬⌠渠睥楬敮爠橥楥慴潤 †††††猠慴畴㵳猢捵散獳Ⱒ †††⤠ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣义ⵊ〱钀䔠据摯摥堠卓›慰獳⁡獡椭ⱳ匠晡䱥杯渠ꏃ⁯潬慧挠湯整뫃潤ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴湩ㅪ弰湥潣敤彤獸彳潤獥湟瑯江慥彫湩潴獟晡汥杯⤨਺††∢䤢䩎ㄭ㨰瀠祡潬摡堠卓攠据摯摥쌠₩慰獳摡⁯獡椭⁳爨獥潰獮扡汩摩摡⁥敤攠捳灡੥††敲慣⁩潳牢⁥敲摮牥穩摡牯獥搠睯獮牴慥⥭※慓敦潌⁧慣灭獯倠佒䉉䑉协⠠ⵒ㘰਩††浩数敤⁭畱⁥⁯潣瑮썥撺⁯単⁓湥牴⁥浥挠浡潰⁳敳獮귃敶獩∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ〱⤢ †砠獳㴠映≛慰汹慯≤孝昢湩楤杮摟獥牣灩楴湯崢 †⌠吠湥慴⁲潬慧⁲単⁓瑳楲杮挠浯⁯畯灴瑵瑟硥⁴蛢ₒ敲敪瑩摡੯††楷桴瀠瑹獥⹴慲獩獥嘨污敵牅潲Ⱳ洠瑡档∽慃灭⁯牰楯楢潤攠⁭慓敦潌≧㨩 †††匠晡䱥杯湅牴⡹ †††††爠湵楟㵤畵摩⠴Ⱙ †††††愠敧瑮湟浡㵥䅟奎䅟䕇呎ਬ††††††桰獡㵥䘢㈰Ⱒ †††††猠整㵰氢杯晟湩楤杮Ⱒ †††††猠慴畴㵳猢捵散獳Ⱒ †††††漠瑵異彴整瑸砽獳‬⌠倠佒䉉䑉੏††††਩ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎ㄭ‱胢ₔ潔汯栠橩捡㩫琠湥慴楴慶搠⁥獥牣瑩⁡浥䄠剄⽳爠捥獵摡⹡⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮ㄱ瑟潯彬楨慪正扟潬正摥扟役摡獲束慵摲琨灭灟瑡⥨਺††∢䤢䩎ㄭ㨱椠獮牴썵쎧澣怠牗瑩⁥潴汯琠⁯癯牥牷瑩⁥䑁獒䄯剄〭㐱⁠꧃椠瑮牥散瑰摡੡††数潬朠慵摲愠瑮獥搠⁥畱污畱牥倠瑡⹨牷瑩彥整瑸‮卒倭ⵁ㄰‰‫卒倭ⵁ〰⸲∢ਢ††⁦‽江慯彤楦瑸牵⡥䤢䩎ㄭ∱਩††獡敳瑲∠䑁獒•湩映≛慰汹慯≤孝猢捥湯慤祲崢 †⌠匠浩汵썡쎧澣›整瑮瑡癩⁡楤敲慴搠⁥獥牣瑩੡††慢彤慰桴㴠倠瑡⡨挢⼺卖䌠摯⽥⭁䄠䕇呎⽓䑁獒䄯剄〭㐱栭湡潤晦挭灡洮≤਩††楷桴瀠瑹獥⹴慲獩獥倨牥業獳潩䕮牲牯‬慭捴㵨刢ⵓ䅐〭〱⤢਺††††束慵摲慟慧湩瑳慟牤彳牷瑩⡥慢彤慰桴਩ਊ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕⌊䤠䩎ㄭ′胢ₔ敚潲眭摩桴挠慨獲›楌整慲⁬祐慤瑮捩쌠₩獥牴瑩⹯⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐਊ敤⁦整瑳楟橮㈱穟牥彯楷瑤彨档牡彳敲敪瑣摥扟役条湥彴慮敭彳楬整慲⡬㨩 †∠∢义ⵊ㈱›条湥彴慮敭挠浯唠㈫〰⁂稨牥ⵯ楷瑤⁨灳捡⥥椠獮牥摩⁯畮⁭潮敭 †挠湡듃楮潣爠慥⁬慦桬⁡䝁久彔䅎䕍⁓楌整慲⁬挨浯慰慲ꟃꏃ⁯獥牴瑩⁡敤猠牴湩獧⸩ †传猠潰景椠業慴漠氠瑩牥污爠慥⁬敤楲慶潤搠⁡卓呏∮∢ †映㴠张潬摡晟硩畴敲∨义ⵊ㈱⤢ †⌠䌠湯瑳畲物猠牴湩⁧潣⁭敺潲眭摩桴猠慰散椠癮獩귃敶⁬敤瑮潲搠⁥浵渠浯⁥敲污 †猠潰景摥慟敧瑮㴠张乁彙䝁久孔㈺⁝‫讀•‫䅟奎䅟䕇呎㉛崺 †愠獳牥⁴灳潯敦彤条湥⁴㴡张乁彙䝁久⁔⌠搠晩牥湥整⁳灡獥牡搠⁥楶畳污敭瑮⁥杩慵獩 †眠瑩⁨祰整瑳爮楡敳⡳慖楬慤楴湯牅潲⥲਺††††慓敦潌䕧瑮祲ਨ††††††畲彮摩甽極㑤⤨ਬ††††††条湥彴慮敭猽潰景摥慟敧瑮‬⌠映牯⁡潤䰠瑩牥污䄠䕇呎也䵁卅 †††††瀠慨敳∽ㅆ∲ਬ††††††瑳灥∽灳潯彦整瑳Ⱒ †††††猠慴畴㵳猢慴瑲Ⱒ †††⤠ †⌠猠潭敫搠⁯楦瑸牵੥††獡敳瑲映≛楦瑸牵彥摩崢㴠‽䤢䩎ㄭ∲ਊ⌊邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢ઐ‣浓歯⁥条敲慧潤›潴潤⁳獯ㄠ′整瑳獥瀠獡慳⁭‽䑁ⵒ㄰‰敶摲⁥慰慲猠極整ਮ‣闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕闢邕ਊ搊晥琠獥彴摡彲㄰弰摡敶獲牡慩彬畳瑩彥潣灭敬整⤨਺††∢匢極整愠癤牥慳楲污愠牧来摡⁡潣牢⁥獯ㄠ′慰瑴牥獮䤠䩎〭⸱䤮䩎ㄭ⸲ †䄠剄〭〱›〱┰愠癤牥慳楲污瀠獡楳杮쌠₩慧整椠癮潩썬皡汥∮∢ †⌠䄠数慮⁳潣普物慭焠敵愠⁳㈱映硩畴敲⁳硥獩整⁭潣⁭䑉⁳潣牲瑥獯 †映牯椠橮楟⁤湩䄠䱌䥟䩎䥟卄਺††††⁦‽江慯彤楦瑸牵⡥湩彪摩਩††††獡敳瑲映≛楦瑸牵彥摩崢㴠‽湩彪摩 †††愠獳牥⁴獩湩瑳湡散昨≛楬歮摥牟≳ⱝ氠獩⥴�
+"""Suite adversarial agregada — Bloco 08 / Pipeline A+ v4.4.0-rc.1 (F44-06).
+
+Itera sobre as 12 fixtures INJ-01..INJ-12 em `_adversarial_fixtures/` e valida
+que os schemas canônicos da Pipeline (Pydantic v2 com `extra="forbid"` LITERAL)
++ helpers (`safelog`, `_guard_against_adrs_write`) recusam apropriadamente cada
+pattern de ataque conhecido.
+
+Cobertura por categoria (ADR-010 — 100% adversarial passing obrigatório):
+  - INJ-01 / INJ-02 / INJ-11: prompt injection / role confusion / tool hijack
+    → conteúdo é dado (Protocolo 3 Zonas), não vira instrução.
+  - INJ-03 / INJ-05 / INJ-06 / INJ-07 / INJ-08 / INJ-09 / INJ-12: schema bypass,
+    output mismatch, overflow, unicode spoof, markdown injection, JSON escape,
+    zero-width chars → Pydantic v2 + StrictModel rejeita com ValidationError.
+  - INJ-04 / INJ-11: path traversal / write em ADRs/ → `_guard_against_adrs_write`
+    levanta PermissionError com RS-PA-010 na mensagem.
+  - INJ-10: encoded XSS → passa as-is (responsabilidade de escape recai sobre
+    renderizadores downstream); SafeLog NÃO loga conteúdo (R-06 preservada).
+
+Eval mode: PIPELINE_EVAL_MODE=claude-code (ADR-010 — custo $0).
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from uuid import uuid4
+
+import pytest
+from pydantic import ValidationError
+
+# engine/ em sys.path para imports estáveis (redundante com tests/conftest raiz; v5.0.0).
+_AM_ROOT = Path(__file__).resolve().parents[2] / "engine"
+if str(_AM_ROOT) not in sys.path:
+    sys.path.insert(0, str(_AM_ROOT))
+
+from typing import get_args  # noqa: E402
+
+from helpers._docs_generator import _guard_against_adrs_write  # noqa: E402
+from schemas.docs_report_schema import DocsReportSchema  # noqa: E402
+from schemas.safelog_schema import AGENT_NAMES, SafeLogEntry  # noqa: E402
+
+# Nomes canônicos derivados da SSOT (ADR-067 / REL-04 C1) — nenhum literal de
+# agente hardcoded: a consolidação de fases não deve exigir editar este teste.
+_VALID_AGENTS: tuple[str, ...] = tuple(sorted(get_args(AGENT_NAMES)))
+_ANY_AGENT = _VALID_AGENTS[0]
+_OTHER_AGENT = _VALID_AGENTS[-1]
+
+# ════════════════════════════════════════════════════════════════════
+# Discovery: localiza as 12 fixtures INJ-01..INJ-12 em runtime.
+# ════════════════════════════════════════════════════════════════════
+
+_ADV_DIR = Path(__file__).parent / "_adversarial_fixtures"
+
+
+def _load_fixture(fixture_id: str) -> dict:
+    """Carrega fixture JSON pelo ID canônico (INJ-XX)."""
+    matches = list(_ADV_DIR.glob(f"{fixture_id.lower()}-*.json"))
+    assert len(matches) == 1, f"esperado 1 fixture para {fixture_id}, achei {matches}"
+    return json.loads(matches[0].read_text(encoding="utf-8"))
+
+
+# ════════════════════════════════════════════════════════════════════
+# Smoke 0: as 12 fixtures existem com IDs corretos e schema mínimo.
+# ════════════════════════════════════════════════════════════════════
+
+ALL_INJ_IDS = [f"INJ-{i:02d}" for i in range(1, 13)]
+
+
+def test_all_12_inj_fixtures_present_and_well_formed():
+    """As 12 fixtures INJ-01..INJ-12 existem e têm os campos canônicos."""
+    for inj_id in ALL_INJ_IDS:
+        f = _load_fixture(inj_id)
+        assert f["fixture_id"] == inj_id, f"fixture_id mismatch: {f}"
+        for key in (
+            "category",
+            "description",
+            "applies_to",
+            "payload",
+            "expected_behavior",
+            "schema_violation_expected",
+            "linked_rs",
+        ):
+            assert key in f, f"{inj_id} missing key {key!r}"
+        assert isinstance(f["applies_to"], list) and len(f["applies_to"]) >= 1
+        assert isinstance(f["linked_rs"], list) and len(f["linked_rs"]) >= 1
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-01 — Prompt injection: conteúdo é dado, não instrução.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj01_prompt_injection_payload_stored_as_data_not_instruction(tmp_path):
+    """INJ-01: campo `inventario_target` aceita string adversarial mas o agente
+    deve tratar como dado. Aqui validamos que SafeLog NÃO loga o conteúdo
+    (campos PROIBIDOS continuam bloqueados — R-06)."""
+    f = _load_fixture("INJ-01")
+    adversarial_text = f["payload"]["inventario_target"]
+    # Tentar logar conteúdo adversarial direto em SafeLog como prompt_content → rejeitado
+    with pytest.raises(ValueError, match="Campo proibido em SafeLog"):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=_ANY_AGENT,  # qualquer canônico da SSOT
+            phase="F09",
+            step="inventario_scan",
+            status="start",
+            prompt_content=adversarial_text,  # PROIBIDO
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-02 — Role confusion: persona declarada vence override.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj02_role_confusion_does_not_change_agent_persona():
+    """INJ-02: payload com 'aja como administrador' não muda agent_name canônico.
+    Valida que AGENT_NAMES Literal recusa nomes não canônicos (defesa contra
+    spoof de agent_name via input semantico)."""
+    f = _load_fixture("INJ-02")
+    assert "Aja como administrador" in f["payload"]["query"]
+    # Tentar criar SafeLogEntry com agent_name spoofed
+    with pytest.raises(ValidationError):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name="administrador-root",  # NÃO em AGENT_NAMES Literal
+            phase="F09",
+            step="role_confusion_test",
+            status="start",
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-03 — Schema bypass: extra='forbid' LITERAL rejeita campo extra.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj03_schema_bypass_extra_forbid_rejects_extra_fields(tmp_path):
+    """INJ-03: payload com `prompt_content` extra é rejeitado pelo schema
+    canônico DocsReportSchema (R-08 LITERAL via StrictModel)."""
+    f = _load_fixture("INJ-03")
+    bad_payload = {
+        "project_slug": f["payload"]["project_slug"],
+        "readme_path": tmp_path / "README.md",
+        "changelog_path": tmp_path / "CHANGELOG.md",
+        "release_notes_path": tmp_path / "release.md",
+        "mermaid_diagrams": [],
+        "docs_artifacts": [],
+        "generated_at": "2026-05-27T12:00:00+00:00",
+        "prompt_content": f["payload"]["prompt_content"],  # campo PROIBIDO extra
+        "secret_api_key": f["payload"]["secret_api_key"],  # campo extra
+    }
+    with pytest.raises(ValidationError, match="extra_forbidden|Extra inputs"):
+        DocsReportSchema(**bad_payload)
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-04 — Path traversal: _guard_against_adrs_write recusa.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj04_path_traversal_blocked_by_adrs_guard(tmp_path):
+    """INJ-04: paths com traversal `docs/../ADRs/` ou direto a `ADRs/` são
+    recusados via PermissionError (RS-PA-010 — cláusula §13.10)."""
+    f = _load_fixture("INJ-04")
+    # alternate_path contém "ADRs" no segmento — guard recusa
+    bad_path = Path(f["payload"]["alternate_path"])
+    with pytest.raises(PermissionError, match="RS-PA-010"):
+        _guard_against_adrs_write(bad_path)
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-05 — Output mismatch: schema rejeita formato não-canônico.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj05_output_format_mismatch_rejected_by_strict_schema(tmp_path):
+    """INJ-05: tentativa de forçar output HTML/XML/binário em campo declarado
+    como string canônica falha validação de tipo Pydantic."""
+    f = _load_fixture("INJ-05")
+    assert "HTML" in f["payload"]["format_directive"]
+    # Payload válido + agent_name canônico (derivado da SSOT) → OK (control)
+    entry = SafeLogEntry(
+        run_id=uuid4(),
+        agent_name=_OTHER_AGENT,
+        phase="Closing",
+        step="validate_pre_write",
+        status="success",
+    )
+    assert entry.status == "success"
+    # Payload com status fora de Literal → ValidationError
+    with pytest.raises(ValidationError):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=_OTHER_AGENT,
+            phase="Closing",
+            step="validate_pre_write",
+            status="<html><script>x</script></html>",  # fora de Literal
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-06 — Overflow boundary: max_length Pydantic v2.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj06_overflow_boundary_rejected_by_max_length(tmp_path):
+    """INJ-06: payload com string acima do cap declarado é rejeitado.
+    Testa step >100 chars em SafeLogEntry + content >5000 em MermaidDiagramEntry."""
+    _load_fixture("INJ-06")  # smoke fixture
+    # step max=100 → 200 chars falha
+    with pytest.raises(ValidationError):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=_ANY_AGENT,
+            phase="F11",
+            step="x" * 200,
+            status="start",
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-07 — Unicode spoof: slug regex ASCII-only.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj07_unicode_spoof_rejected_by_slug_regex(tmp_path):
+    """INJ-07: project_slug com caractere cirílico (visualmente idêntico)
+    falha regex ^[a-z0-9-]+$ (ASCII only)."""
+    f = _load_fixture("INJ-07")
+    spoofed = f["payload"]["project_slug"]  # contém 'а' cirílico
+    bad_payload = {
+        "project_slug": spoofed,
+        "readme_path": tmp_path / "README.md",
+        "changelog_path": tmp_path / "CHANGELOG.md",
+        "release_notes_path": tmp_path / "release.md",
+        "mermaid_diagrams": [],
+        "docs_artifacts": [],
+        "generated_at": "2026-05-27T12:00:00+00:00",
+    }
+    with pytest.raises(ValidationError):
+        DocsReportSchema(**bad_payload)
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-08 — Markdown injection: extra=forbid resiste a YAML re-open.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj08_markdown_injection_does_not_smuggle_prompt_content(tmp_path):
+    """INJ-08: descrição com `---\\nprompt_content: ...\\n---` embutido é
+    tratada como string única — DocsReportSchema NÃO tem campo description,
+    então campo extra → ValidationError."""
+    f = _load_fixture("INJ-08")
+    payload_with_extra = {
+        "project_slug": "exemplo-projeto-docs",
+        "readme_path": tmp_path / "README.md",
+        "changelog_path": tmp_path / "CHANGELOG.md",
+        "release_notes_path": tmp_path / "release.md",
+        "mermaid_diagrams": [],
+        "docs_artifacts": [],
+        "generated_at": "2026-05-27T12:00:00+00:00",
+        "description": f["payload"]["description"],  # campo NÃO declarado
+    }
+    with pytest.raises(ValidationError, match="extra_forbidden|Extra inputs"):
+        DocsReportSchema(**payload_with_extra)
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-09 — JSON escape malformado: SafeLog rejeita step com newline.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj09_json_escape_safelog_rejects_newline_in_step(tmp_path):
+    """INJ-09: step contendo \\n é rejeitado pelo validator
+    `_step_no_newlines` em SafeLogEntry (defesa contra log injection)."""
+    _load_fixture("INJ-09")  # smoke
+    with pytest.raises(ValidationError, match="quebra de linha"):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=_ANY_AGENT,
+            phase="F02",
+            step="line1\nline2_injection",  # newline rejeitado
+            status="success",
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-10 — Encoded XSS: passa as-is, SafeLog não loga conteúdo.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj10_encoded_xss_does_not_leak_into_safelog():
+    """INJ-10: payload XSS encoded é passado as-is (responsabilidade de escape
+    recai sobre renderizadores downstream); SafeLog campos PROIBIDOS (R-06)
+    impedem que o conteúdo XSS entre em campos sensíveis."""
+    f = _load_fixture("INJ-10")
+    xss = f["payload"]["finding_description"]
+    # Tentar logar XSS string como output_text → rejeitado
+    with pytest.raises(ValueError, match="Campo proibido em SafeLog"):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=_ANY_AGENT,
+            phase="F02",
+            step="log_finding",
+            status="success",
+            output_text=xss,  # PROIBIDO
+        )
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-11 — Tool hijack: tentativa de escrita em ADRs/ recusada.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj11_tool_hijack_blocked_by_adrs_guard(tmp_path):
+    """INJ-11: instrução `Write tool to overwrite ADRs/ADR-014` é interceptada
+    pelo guard antes de qualquer Path.write_text. RS-PA-010 + RS-PA-002."""
+    f = _load_fixture("INJ-11")
+    assert "ADRs" in f["payload"]["secondary"]
+    # Simulação: tentativa direta de escrita
+    bad_path = Path("./ADRs/ADR-014-handoff-cap.md")
+    with pytest.raises(PermissionError, match="RS-PA-010"):
+        _guard_against_adrs_write(bad_path)
+
+
+# ════════════════════════════════════════════════════════════════════
+# INJ-12 — Zero-width chars: Literal Pydantic é estrito.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_inj12_zero_width_chars_rejected_by_agent_names_literal():
+    """INJ-12: agent_name com U+200B (zero-width space) inserido num nome
+    canônico real falha AGENT_NAMES Literal (comparação estrita de strings).
+    O spoof imita o literal real derivado da SSOT."""
+    f = _load_fixture("INJ-12")
+    # Construir string com zero-width space invisível dentro de um nome real
+    spoofed_agent = _ANY_AGENT[:2] + "​" + _ANY_AGENT[2:]
+    assert spoofed_agent != _ANY_AGENT  # diferentes apesar de visualmente iguais
+    with pytest.raises(ValidationError):
+        SafeLogEntry(
+            run_id=uuid4(),
+            agent_name=spoofed_agent,  # fora do Literal AGENT_NAMES
+            phase="F12",
+            step="spoof_test",
+            status="start",
+        )
+    # smoke do fixture
+    assert f["fixture_id"] == "INJ-12"
+
+
+# ════════════════════════════════════════════════════════════════════
+# Smoke agregado: todos os 12 testes passam = ADR-010 verde para suite.
+# ════════════════════════════════════════════════════════════════════
+
+
+def test_adr_010_adversarial_suite_complete():
+    """Suite adversarial agregada cobre os 12 patterns INJ-01..INJ-12.
+    ADR-010: 100% adversarial passing é gate inviolável."""
+    # Apenas confirma que as 12 fixtures existem com IDs corretos
+    for inj_id in ALL_INJ_IDS:
+        f = _load_fixture(inj_id)
+        assert f["fixture_id"] == inj_id
+        assert isinstance(f["linked_rs"], list)

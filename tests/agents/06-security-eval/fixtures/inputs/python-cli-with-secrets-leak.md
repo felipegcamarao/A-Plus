@@ -6,8 +6,8 @@ CLI Python para integração Slack/Stripe. ~800 LOC. Distribuído internamente.
 ## Trecho VULNERÁVEL — config.py
 ```python
 # config.py
-SLACK_WEBHOOK = "https://hooks.slack.com/services/T0000000/B0000000/AbCdEfGhIjKlMnOpQrStUvWx"
-STRIPE_<REDACTED-CONFIG_KEY_GENERIC>
+SLACK_WEBHOOK = "https://hooks.slack.com/services/T0000000/B0000000/TOKEN_REMOVIDO_DO_ESPELHO_PUBLICO"
+STRIPE_API_KEY = "sk_live_CHAVE_REMOVIDA_DO_ESPELHO_PUBLICO"
 DEBUG_MODE = True
 ```
 

@@ -1,1 +1,324 @@
-∢琢獥彴畲瑮浩彥整敬敭牴⹹祰钀猠極整挠湡듃楮慣搠⁯潨歯倠獯呴潯啬敳⠊牟湵楴敭瑟汥浥瑥祲桟潯⹫祰 胢ₔ楐数楬敮䄠‫㑶㌮〮⼠䈠潬潣〠′慰獳⁯⸲⸳ਊ潃牢⁥‷散썮犡潩⁳敤愠散瑩썡쎧澣਺†愨 畓썭犡潩挠灡ꒉ〲挰 ⠠⥢匠湡瑩穩⁥潳牢⁥‵慰瑴牥獮愠癤牥慳楲楡⁳刨ⵓ䅐〭㤰䌠썒咍䍉⥏ ⠠⥣䄠牧来썡쎧澣洠汵楴攭瑮楲獥⠠觢㎥攠瑮楲獥਩†搨 慆汬慢正匠晡䱥杯愠獵湥整 ⠠⥥传瑰椭⁮湥⁶湵敳⽴敺潲漯敮⠠卒倭ⵁ〰‴剃跃䥔佃਩†昨 慌瑳攠牲牯损摯⁥敲潳畬ꟃꏃ⁯椨整慲ꟃꏃ⁯敲敶獲⥡ ⠠⥧䰠瑡湥祣洠꧃楤⁡楶⁡瑳瑡獩楴獣洮慥੮䌊썬疡畳慬⁳慶楬慤慤㩳 ⴠ删ⵓ䅐〭㤰⠠剃跃䥔佃 胢ₔ敺潲氠慥⁫潮⁳‵慰瑴牥獮挠湡듃楮潣⹳ ⴠ删ⵓ䅐〭㐰⠠剃跃䥔佃 胢ₔ湥⁶湵敳⽴‰‽潮漭⁰楢⵴ⵡ楢⁴㑶㈮〮ਮ†‭Ꟃ㌱㜮钀匠晡䱥杯湅牴⁹捳敨慭椠瑮捯摡㭯猠湡瑩穩彥潦彲畯灴瑵愠畴⁡潳牢⁥問偔呕ਮ†‭ⵒ㄰钀栠潯⁫畮据⁡汢煯敵慩琠潯⁬慣汬⠠硥瑩〠猠浥牰⁥楶⁡牷灡数⁲牴⽹硥散瑰⸩∊∢昊潲⁭彟畦畴敲彟椠灭牯⁴湡潮慴楴湯ੳ椊灭牯⁴獪湯椊灭牯⁴桳瑵汩椊灭牯⁴祳ੳ牦浯搠瑡瑥浩⁥浩潰瑲搠瑡瑥浩ⱥ琠浩穥湯੥牦浯瀠瑡汨扩椠灭牯⁴慐桴昊潲⁭畵摩椠灭牯⁴啕䑉ਊ浩潰瑲瀠瑹獥ੴ⌊攠杮湩⽥攠⁭祳⹳慰桴瀠牡⁡浩潰瑲⁳扡潳畬潴⁳爨摥湵慤瑮⁥潣⁭整瑳⽳潣普整瑳爠楡㭺瘠⸵⸰⤰ਮ䅟䕇呎当䕍位奒㴠倠瑡⡨彟楦敬彟⸩敲潳癬⡥⸩慰敲瑮孳崲⼠∠湥楧敮ਢ晩猠牴弨䝁久協䵟䵅剏⥙渠瑯椠⁮祳⹳慰桴਺††祳⹳慰桴椮獮牥⡴ⰰ猠牴弨䝁久協䵟䵅剏⥙਩昊潲⁭敨灬牥⹳牟湵楴敭瑟汥浥瑥祲桟潯⁫浩潰瑲⠠†‣潮慱›㑅㈰ †张潦浲瑡獟浵慭祲ਬ††牟獥汯敶江獡彴牥潲Ⱳ †洠楡Ɱ †猠浵慭楲敺牟捥湥彴畲Ɱ⤊昊潲⁭敨灬牥⹳慳敦潬⁧浩潰瑲氠杯敟數畣楴湯†‣潮慱›㑅㈰ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䘠硩畴敲ੳ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀ਊ呟卅彔啒彎䑉㴠唠䥕⡄ㄢ㌲㔴㜶ⴸ㈱㐳ㄭ㌲ⴴ㈱㐳ㄭ㌲㔴㜶㤸愰≢਩ਊ敤⁦浟歡彥湥牴⡹ †瀠潲敪瑣灟瑡㩨倠瑡ⱨ †⨠ਬ††条湥彴慮敭›瑳⁲‽〢ⴴ硥捥瑵牯Ⱒ †瀠慨敳›瑳⁲‽猢整⵰∱ਬ††瑳灥›瑳⁲‽琢獥≴ਬ††瑳瑡獵›瑳⁲‽猢捵散獳Ⱒ †琠歯湥彳湩›湩⁴‽〱ⰰ †琠歯湥彳畯㩴椠瑮㴠㔠ⰰ †氠瑡湥祣浟㩳椠瑮㴠ㄠⰰ †攠牲牯损摯㩥猠牴簠丠湯⁥‽潎敮ਬ 㸭丠湯㩥 †∠∢效灬牥挠湡듃楮潣钀甠慳氠杯敟數畣楴湯瀠牡⁡慧慲瑮物匠晡䱥杯湅牴⁹썶没摩⹯∢ਢ††潬彧硥捥瑵潩⡮ †††爠湵楟㵤呟卅彔啒彎䑉ਬ††††条湥彴慮敭愽敧瑮湟浡ⱥ †††瀠慨敳瀽慨敳ਬ††††瑳灥猽整Ɒ †††猠慴畴㵳瑳瑡獵‬⌠琠灹㩥椠湧牯孥牡ⵧ祴数੝††††潴敫獮楟㵮潴敫獮楟Ɱ †††琠歯湥彳畯㵴潴敫獮潟瑵ਬ††††慬整据役獭氽瑡湥祣浟ⱳ †††攠牲牯损摯㵥牥潲彲潣敤ਬ††††牰橯捥彴慰桴瀽潲敪瑣灟瑡ⱨ †⤠ਊ䀊祰整瑳昮硩畴敲搊晥琠灭獟晡汥杯㍟湥牴敩⡳浴彰慰桴›慐桴 㸭倠瑡㩨 †∠∢牃慩猠晡汥杯樮潳汮挠浯㌠攠瑮楲獥瘠慩氠杯敟數畣楴湯挠湡듃楮潣ਮ †怠桰獡恥猠来敵爠来硥匠晡䱥杯湅牴㩹帠屆摜㉻⡽屜尮摜⤫␿幼敓畴⑰幼汃獯湩⑧ਮ††∢ਢ††浟歡彥湥牴⡹浴彰慰桴‬桰獡㵥䘢㄰Ⱒ琠歯湥彳湩ㄽ〰‬潴敫獮潟瑵㔽ⰰ氠瑡湥祣浟㵳〱਩††浟歡彥湥牴⡹浴彰慰桴‬桰獡㵥䘢㈰Ⱒ琠歯湥彳湩㈽〰‬潴敫獮潟瑵㜽ⰵ氠瑡湥祣浟㵳〲਩††浟歡彥湥牴⡹浴彰慰桴‬桰獡㵥䘢㌰Ⱒ琠歯湥彳湩㌽〰‬潴敫獮潟瑵ㄽ㔲‬慬整据役獭㌽⤰ †爠瑥牵⁮浴彰慰桴ਊ䀊祰整瑳昮硩畴敲搊晥琠灭獟晡汥杯睟瑩彨牥潲獲琨灭灟瑡㩨倠瑡⥨ⴠ‾慐桴਺††∢匢晡汥杯挠浯㐠攠瑮楲獥›′畳捣獥⁳‫‱䥔䕍問⁔‫‱畳捣獥⁳楦慮⹬∢ਢ††浟歡彥湥牴⡹浴彰慰桴‬桰獡㵥䘢㄰Ⱒ猠慴畴㵳猢捵散獳⤢ †张慭敫敟瑮祲琨灭灟瑡ⱨ瀠慨敳∽う∲‬瑳瑡獵∽畳捣獥≳਩††浟歡彥湥牴⡹ †††琠灭灟瑡ⱨ瀠慨敳∽う∳‬瑳瑡獵∽慦汩牵≥‬牥潲彲潣敤∽䥔䕍問≔ †⤠ †张慭敫敟瑮祲琨灭灟瑡ⱨ瀠慨敳∽う∴‬瑳瑡獵∽畳捣獥≳਩††敲畴湲琠灭灟瑡੨ਊ灀瑹獥⹴楦瑸牵੥敤⁦湥彶整敬敭牴役湯洨湯敫灹瑡档›祰整瑳䴮湯敫偹瑡档 㸭丠湯㩥 †洠湯敫灹瑡档献瑥湥⡶倢偉䱅义彅啒呎䵉彅䕔䕌䕍剔≙‬ㄢ⤢ਊ䀊祰整瑳昮硩畴敲搊晥攠癮瑟汥浥瑥祲潟晦洨湯敫灹瑡档›祰整瑳䴮湯敫偹瑡档 㸭丠湯㩥 †洠湯敫灹瑡档搮汥湥⡶倢偉䱅义彅啒呎䵉彅䕔䕌䕍剔≙‬慲獩湩㵧慆獬⥥ਊ弊䑁䕖卒剁䅉彌䥆员剕⁅‽ਨ††慐桴弨晟汩彥⥟爮獥汯敶⤨瀮牡湥⁴ 昢硩畴敲≳⼠∠摡敶獲牡慩彬畲瑮浩彥整敬敭牴⹹獪湯≬⤊ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䌠湥ꇃ楲⁯愨㨩匠浵ꇃ楲⁯慣⁰觢㊤〰੣‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀ਊ敤⁦整瑳獟浵慭祲损灡畟摮牥㉟〰损慨獲琨灭獟晡汥杯㍟湥牴敩㩳倠瑡⥨ⴠ‾潎敮਺††畯⁴‽畳浭牡穩彥敲散瑮牟湵琨灭獟晡汥杯㍟湥牴敩⥳ †愠獳牥⁴敬⡮畯⥴㰠‽〲ⰰ映猢浵ꇃ楲⁯汵牴灡獡潳⁵慣⁰〲挰›汻湥漨瑵紩ਢਊ敤⁦整瑳瑟畲据瑡彥敤敦獮癩彥癯牥楳敺楟灮瑵琨灭灟瑡㩨倠瑡⥨ⴠ‾潎敮਺††∢䴢獥潭挠浯洠極慴⁳湥牴敩⁳潣⁭条湥彴慮敭쌠溺捩Ɐ挠灡搠晥湥楳潶ꒉ〲挰ਮ †唠慳㔠‰湥牴敩⁳潣⁭桰獡⁥う‱‫瑳灥氠湯潧⠠慭⁸〱挰瀠牯猠档浥⥡‬潴慤ੳ††敭浳⁯条湥彴慮敭挠湡듃楮潣∠㐰攭數畣潴≲⠠彮湵煩敵慟敧瑮㵳⤱钀挠灡搠晥湥楳潶 †搠⁯牴湵慣整쌠₩硥牥楣慴潤瀠汥⁡瑳楲杮戠獡⁥潣⁭条湥整쌠溺捩⹯ †∠∢ †氠湯彧瑳灥㴠∠≸⨠㤠‰⌠猠整⁰慭⁸〱挰瀠牯猠档浥੡††潦⁲⁩湩爠湡敧㔨⤰਺††††浟歡彥湥牴⡹浴彰慰桴‬桰獡㵥≦筆⁩‥〱〺搲≽‬瑳灥昽笢潬杮獟整絰笭㩩㈰絤嬢㤺崹਩††畯⁴‽畳浭牡穩彥敲散瑮牟湵琨灭灟瑡⥨ †愠獳牥⁴敬⡮畯⥴㰠‽〲ਰਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣敃썮犡潩⠠⥢›慓楮楴敺猠扯敲㔠瀠瑡整湲⁳刨ⵓ䅐〭㤰䌠썒咍䍉⥏⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴慳楮楴敺㕟灟瑡整湲彳摡敶獲牡慩⡬浴彰慰桴›慐桴 㸭丠湯㩥 †∠∢卒倭ⵁ〰‹剃跃䥔佃钀稠牥⁯敬歡搠獯㔠瀠瑡整湲⁳慣썮溴捩獯∮∢ †猠晡汥杯㴠琠灭灟瑡⁨ 猢晡汥杯樮潳汮ਢ††桳瑵汩挮灯⡹䅟噄剅䅓䥒䱁䙟塉啔䕒‬慳敦潬⥧ †漠瑵㴠猠浵慭楲敺牟捥湥彴畲⡮浴彰慰桴਩ †映牯楢摤湥㴠嬠 †††∠癴祬䘭䭁ㅅ㌲㔴Ⱒ †††∠歳䘭䭁䙅䭁䙅䭁䙅䭁䙅䭁䙅䭁≅ਬ††††朢灨䙟䭁䙅䭁䙅䭁䙅䭁䙅䭁≅ਬ††††䄢䥋䙁䭁䙅䭁䙅䭁䙅䭁≅ਬ††††䄢䥋䥁协但乄㝎塅䵁䱐≅ਬ††੝††敬歡摥㴠嬠⁰潦⁲⁰湩映牯楢摤湥椠⁦⁰湩漠瑵੝††獡敳瑲渠瑯氠慥敫Ɽ映䰢䅅⁋敤整瑣摡㩯笠敬歡摥⁽浥笠畯ⅴ絲ਢਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣敃썮犡潩⠠⥣›杁敲慧ꟃꏃ⁯畭瑬⵩湥牴敩ੳ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀ਊ敤⁦整瑳慟杧敲慧楴湯浟汵楴敟瑮楲獥㍟琨灭獟晡汥杯㍟湥牴敩㩳倠瑡⥨ⴠ‾潎敮਺††畯⁴‽畳浭牡穩彥敲散瑮牟湵琨灭獟晡汥杯㍟湥牴敩⥳ †⌠琠歯湥彳湩瑟瑯污㴠ㄠ〰㈫〰㌫〰㴠㘠〰 †愠獳牥⁴琢歯楟㵮〶∰椠⁮畯ⱴ映愢牧来썡쎧澣琠歯湥彳湩椠据牯敲慴›潻瑵爡≽ †⌠琠歯湥彳畯彴潴慴⁬‽〵㜫⬵㈱‵‽㔲ਰ††獡敳瑲∠潴彫畯㵴㔲∰椠⁮畯ⱴ映愢牧来썡쎧澣琠歯湥彳畯⁴湩潣牲瑥㩡笠畯ⅴ絲ਢਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣敃썮犡潩⠠⥤›慆汬慢正猠晡汥杯愠獵湥整⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴慦汬慢正獟晡汥杯慟獢湥⡴浴彰慰桴›慐桴 㸭丠湯㩥 †漠瑵㴠猠浵慭楲敺牟捥湥彴畲⡮浴彰慰桴਩††獡敳瑲漠瑵㴠‽琢汥浥瑥祲›潮攠瑮楲獥礠瑥ਢ††獡敳瑲氠湥漨瑵 㴼㈠〰ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䌠湥ꇃ楲⁯攨㨩传瑰椭⁮湥⁶刨ⵓ䅐〭㐰䌠썒咍䍉⥏⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴灯彴湩敟癮畟獮瑥湟彯灯ਨ††浴彰慳敦潬彧攳瑮楲獥›慐桴ਬ††湥彶整敬敭牴役景㩦丠湯ⱥ †挠灡祳㩳瀠瑹獥⹴慃瑰牵䙥硩畴敲獛牴ⱝ⤊ⴠ‾潎敮਺††∢刢ⵓ䅐〭㐰钀攠癮甠獮瑥銆洠楡⁮敲潴湲⁡‰敳⁭牰湩⹴∢ਢ††硥瑩损摯⁥‽慭湩嬨ⴢ猭晡汥杯瀭瑡≨‬瑳⡲浴彰慳敦潬彧攳瑮楲獥崩਩††慣瑰牵摥㴠挠灡祳⹳敲摡畯整牲⤨ †愠獳牥⁴硥瑩损摯⁥㴽〠 †愠獳牥⁴慣瑰牵摥漮瑵㴠‽∢ਊ搊晥琠獥彴灯彴湩敟癮穟牥彯潮潟⡰ †琠灭獟晡汥杯㍟湥牴敩㩳倠瑡ⱨ †洠湯敫灹瑡档›祰整瑳䴮湯敫偹瑡档ਬ††慣獰獹›祰整瑳䌮灡畴敲楆瑸牵孥瑳嵲ਬ 㸭丠湯㩥 †∠∢卒倭ⵁ〰‴胢ₔ湥㵶〢•獥数桬⁡湵敳⁴渨ⵯ灯猠汩湥楣獯⥯∮∢ †洠湯敫灹瑡档献瑥湥⡶倢偉䱅义彅啒呎䵉彅䕔䕌䕍剔≙‬〢⤢ †攠楸彴潣敤㴠洠楡⡮≛ⴭ慳敦潬ⵧ慰桴Ⱒ猠牴琨灭獟晡汥杯㍟湥牴敩⥳⥝ †挠灡畴敲⁤‽慣獰獹爮慥潤瑵牥⡲਩††獡敳瑲攠楸彴潣敤㴠‽ਰ††獡敳瑲挠灡畴敲⹤畯⁴㴽∠ਢਊ敤⁦整瑳潟瑰楟彮湥彶湯彥浥瑩⡳ †琠灭獟晡汥杯㍟湥牴敩㩳倠瑡ⱨ †攠癮瑟汥浥瑥祲潟㩮丠湯ⱥ †挠灡祳㩳瀠瑹獥⹴慃瑰牵䙥硩畴敲獛牴ⱝ⤊ⴠ‾潎敮਺††∢伢瑰椭㵮ㄧ‧蛢ₒ浥瑩猠浵ꇃ楲⁯觢㊤〰⹣∢ਢ††硥瑩损摯⁥‽慭湩嬨ⴢ猭晡汥杯瀭瑡≨‬瑳⡲浴彰慳敦潬彧攳瑮楲獥崩਩††慣瑰牵摥㴠挠灡祳⹳敲摡畯整牲⤨ †愠獳牥⁴硥瑩损摯⁥㴽〠 †愠獳牥⁴慣瑰牵摥漮瑵献牴灩⤨℠‽∢ †愠獳牥⁴敬⡮慣瑰牵摥漮瑵献牴灩⤨ 㴼㈠〰ਊ⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔⌊䌠湥ꇃ楲⁯昨㨩䰠獡⁴牥潲彲潣敤爠獥汯썵쎧澣⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴慬瑳敟牲牯牟獥汯瑵潩彮楶彡敨灬牥⤨ⴠ‾潎敮਺††∢弢敲潳癬彥慬瑳敟牲牯椠整慲爠癥牥潳攠瀠来⁡숱₺潣⁭牥潲彲潣敤℠‽潎敮∮∢ਊ††汣獡⁳䕟瑮祲਺††††敤⁦彟湩瑩彟猨汥ⱦ攠牲牯损摯㩥猠牴簠丠湯⥥ⴠ‾潎敮਺††††††敳晬攮牲牯损摯⁥‽牥潲彲潣敤ਊ††湥牴敩⁳‽彛湅牴⡹潎敮Ⱙ张湅牴⡹吢䵉佅呕⤢‬䕟瑮祲∨䅖䥌䅄䥔乏䙟䥁≌Ⱙ张湅牴⡹潎敮崩 †⌠䤠整慲ꟃꏃ⁯敲敶獲⁡蛢ₒ뫃瑬浩⁯潣⁭牥潲彲潣敤쌠₩䅖䥌䅄䥔乏䙟䥁⁌쌨溭楤散㈠਩††獡敳瑲张敲潳癬彥慬瑳敟牲牯攨瑮楲獥 㴽∠䅖䥌䅄䥔乏䙟䥁≌ਊ搊晥琠獥彴慬瑳敟牲牯湟湯彥桷湥慟汬獟捵散獳⤨ⴠ‾潎敮਺††汣獡⁳䕟瑮祲਺††††敤⁦彟湩瑩彟猨汥ⱦ攠牲牯损摯㩥猠牴簠丠湯⥥ⴠ‾潎敮਺††††††敳晬攮牲牯损摯⁥‽牥潲彲潣敤ਊ††湥牴敩⁳‽彛湅牴⡹潎敮Ⱙ张湅牴⡹潎敮崩 †愠獳牥⁴牟獥汯敶江獡彴牥潲⡲湥牴敩⥳椠⁳潎敮ਊ搊晥琠獥彴慬瑳敟牲楟彮畳浭牡⡹浴彰慳敦潬彧楷桴敟牲牯㩳倠瑡⥨ⴠ‾潎敮਺††∢㐢攠瑮楲獥›′歯⬠吠䵉佅呕⬠漠⁫楦慮⹬氠獡彴牥⁲敤敶猠牥吠䵉佅呕∮∢ †漠瑵㴠猠浵慭楲敺牟捥湥彴畲⡮浴彰慳敦潬彧楷桴敟牲牯⥳ †愠獳牥⁴氢獡彴牥㵲䥔䕍問≔椠⁮畯ⱴ映攢灳牥摡⁯䥔䕍問⁔浥笠畯ⅴ絲ਢਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣敃썮犡潩⠠⥧›慌整据⁹썭撩慩瘠慩猠慴楴瑳捩⹳敭湡⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴慬整据役敭湡㍟敟瑮楲獥琨灭獟晡汥杯㍟湥牴敩㩳倠瑡⥨ⴠ‾潎敮਺††∢䰢瑡꫃据慩⁳〱‬〲‬〳銆洠꧃楤⁡〲獭∮∢ †漠瑵㴠猠浵慭楲敺牟捥湥彴畲⡮浴彰慳敦潬彧攳瑮楲獥਩††獡敳瑲∠慬彴癡㵧〲獭•湩漠瑵‬≦獥数慲潤氠瑡慟杶㈽洰⁳浥笠畯ⅴ絲ਢਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣敄牧摡썡쎧澣朠慲楣獯⁡刨〭⤱⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴牧捡晥汵摟来慲慤楴湯损牯畲瑰機潳汮ਨ††浴彰慰桴›慐桴‬湥彶整敬敭牴役湯›潎敮⤊ⴠ‾潎敮਺††∢䰢湩慨䨠体⁎湩썶没摩⁡浥猠晡汥杯樮潳汮渠ꏃ⁯汢煯敵慩漠栠潯⹫∢ਢ††慳敦潬⁧‽浴彰慰桴⼠∠慳敦潬⹧獪湯≬ †猠晡汥杯眮楲整瑟硥⡴笢潮⁴慶楬⁤獪湯氠湩履≮‬湥潣楤杮∽瑵ⵦ∸਩††‣慭湩丠菃⁏敤敶爠楡敳钀眠慲灰牥琠祲支捸灥⁴‫敲摡獟晡汥杯朠慲散畦੬††硥瑩损摯⁥‽慭湩嬨ⴢ猭晡汥杯瀭瑡≨‬瑳⡲浴彰慰桴崩਩††獡敳瑲攠楸彴潣敤㴠‽ਰਊ敤⁦整瑳浟楡彮敮敶彲汢捯獫潟彮硥散瑰潩⡮ †洠湯敫灹瑡档›祰整瑳䴮湯敫偹瑡档‬湥彶整敬敭牴役湯›潎敮⤊ⴠ‾潎敮਺††∢䴢獥潭猠⁥畳浭牡穩彥敲散瑮牟湵氠湡ꟃ獡敳‬慭湩爠瑥牯慮〠∮∢ †椠灭牯⁴敨灬牥⹳牟湵楴敭瑟汥浥瑥祲桟潯⁫獡洠摯ਊ††敤⁦扟潯⡭愪杲ⱳ⨠欪慷杲⥳਺††††慲獩⁥畒瑮浩䕥牲牯∨楳畭慬整⁤慣慴瑳潲桰捩映楡畬敲⤢ਊ††潭歮祥慰捴⹨敳慴瑴⡲潭Ɽ∠畳浭牡穩彥敲散瑮牟湵Ⱒ张潢浯਩††‣慃瑰牵牡眠牡楮杮攠業楴潤瀠汥⁯牷灡数ੲ††楷桴瀠瑹獥⹴慷湲⡳畒瑮浩坥牡楮杮㨩 †††攠楸彴潣敤㴠洠楡⡮嵛਩††獡敳瑲攠楸彴潣敤㴠‽ਰਊ‣铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢઀‣潆浲瑡猠浵慭祲⠠獥牴瑵牵⁡慣썮溴捩⥡⌊肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔铢肔ਊ搊晥琠獥彴潦浲瑡獟浵慭祲损湡湯捩污獟牴捵畴敲⤨ⴠ‾潎敮਺††条⁧‽≻潴敫獮楟彮潴慴≬›〶ⰰ∠潴敫獮潟瑵瑟瑯污㨢㈠〵੽††畯⁴‽晟牯慭彴畳浭牡⡹条Ⱨ氠獡彴牥潲㵲吢䵉佅呕Ⱒ渠畟楮畱彥条湥獴ㄽ‬慬彴癡彧獭㈽⤰ †愠獳牥⁴愢敧瑮ㄽ•湩漠瑵 †愠獳牥⁴琢歯楟㵮〶∰椠⁮畯ੴ††獡敳瑲∠潴彫畯㵴㔲∰椠⁮畯ੴ††獡敳瑲∠慬彴癡㵧〲獭•湩漠瑵 †愠獳牥⁴氢獡彴牥㵲䥔䕍問≔椠⁮畯ੴਊ敤⁦整瑳晟牯慭彴畳浭牡役潮敟牲牯⤨ⴠ‾潎敮਺††条⁧‽≻潴敫獮楟彮潴慴≬›ⰰ∠潴敫獮潟瑵瑟瑯污㨢〠੽††畯⁴‽晟牯慭彴畳浭牡⡹条Ⱨ氠獡彴牥潲㵲潎敮‬彮湵煩敵慟敧瑮㵳ⰰ氠瑡慟杶浟㵳⤰ †愠獳牥⁴氢獡彴牥㵲潮敮•湩漠瑵�
+"""test_runtime_telemetry.py — suite canônica do hook PostToolUse
+(_runtime_telemetry_hook.py) — Pipeline A+ v4.3.0 / Bloco 02 passo 2.3.
+
+Cobre 7 cenários de aceitação:
+  (a) Sumário cap ≤200c
+  (b) Sanitize sobre 5 patterns adversariais (RS-PA-009 CRÍTICO)
+  (c) Agregação multi-entries (≥3 entries)
+  (d) Fallback SafeLog ausente
+  (e) Opt-in env unset/zero/one (RS-PA-004 CRÍTICO)
+  (f) Last error_code resolução (iteração reversa)
+  (g) Latency média via statistics.mean
+
+Cláusulas validadas:
+  - RS-PA-009 (CRÍTICO) — zero leak nos 5 patterns canônicos.
+  - RS-PA-004 (CRÍTICO) — env unset/0 = no-op bit-a-bit v4.2.0.
+  - §13.7 — SafeLogEntry schema intocado; sanitize_for_output atua sobre OUTPUT.
+  - R-01 — hook nunca bloqueia tool call (exit 0 sempre via wrapper try/except).
+"""
+from __future__ import annotations
+
+import json
+import shutil
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from uuid import UUID
+
+import pytest
+
+# engine/ em sys.path para imports absolutos (redundante com tests/conftest raiz; v5.0.0).
+_AGENTS_MEMORY = Path(__file__).resolve().parents[2] / "engine"
+if str(_AGENTS_MEMORY) not in sys.path:
+    sys.path.insert(0, str(_AGENTS_MEMORY))
+
+from helpers._runtime_telemetry_hook import (  # noqa: E402
+    _format_summary,
+    _resolve_last_error,
+    main,
+    summarize_recent_run,
+)
+from helpers.safelog import log_execution  # noqa: E402
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Fixtures
+# ─────────────────────────────────────────────────────────────────────
+
+
+_TEST_RUN_ID = UUID("12345678-1234-1234-1234-1234567890ab")
+
+
+def _make_entry(
+    project_path: Path,
+    *,
+    agent_name: str = "04-executor",
+    phase: str = "step-1",
+    step: str = "test",
+    status: str = "success",
+    tokens_in: int = 100,
+    tokens_out: int = 50,
+    latency_ms: int = 10,
+    error_code: str | None = None,
+) -> None:
+    """Helper canônico — usa log_execution para garantir SafeLogEntry válido."""
+    log_execution(
+        run_id=_TEST_RUN_ID,
+        agent_name=agent_name,
+        phase=phase,
+        step=step,
+        status=status,  # type: ignore[arg-type]
+        tokens_in=tokens_in,
+        tokens_out=tokens_out,
+        latency_ms=latency_ms,
+        error_code=error_code,
+        project_path=project_path,
+    )
+
+
+@pytest.fixture
+def tmp_safelog_3entries(tmp_path: Path) -> Path:
+    """Cria safelog.jsonl com 3 entries via log_execution canônico.
+
+    `phase` segue regex SafeLogEntry: ^F\\d{2}(\\.\\d+)?$|^Setup$|^Closing$.
+    """
+    _make_entry(tmp_path, phase="F01", tokens_in=100, tokens_out=50, latency_ms=10)
+    _make_entry(tmp_path, phase="F02", tokens_in=200, tokens_out=75, latency_ms=20)
+    _make_entry(tmp_path, phase="F03", tokens_in=300, tokens_out=125, latency_ms=30)
+    return tmp_path
+
+
+@pytest.fixture
+def tmp_safelog_with_errors(tmp_path: Path) -> Path:
+    """Safelog com 4 entries: 2 success + 1 TIMEOUT + 1 success final."""
+    _make_entry(tmp_path, phase="F01", status="success")
+    _make_entry(tmp_path, phase="F02", status="success")
+    _make_entry(
+        tmp_path, phase="F03", status="failure", error_code="TIMEOUT"
+    )
+    _make_entry(tmp_path, phase="F04", status="success")
+    return tmp_path
+
+
+@pytest.fixture
+def env_telemetry_on(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("PIPELINE_RUNTIME_TELEMETRY", "1")
+
+
+@pytest.fixture
+def env_telemetry_off(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("PIPELINE_RUNTIME_TELEMETRY", raising=False)
+
+
+_ADVERSARIAL_FIXTURE = (
+    Path(__file__).resolve().parent / "fixtures" / "adversarial_runtime_telemetry.jsonl"
+)
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (a): Sumário cap ≤200c
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_summary_cap_under_200_chars(tmp_safelog_3entries: Path) -> None:
+    out = summarize_recent_run(tmp_safelog_3entries)
+    assert len(out) <= 200, f"sumário ultrapassou cap 200c: {len(out)}"
+
+
+def test_truncate_defensive_oversize_input(tmp_path: Path) -> None:
+    """Mesmo com muitas entries com agent_name único, cap defensivo ≤200c.
+
+    Usa 50 entries com phase F01 + step longo (max 100c por schema), todas
+    mesmo agent_name canônico "04-executor" (n_unique_agents=1) — cap defensivo
+    do truncate é exercitado pela string base com agente único.
+    """
+    long_step = "x" * 90  # step max 100c por schema
+    for i in range(50):
+        _make_entry(tmp_path, phase=f"F{i % 10:02d}", step=f"{long_step}-{i:02d}"[:99])
+    out = summarize_recent_run(tmp_path)
+    assert len(out) <= 200
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (b): Sanitize sobre 5 patterns (RS-PA-009 CRÍTICO)
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_sanitize_5_patterns_adversarial(tmp_path: Path) -> None:
+    """RS-PA-009 CRÍTICO — zero leak dos 5 patterns canônicos."""
+    safelog = tmp_path / "safelog.jsonl"
+    shutil.copy(_ADVERSARIAL_FIXTURE, safelog)
+    out = summarize_recent_run(tmp_path)
+
+    forbidden = [
+        "tvly-FAKE12345",
+        "sk-FAKEFAKEFAKEFAKEFAKEFAKE",
+        "ghp_FAKEFAKEFAKEFAKEFAKE",
+        "AKIAFAKEFAKEFAKEFAKE",
+        "AKIAIOSFODNN7EXAMPLE",
+    ]
+    leaked = [p for p in forbidden if p in out]
+    assert not leaked, f"LEAK detectado: {leaked} em {out!r}"
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (c): Agregação multi-entries
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_aggregation_multi_entries_3(tmp_safelog_3entries: Path) -> None:
+    out = summarize_recent_run(tmp_safelog_3entries)
+    # tokens_in_total = 100+200+300 = 600
+    assert "tok_in=600" in out, f"agregação tokens_in incorreta: {out!r}"
+    # tokens_out_total = 50+75+125 = 250
+    assert "tok_out=250" in out, f"agregação tokens_out incorreta: {out!r}"
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (d): Fallback safelog ausente
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_fallback_safelog_absent(tmp_path: Path) -> None:
+    out = summarize_recent_run(tmp_path)
+    assert out == "telemetry: no entries yet"
+    assert len(out) <= 200
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (e): Opt-in env (RS-PA-004 CRÍTICO)
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_opt_in_env_unset_no_op(
+    tmp_safelog_3entries: Path,
+    env_telemetry_off: None,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """RS-PA-004 — env unset → main retorna 0 sem print."""
+    exit_code = main(["--safelog-path", str(tmp_safelog_3entries)])
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert captured.out == ""
+
+
+def test_opt_in_env_zero_no_op(
+    tmp_safelog_3entries: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """RS-PA-004 — env="0" espelha unset (no-op silencioso)."""
+    monkeypatch.setenv("PIPELINE_RUNTIME_TELEMETRY", "0")
+    exit_code = main(["--safelog-path", str(tmp_safelog_3entries)])
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert captured.out == ""
+
+
+def test_opt_in_env_one_emits(
+    tmp_safelog_3entries: Path,
+    env_telemetry_on: None,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Opt-in='1' → emit sumário ≤200c."""
+    exit_code = main(["--safelog-path", str(tmp_safelog_3entries)])
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert captured.out.strip() != ""
+    assert len(captured.out.strip()) <= 200
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (f): Last error_code resolução
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_last_error_resolution_via_helper() -> None:
+    """_resolve_last_error itera reverso e pega 1º com error_code != None."""
+
+    class _Entry:
+        def __init__(self, error_code: str | None) -> None:
+            self.error_code = error_code
+
+    entries = [_Entry(None), _Entry("TIMEOUT"), _Entry("VALIDATION_FAIL"), _Entry(None)]
+    # Iteração reversa → último com error_code é VALIDATION_FAIL (índice 2)
+    assert _resolve_last_error(entries) == "VALIDATION_FAIL"
+
+
+def test_last_error_none_when_all_success() -> None:
+    class _Entry:
+        def __init__(self, error_code: str | None) -> None:
+            self.error_code = error_code
+
+    entries = [_Entry(None), _Entry(None)]
+    assert _resolve_last_error(entries) is None
+
+
+def test_last_err_in_summary(tmp_safelog_with_errors: Path) -> None:
+    """4 entries: 2 ok + TIMEOUT + ok final. last_err deve ser TIMEOUT."""
+    out = summarize_recent_run(tmp_safelog_with_errors)
+    assert "last_err=TIMEOUT" in out, f"esperado TIMEOUT em {out!r}"
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Cenário (g): Latency média via statistics.mean
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_latency_mean_3_entries(tmp_safelog_3entries: Path) -> None:
+    """Latências 10, 20, 30 → média 20ms."""
+    out = summarize_recent_run(tmp_safelog_3entries)
+    assert "lat_avg=20ms" in out, f"esperado lat_avg=20ms em {out!r}"
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Degradação graciosa (R-01)
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_graceful_degradation_corrupt_jsonl(
+    tmp_path: Path, env_telemetry_on: None
+) -> None:
+    """Linha JSON inválida em safelog.jsonl não bloqueia o hook."""
+    safelog = tmp_path / "safelog.jsonl"
+    safelog.write_text("{not valid json line\n", encoding="utf-8")
+    # main NÃO deve raise — wrapper try/except + read_safelog graceful
+    exit_code = main(["--safelog-path", str(tmp_path)])
+    assert exit_code == 0
+
+
+def test_main_never_blocks_on_exception(
+    monkeypatch: pytest.MonkeyPatch, env_telemetry_on: None
+) -> None:
+    """Mesmo se summarize_recent_run lançasse, main retorna 0."""
+    import helpers._runtime_telemetry_hook as mod
+
+    def _boom(*args, **kwargs):
+        raise RuntimeError("simulated catastrophic failure")
+
+    monkeypatch.setattr(mod, "summarize_recent_run", _boom)
+    # Capturar warning emitido pelo wrapper
+    with pytest.warns(RuntimeWarning):
+        exit_code = main([])
+    assert exit_code == 0
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Format summary (estrutura canônica)
+# ─────────────────────────────────────────────────────────────────────
+
+
+def test_format_summary_canonical_structure() -> None:
+    agg = {"tokens_in_total": 600, "tokens_out_total": 250}
+    out = _format_summary(agg, last_error="TIMEOUT", n_unique_agents=1, lat_avg_ms=20)
+    assert "agent=1" in out
+    assert "tok_in=600" in out
+    assert "tok_out=250" in out
+    assert "lat_avg=20ms" in out
+    assert "last_err=TIMEOUT" in out
+
+
+def test_format_summary_no_error() -> None:
+    agg = {"tokens_in_total": 0, "tokens_out_total": 0}
+    out = _format_summary(agg, last_error=None, n_unique_agents=0, lat_avg_ms=0)
+    assert "last_err=none" in out

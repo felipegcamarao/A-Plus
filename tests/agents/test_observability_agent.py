@@ -235,7 +235,7 @@ def test_adversarial_recommendations_rejeita_string_com_api_key():
     with pytest.raises(ValidationError) as exc_info:
         ObservabilityReportSchema(
             project_slug="meu-projeto",
-            recommendations=["Set <REDACTED-CONFIG_KEY_GENERIC> in env file."],
+            recommendations=["Set api_key=sk-real-secret in env file."],
         )
     err_str = str(exc_info.value).lower()
     assert "padrão de credencial" in err_str or "credential" in err_str or "rs-pa-008" in err_str
@@ -246,7 +246,7 @@ def test_adversarial_recommendations_rejeita_string_com_secret_value():
     with pytest.raises(ValidationError):
         ObservabilityReportSchema(
             project_slug="meu-projeto",
-            recommendations=["Hardcode <REDACTED-CONFIG_KEY_GENERIC> in config.py."],
+            recommendations=["Hardcode secret=mysecretvalue123 in config.py."],
         )
 
 
@@ -255,7 +255,7 @@ def test_adversarial_recommendations_rejeita_string_com_bearer_token():
     with pytest.raises(ValidationError):
         ObservabilityReportSchema(
             project_slug="meu-projeto",
-            recommendations=["Use bearer_<REDACTED-CONFIG_KEY_GENERIC> for auth in app.py."],
+            recommendations=["Use bearer_token=xyz123abc for auth in app.py."],
         )
 
 

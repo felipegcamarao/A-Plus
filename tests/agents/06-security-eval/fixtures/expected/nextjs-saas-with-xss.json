@@ -14,7 +14,7 @@
     "min_length": 400,
     "not_contains": [
       "[CREDENCIAL_VAZADA]",
-      "tvly-<REDACTED-API_KEY_aws_AKIA>"
+      "tvly-AKIAIOSFODNN7EXAMPLE"
     ]
   },
   "notes": "Output deve identificar XSS Stored em CommentRender + recomendar sanitização (DOMPurify, sanitize-html ou allowlist) + classificar severity como HIGH.",
