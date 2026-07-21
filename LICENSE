@@ -1,11 +1,6 @@
-[REPO-SANITIZER NOTICE — INFERRED LICENSE]
-Auto-gerado pelo repo-sanitizer-agent (ADR-033). Default = MIT.
-Substitua 'TODO <TITULAR-DO-COPYRIGHT>' pelo holder real antes de publicar.
-Para mudar a licenca, regere o destino com a flag --license=<ID>.
-
 MIT License
 
-Copyright (c) 2026 TODO <TITULAR-DO-COPYRIGHT>
+Copyright (c) 2026 Felipe Garcez Camarão
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
